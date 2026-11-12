@@ -328,7 +328,8 @@
     "attachmentStyle": "Bağlanma Stili",
     "kpopPosition": "K-Pop Pozisyon Testi",
     "iqTest": "10 Bulmaca Testi",
-    "soulAge": "Ruh Yaşı"
+    "soulAge": "Ruh Yaşı",
+    "stressType": "Stres Tipi"
   },
   "guide": {
     "summaryTitle": "📖 Hayvan Arketipleri ve Davranış Bilimi Rehberi",

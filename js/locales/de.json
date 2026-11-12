@@ -328,7 +328,8 @@
     "attachmentStyle": "Bindungsstil-Test",
     "kpopPosition": "K-Pop-Position",
     "iqTest": "10-Rätsel-Challenge",
-    "soulAge": "Seelenalter"
+    "soulAge": "Seelenalter",
+    "stressType": "Stresstyp"
   },
   "guide": {
     "summaryTitle": "📖 Leitfaden zu Tierarchetypen & Verhaltensforschung",

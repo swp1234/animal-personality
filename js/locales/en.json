@@ -328,7 +328,8 @@
     "attachmentStyle": "Attachment Style",
     "kpopPosition": "K-Pop Position",
     "iqTest": "10-Puzzle Challenge",
-    "soulAge": "Soul Age"
+    "soulAge": "Soul Age",
+    "stressType": "Stress Type"
   },
   "guide": {
     "summaryTitle": "📖 Animal Archetypes & Behavioral Science Guide",

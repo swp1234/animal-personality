@@ -328,7 +328,8 @@
     "attachmentStyle": "Style d’Attachement",
     "kpopPosition": "Position K-Pop",
     "iqTest": "Défi 10 Énigmes",
-    "soulAge": "Âge de l'Âme"
+    "soulAge": "Âge de l'Âme",
+    "stressType": "Type de stress"
   },
   "guide": {
     "summaryTitle": "📖 Guide des archétypes animaux et science du comportement",

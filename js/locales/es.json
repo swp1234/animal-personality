@@ -328,7 +328,8 @@
     "attachmentStyle": "Estilo de Apego",
     "kpopPosition": "Posición K-Pop",
     "iqTest": "Reto de 10 Acertijos",
-    "soulAge": "Edad del Alma"
+    "soulAge": "Edad del Alma",
+    "stressType": "Tipo de estrés"
   },
   "guide": {
     "summaryTitle": "📖 Guía de arquetipos animales y ciencia conductual",

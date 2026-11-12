@@ -328,7 +328,8 @@
     "attachmentStyle": "애착유형 테스트",
     "kpopPosition": "K-POP 포지션 테스트",
     "iqTest": "10문항 퍼즐 챌린지",
-    "soulAge": "영혼 나이 테스트"
+    "soulAge": "영혼 나이 테스트",
+    "stressType": "스트레스 유형"
   },
   "guide": {
     "summaryTitle": "📖 동물 원형 & 행동 과학 가이드",
