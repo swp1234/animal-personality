@@ -358,5 +358,15 @@
     "referencesTitle": "Références scientifiques",
     "reviewDate": "Revue éditoriale : Octobre 2026",
     "reviewTeam": "Équipe des Sciences du Comportement DopaBrain"
+  },
+  "curated": {
+    "badge": "LECTURES ARCHÉTYPES & COMPORTEMENT",
+    "title": "Approfondir instincts et archétypes personnels",
+    "book1Title": "L’Homme et ses symboles",
+    "book1Desc": "Carl G. Jung • Exploration classique des symboles inconscients et archétypes.",
+    "book2Title": "La Force des discrets (Quiet)",
+    "book2Desc": "Susan Cain • Comment tempérament et vigilance façonnent nos forces.",
+    "readPill": "Voir le livre ↗",
+    "disclosure": "Lectures choisies sur les archétypes. Liens adaptés par région (dopabrain-20)."
   }
 }

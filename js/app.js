@@ -706,6 +706,7 @@ class WildernessSurvivalApp {
         this.generateResultCanvas();
         this.prioritizeRelatedCards();
         this.updatePrimaryRecommendation();
+        this.updateCuratedResources(this.getCurrentLang());
         this.ensureResultAdLoaded();
     }
 
@@ -794,14 +795,98 @@ class WildernessSurvivalApp {
         ctx.fillText('DopaBrain.com', canvas.width / 2, canvas.height - 20);
     }
 
+    generateStoryCardCanvas() {
+        const story = document.createElement('canvas');
+        story.width = 1080;
+        story.height = 1920;
+        const ctx = story.getContext('2d');
+        const key = this.result.key;
+        const animal = this.result.data;
+        const biomeColors = {
+            forest: ['#0b3d1e', '#1b4332', '#2d6a4f'],
+            ocean: ['#03045e', '#023e8a', '#0077b6'],
+            mountain: ['#1e1b2e', '#2b2d42', '#495057'],
+            desert: ['#4a2c17', '#7f5539', '#b08968']
+        };
+        const palette = biomeColors[this.selectedBiome] || ['#0f0f23', '#1a1a2e', '#2d1b4e'];
+        const grad = ctx.createLinearGradient(0, 0, 1080, 1920);
+        grad.addColorStop(0, palette[0]);
+        grad.addColorStop(0.55, palette[1]);
+        grad.addColorStop(1, palette[2]);
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, 1080, 1920);
+
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.32)';
+        ctx.fillRect(0, 0, 1080, 1920);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+        ctx.beginPath();
+        ctx.arc(540, 620, 320, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
+        ctx.font = 'bold 34px Arial';
+        ctx.fillText('DOPABRAIN · SPIRIT ANIMAL', 540, 160);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 46px Arial';
+        ctx.fillText(i18n.t('result.wilderness_spoken'), 540, 250);
+
+        ctx.font = '220px Arial';
+        ctx.fillText(animal.emoji, 540, 660);
+
+        ctx.fillStyle = '#e0aaff';
+        ctx.font = 'bold 74px Arial';
+        ctx.fillText(i18n.t('animals.' + key + '.name'), 540, 860);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
+        ctx.font = 'bold 34px Arial';
+        ctx.fillText(BIOMES[this.selectedBiome].emoji + ' ' + i18n.t('biome.' + this.selectedBiome), 540, 935);
+
+        ctx.fillStyle = '#f8f9fa';
+        ctx.font = 'bold 32px Arial';
+        const traitText = animal.traits.map(t => '#' + i18n.t('traits.' + t)).join('   ');
+        ctx.fillText(traitText, 540, 1040);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';
+        ctx.font = '32px Arial';
+        const desc = i18n.t('animals.' + key + '.description') || '';
+        const words = desc.split(' ');
+        let line = '';
+        let y = 1150;
+        words.forEach(word => {
+            const testLine = line + word + ' ';
+            if (ctx.measureText(testLine).width > 860) {
+                ctx.fillText(line.trim(), 540, y);
+                line = word + ' ';
+                y += 48;
+            } else {
+                line = testLine;
+            }
+        });
+        if (line.trim()) ctx.fillText(line.trim(), 540, y);
+
+        ctx.fillStyle = '#e0aaff';
+        ctx.font = 'bold 30px Arial';
+        ctx.fillText(i18n.t('result.your_pack'), 540, 1480);
+        ctx.font = '68px Arial';
+        ctx.fillText(animal.pack.map(p => ANIMALS[p].emoji).join('   '), 540, 1570);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.55)';
+        ctx.font = 'bold 28px Arial';
+        ctx.fillText('dopabrain.com/animal-personality/', 540, 1810);
+        return story;
+    }
+
     downloadResultImage() {
-        const canvas = this.resultCanvas;
+        const storyCanvas = this.generateStoryCardCanvas();
         const link = document.createElement('a');
-        link.href = canvas.toDataURL('image/png');
-        link.download = `spirit-animal-${this.result.key}.png`;
+        link.href = storyCanvas.toDataURL('image/png');
+        link.download = `spirit-animal-${this.result.key}-story.png`;
         link.click();
 
-        const params = this.getShareEventParams('download', { save_surface: 'result_canvas' });
+        const params = this.getShareEventParams('download', { save_surface: 'result_story_1080x1920' });
         this.trackEvent('save_image', params);
         this.trackEvent('animal_save_click', params);
 
@@ -873,8 +958,55 @@ class WildernessSurvivalApp {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    updateCuratedResources(lang) {
+        const asins = { manAndSymbols: '0440351839', quietPower: '0307352153' };
+        const koQueries = {
+            manAndSymbols: '인간과 상징 칼 융',
+            quietPower: '콰이어트 수전 케인'
+        };
+        const amazonDomains = {
+            en: { domain: 'amazon.com', tag: 'dopabrain-20' },
+            de: { domain: 'amazon.de', tag: '' },
+            fr: { domain: 'amazon.fr', tag: '' },
+            es: { domain: 'amazon.es', tag: '' },
+            pt: { domain: 'amazon.com', tag: 'dopabrain-20' },
+            ja: { domain: 'amazon.co.jp', tag: '' }
+        };
+        const resolvedLang = lang || this.getCurrentLang() || 'en';
+        document.querySelectorAll('#curated-resources-card .curated-item').forEach(item => {
+            const key = item.dataset.curatedKey;
+            const asin = asins[key];
+            if (!asin) return;
+            if (resolvedLang === 'ko') {
+                item.href = 'https://search.kyobobook.co.kr/search?keyword=' + encodeURIComponent(koQueries[key] || key);
+            } else {
+                const market = amazonDomains[resolvedLang] || amazonDomains.en;
+                item.href = 'https://www.' + market.domain + '/dp/' + asin + (market.tag ? ('?tag=' + market.tag) : '');
+            }
+            if (!item.dataset.curatedTracked) {
+                item.dataset.curatedTracked = 'true';
+                item.addEventListener('click', () => {
+                    const activeLang = this.getCurrentLang() || resolvedLang;
+                    this.trackEvent('curated_resource_click', {
+                        app_name: 'animal-personality',
+                        resource_key: key,
+                        result_key: this.result?.key || '',
+                        content_locale: activeLang,
+                        cta_surface: 'curated_resources'
+                    });
+                    this.trackEvent('content_cta_click', {
+                        cta_type: 'curated_book',
+                        destination: item.href,
+                        source: 'animal_personality'
+                    });
+                });
+            }
+        });
+    }
+
     loadRecommendations() {
         const currentLang = this.getCurrentLang();
+        this.updateCuratedResources(currentLang);
         const recommendations = [
             { name: i18n.t('rec.stress_check') || '스트레스 체크', emoji: '🧱', link: `/stress-check/?lang=${encodeURIComponent(currentLang)}` },
             { name: i18n.t('rec.attachment_style') || '애착유형 테스트', emoji: '💞', link: `/attachment-style/?lang=${encodeURIComponent(currentLang)}` },
@@ -935,6 +1067,7 @@ class WildernessSurvivalApp {
             this.langMenu.classList.add('hidden');
             this.renderBiomeCards();
             this.loadRecommendations();
+            this.updateCuratedResources(lang);
             // Re-render current scenario if in scenario phase
             if (this.scenarioScreen.classList.contains('active') && this.selectedBiome) {
                 this.displayScenario();

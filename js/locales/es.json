@@ -358,5 +358,15 @@
     "referencesTitle": "Referencias científicas",
     "reviewDate": "Revisión editorial: Octubre 2026",
     "reviewTeam": "Equipo de Ciencia Conductual de DopaBrain"
+  },
+  "curated": {
+    "badge": "LECTURA SOBRE ARQUETIPOS Y CONDUCTA",
+    "title": "Profundiza en instintos y arquetipos",
+    "book1Title": "El hombre y sus símbolos (Man and His Symbols)",
+    "book1Desc": "Carl G. Jung • Obra clásica sobre símbolos inconscientes y arquetipos.",
+    "book2Title": "El poder de los introvertidos (Quiet)",
+    "book2Desc": "Susan Cain • Cómo el temperamento y la sensibilidad forman fortalezas reales.",
+    "readPill": "Ver libro ↗",
+    "disclosure": "Lecturas seleccionadas sobre arquetipos. Enlaces adaptados por región (dopabrain-20)."
   }
 }

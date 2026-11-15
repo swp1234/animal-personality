@@ -358,5 +358,15 @@
     "referencesTitle": "学術参考文献",
     "reviewDate": "編集部監修: 2026年10月",
     "reviewTeam": "DopaBrain行動科学チーム"
+  },
+  "curated": {
+    "badge": "元型心理学・行動読書ガイド",
+    "title": "本能と性格アーキタイプをさらに深く知る",
+    "book1Title": "人間と象徴 (Man and His Symbols)",
+    "book1Desc": "カール・グスタフ・ユング • 無意識の象徴と心の元型をひもとく名著。",
+    "book2Title": "内向型人間のすごい力 (Quiet)",
+    "book2Desc": "スーザン・ケイン • 気質・感受性・慎重さがどう強みになるかを探ります。",
+    "readPill": "書籍を見る ↗",
+    "disclosure": "行動理解のための厳選ブックガイド。地域別リンクが自動設定されます (dopabrain-20)。"
   }
 }

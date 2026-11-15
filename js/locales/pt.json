@@ -358,5 +358,15 @@
     "referencesTitle": "Referências científicas",
     "reviewDate": "Revisão editorial: Outubro de 2026",
     "reviewTeam": "Equipe de Ciência Comportamental DopaBrain"
+  },
+  "curated": {
+    "badge": "LEITURA SOBRE ARQUÉTIPOS E INSTINTOS",
+    "title": "Aprofunde instintos e arquétipos pessoais",
+    "book1Title": "O Homem e Seus Símbolos (Man and His Symbols)",
+    "book1Desc": "Carl G. Jung • Exploração clássica sobre símbolos do inconsciente e arquétipos.",
+    "book2Title": "O Poder dos Quietos (Quiet)",
+    "book2Desc": "Susan Cain • Como temperamento, atenção e sensibilidade moldam forças.",
+    "readPill": "Ver livro ↗",
+    "disclosure": "Leituras curadas sobre comportamento. Links adaptados por região (dopabrain-20)."
   }
 }

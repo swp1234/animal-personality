@@ -358,5 +358,15 @@
     "referencesTitle": "学术参考文献",
     "reviewDate": "编辑审校: 2026年10月",
     "reviewTeam": "DopaBrain 行为科学团队"
+  },
+  "curated": {
+    "badge": "原型心理学阅读推荐",
+    "title": "深入探索本能与性格原型",
+    "book1Title": "人类及其象征 (Man and His Symbols)",
+    "book1Desc": "卡尔·荣格 • 探讨潜意识象征与人格原型的分析心理学经典。",
+    "book2Title": "安静：内向性格的竞争力 (Quiet)",
+    "book2Desc": "苏珊·凯恩 • 理解气质、敏锐度与深思如何塑造核心优势。",
+    "readPill": "查看书籍 ↗",
+    "disclosure": "精选行为与原型延伸阅读。链接按地区自动适配 (dopabrain-20)。"
   }
 }

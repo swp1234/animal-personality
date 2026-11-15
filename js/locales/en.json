@@ -358,5 +358,15 @@
     "referencesTitle": "Scientific References & Further Reading",
     "reviewDate": "Editorial Review: October 2026",
     "reviewTeam": "DopaBrain Behavioral Science Team"
+  },
+  "curated": {
+    "badge": "ARCHETYPE PSYCHOLOGY READING",
+    "title": "Explore Instincts & Personality Archetypes",
+    "book1Title": "Man and His Symbols",
+    "book1Desc": "Carl G. Jung • Classic exploration of unconscious symbols and archetypes.",
+    "book2Title": "Quiet: The Power of Introverts",
+    "book2Desc": "Susan Cain • How temperament, vigilance, and sensitivity shape our strengths.",
+    "readPill": "View Book ↗",
+    "disclosure": "Curated behavioral & archetype reading. Links adapt by region (dopabrain-20)."
   }
 }

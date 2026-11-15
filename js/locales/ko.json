@@ -358,5 +358,15 @@
     "referencesTitle": "학술 참고문헌",
     "reviewDate": "편집 검토: 2026년 10월",
     "reviewTeam": "DopaBrain 행동과학 & 웰니스 팀"
+  },
+  "curated": {
+    "badge": "원형 심리학 & 행동 도서 추천",
+    "title": "성향과 무의식적 원형 깊이 이해하기",
+    "book1Title": "인간과 상징 (Man and His Symbols)",
+    "book1Desc": "칼 융 • 무의식의 상징과 인간 원형을 탐구하는 분석심리학 고전.",
+    "book2Title": "콰이어트 (Quiet)",
+    "book2Desc": "수전 케인 • 기질, 민감성, 신중함이 어떻게 강점이 되는지 탐구합니다.",
+    "readPill": "도서 보기 ↗",
+    "disclosure": "성격 원형 이해를 위한 큐레이션 도서입니다. 지역별 서점 링크가 연결됩니다 (dopabrain-20)."
   }
 }
