@@ -85,10 +85,6 @@ class I18n {
         const twitterUrl = document.querySelector('meta[name="twitter:url"]');
         if (twitterUrl) twitterUrl.content = canonicalHref;
 
-        document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => {
-            const hreflang = link.getAttribute('hreflang');
-            link.href = this.getSeoHref(hreflang === 'x-default' ? 'x-default' : hreflang);
-        });
 
         if (updateHistory) {
             const nextUrl = new URL(window.location.href);
