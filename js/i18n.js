@@ -136,7 +136,9 @@ class I18n {
 
         const title = this.t('meta.title') !== 'meta.title'
             ? this.t('meta.title')
-            : `${this.t('home.title')} | DopaBrain`;
+            : this.t('meta.og_title') !== 'meta.og_title'
+                ? `${this.t('meta.og_title')} | DopaBrain`
+                : `${this.t('home.title')} | DopaBrain`;
         document.title = title;
 
         document.querySelectorAll('.lang-option').forEach((option) => {
