@@ -1604,3 +1604,50 @@ body {
 .friend-animal { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 15px; font-weight: 600; color: var(--text-primary); }
 .friend-emoji { font-size: 48px; line-height: 1.1; }
 .friend-card .btn { width: 100%; min-height: 48px; }
+
+/* === 2026-12-23 personality theme: poster of the twelve characters === */
+[data-domain="persona"] body { --text-primary: var(--t-ink); --text-secondary: var(--t-muted); --primary-color: var(--t-accent); --primary-light: var(--t-accent-ink); --primary-dark: var(--t-accent-hover); --bg-dark: var(--t-bg); --bg-card: var(--t-surface); --border-color: var(--t-line); }
+[data-domain="persona"] .screen-home { background: none; }
+[data-domain="persona"] .home-content { align-items: stretch; gap: 14px; padding-top: 56px; }
+.cast-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.cast-grid img { display: block; width: 100%; height: auto; border: 3px solid var(--t-ink); background: #fff; }
+.cast-grid img:nth-child(4n+1) { background: #FF9EC4; }
+.cast-grid img:nth-child(4n+2) { background: #C8F0D4; }
+.cast-grid img:nth-child(4n+3) { background: #8FD3FF; }
+[data-domain="persona"] :is(.app-title, .app-subtitle) { text-shadow: none; max-width: none; }
+[data-domain="persona"] .app-subtitle { color: var(--t-body); font-size: 16px; }
+[data-domain="persona"] .quick-start-strip { width: auto; justify-content: flex-start; text-align: left; background: none !important; border: 0; box-shadow: none; padding: 0; min-height: 0; border-radius: 0; color: var(--t-ink) !important; backdrop-filter: none; font-size: 14px; }
+[data-domain="persona"] #startBtn { width: 100%; min-height: 60px; font-size: 20px; }
+[data-domain="persona"] .home-description { background: none; border: 0; padding: 0; color: var(--t-body); text-align: left; backdrop-filter: none; }
+[data-domain="persona"] :is(.scenario-bg, .result-bg) { background: none !important; }
+[data-domain="persona"] .biome-card { background: var(--t-surface); min-height: 170px; }
+[data-domain="persona"] .biome-card::before { display: none; }
+[data-domain="persona"] .biome-card[data-biome="forest"] { background: #7BD69C; }
+[data-domain="persona"] .biome-card[data-biome="ocean"] { background: #8FD3FF; }
+[data-domain="persona"] .biome-card[data-biome="mountain"] { background: #FF9EC4; }
+[data-domain="persona"] .biome-card[data-biome="desert"] { background: #FFB27A; }
+[data-domain="persona"] .biome-card :is(.biome-name, .biome-desc) { color: #111 !important; text-shadow: none; }
+[data-domain="persona"] :is(.biome-title, .result-title, .scenario-text) { color: var(--t-ink); text-shadow: none; }
+[data-domain="persona"] .biome-title { font-family: var(--x-head); font-weight: 400; font-size: 30px; }
+[data-domain="persona"] :is(.scenario-step, .result-wilderness-text) { color: var(--t-ink); }
+[data-domain="persona"] .scenario-progress { height: 12px; border-radius: 0; border: 3px solid var(--t-ink); background: var(--t-surface); }
+[data-domain="persona"] .scenario-progress-fill { background: #FF4A1C !important; border-radius: 0; box-shadow: none; }
+[data-domain="persona"] .scenario-choice { background: var(--t-surface); border: 3px solid var(--t-ink); border-radius: 0 !important; box-shadow: 5px 5px 0 var(--t-ink); }
+[data-domain="persona"] .scenario-choice.selected { box-shadow: none; transform: translate(5px, 5px); }
+[data-domain="persona"] .animal-flash img { width: 220px; height: 220px; }
+[data-domain="persona"] .result-animal-icon { filter: none; animation: none; }
+[data-domain="persona"] .result-animal-icon img { display: block; width: min(78vw, 340px); height: auto; margin: 0 auto -6px; }
+[data-domain="persona"] #resultTitle { font-size: clamp(3rem, 15vw, 4.6rem); line-height: 1; }
+[data-domain="persona"] .result-subtitle { color: var(--t-body); }
+[data-domain="persona"] :is(.compat-animal, .trait-card) { background: var(--t-surface); border: 3px solid var(--t-ink); border-radius: 0; color: var(--t-ink); }
+[data-domain="persona"] .compat-animal-emoji img { display: block; width: 84px; height: 84px; }
+[data-domain="persona"] .friend-emoji img { display: block; width: 116px; height: 116px; }
+[data-domain="persona"] #resultCanvas { width: 100%; max-width: 420px; height: auto; border-radius: 0; box-shadow: none; }
+#resultScreen.active ~ .recommendation-section { display: none; }
+@media (min-width: 900px) { .cast-grid { grid-template-columns: repeat(6, 1fr); } }
+[data-domain="persona"] :is(.btn-secondary, .btn-share) { border-radius: 0 !important; border: 3px solid var(--t-ink) !important; background: var(--t-surface) !important; color: var(--t-ink) !important; -webkit-text-fill-color: var(--t-ink) !important; }
+[data-domain="persona"] .scenario-header { padding-right: 112px; min-height: 44px; }
+[data-domain="persona"] :is(.compat-animal-emoji, .friend-emoji) img { background: #FFD21F; }
+[data-domain="persona"][data-theme="dark"] .result-animal-icon img { background: #FFD21F; border: 3px solid var(--t-ink); margin-bottom: 14px; }
+[data-domain="persona"] .result-title { font-size: clamp(30px, 11vw, 48px) !important; max-width: 100%; overflow-wrap: anywhere; }
+[data-domain="persona"] .biome-title { font-weight: var(--x-head-weight) !important; }

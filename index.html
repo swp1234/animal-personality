@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="light" data-dopabrain-theme="d" data-domain="persona">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -178,7 +178,7 @@
     <script src="/portal/js/ad-loader.js"></script>
     <link rel="icon" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
-    <meta name="theme-color" content="#8e44ad">
+    <meta name="theme-color" content="#FFD21F">
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -224,74 +224,27 @@
 
         <!-- Phase 0: Intro / Home Screen -->
         <section id="homeScreen" class="screen screen-home active">
-            <div class="intro-atmosphere"></div>
-            <div class="firefly"></div>
-            <div class="firefly"></div>
-            <div class="firefly"></div>
-            <div class="firefly"></div>
-            <div class="firefly"></div>
-            <div class="firefly"></div>
-            <div class="home-content">
-                <!-- Animal Parade -->
-                <div class="animal-parade" aria-hidden="true">
-                    <div class="parade-track">
-                        <span class="parade-animal">🦊</span>
-                        <span class="parade-animal">🐺</span>
-                        <span class="parade-animal">🦁</span>
-                        <span class="parade-animal">🐻</span>
-                        <span class="parade-animal">🦅</span>
-                        <span class="parade-animal">🐬</span>
-                        <span class="parade-animal">🦉</span>
-                        <span class="parade-animal">🐱</span>
-                        <span class="parade-animal">🐉</span>
-                        <span class="parade-animal">🐰</span>
-                        <span class="parade-animal">🦋</span>
-                        <span class="parade-animal">🦄</span>
-                        <span class="parade-animal">🦊</span>
-                        <span class="parade-animal">🐺</span>
-                        <span class="parade-animal">🦁</span>
-                        <span class="parade-animal">🐻</span>
-                        <span class="parade-animal">🦅</span>
-                        <span class="parade-animal">🐬</span>
-                        <span class="parade-animal">🦉</span>
-                        <span class="parade-animal">🐱</span>
-                        <span class="parade-animal">🐉</span>
-                        <span class="parade-animal">🐰</span>
-                        <span class="parade-animal">🦋</span>
-                        <span class="parade-animal">🦄</span>
-                    </div>
+            <div class="home-content dx-intro">
+                <!-- The twelve possible results -->
+                <div class="cast-grid" aria-hidden="true">
+                    <img class="cast-fox" src="/portal/img/domains/persona/animals/fox.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-wolf" src="/portal/img/domains/persona/animals/wolf.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-lion" src="/portal/img/domains/persona/animals/lion.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-bear" src="/portal/img/domains/persona/animals/bear.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-eagle" src="/portal/img/domains/persona/animals/eagle.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-dolphin" src="/portal/img/domains/persona/animals/dolphin.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-owl" src="/portal/img/domains/persona/animals/owl.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-cat" src="/portal/img/domains/persona/animals/cat.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-dragon" src="/portal/img/domains/persona/animals/dragon.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-rabbit" src="/portal/img/domains/persona/animals/rabbit.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-butterfly" src="/portal/img/domains/persona/animals/butterfly.svg" alt="" width="240" height="240" decoding="async">
+                    <img class="cast-unicorn" src="/portal/img/domains/persona/animals/unicorn.svg" alt="" width="240" height="240" decoding="async">
                 </div>
 
-                <div class="home-emoji">🐾</div>
                 <h1 class="app-title" data-i18n="home.title">야생 생존 여정</h1>
                 <p class="app-subtitle" data-i18n="home.subtitle">당신은 야생에 발을 들였습니다. 당신의 생존 본능이 영혼 동물을 드러낼 것입니다.</p>
                 <div class="quick-start-strip" data-i18n="home.quickStrip">⏱ 약 2분 · 🐾 12가지 동물 원형 · 🌲 4대 생태계</div>
 
-                <!-- Result Preview Carousel -->
-                <div class="result-carousel" id="resultCarousel" aria-live="polite">
-                    <div class="carousel-card active" data-index="0">
-                        <span class="carousel-emoji">🦊</span>
-                        <span class="carousel-text" data-i18n="carousel.fox">여우 — 창의적 & 독립적</span>
-                    </div>
-                    <div class="carousel-card" data-index="1">
-                        <span class="carousel-emoji">🐻</span>
-                        <span class="carousel-text" data-i18n="carousel.bear">곰 — 보호적 & 충성스러운</span>
-                    </div>
-                    <div class="carousel-card" data-index="2">
-                        <span class="carousel-emoji">🦁</span>
-                        <span class="carousel-text" data-i18n="carousel.lion">사자 — 용감한 리더</span>
-                    </div>
-                    <div class="carousel-card" data-index="3">
-                        <span class="carousel-emoji">🐬</span>
-                        <span class="carousel-text" data-i18n="carousel.dolphin">돌고래 — 공감 & 조화</span>
-                    </div>
-                </div>
-
-                <div class="result-card friend-card" id="friendInvite" hidden>
-                    <p class="friend-label" data-i18n="friend.invite_title">친구의 동물</p>
-                    <div class="friend-animals" id="friendInviteAnimals"></div>
-                    <p class="friend-text" data-i18n="friend.invite_text">테스트를 마치면 두 동물이 어떤 사이인지 알려 드려요.</p>
-                </div>
 
                 <button id="startBtn" class="btn btn-primary btn-large" data-i18n="btn.start">나의 영혼 동물은?</button>
 
@@ -495,7 +448,6 @@
 
                 <div class="related-tests">
                     <h3 data-i18n="result.moreTests">더 많은 테스트</h3>
-                    <button class="related-jump-btn" id="related-jump-btn" type="button" data-i18n="result.jumpToMore">더 많은 추천 보기</button>
                     <div class="related-grid" id="related-grid">
                         <a href="/hsp-test/" class="related-card" data-related-key="hsp-test" style="--card-color: #3498db">
                             <span class="related-emoji">🌿</span>
@@ -513,10 +465,6 @@
                             <span class="related-emoji">💞</span>
                             <span class="related-name" data-i18n="related.attachmentStyle">애착유형 테스트</span>
                         </a>
-                        <a href="/stress-type/" class="related-card" data-related-key="stress-type" style="--card-color: #8b5cf6">
-                            <span class="related-emoji">&#9889;</span>
-                            <span class="related-name" data-i18n="related.stressType">스트레스 유형</span>
-                        </a>
                         <a href="/kpop-position/" class="related-card" data-related-key="kpop-position" style="--card-color: #e91e63">
                             <span class="related-emoji">🎤</span>
                             <span class="related-name" data-i18n="related.kpopPosition">K-POP 포지션 테스트</span>
@@ -529,20 +477,8 @@
                             <span class="related-emoji">🧩</span>
                             <span class="related-name" data-i18n="related.iqTest">10문항 퍼즐 챌린지</span>
                         </a>
-                        <a href="/portal/tools/wellness-lab.html" class="related-card" data-related-key="wellness-lab" style="--card-color: #6366f1">
-                            <span class="related-emoji">🧠</span>
-                            <span class="related-name">225 Mental Wellness Labs</span>
-                        </a>
                     </div>
                 </div>
-                <section class="bm-tool-bridge" data-bm-tool-bridge="1" data-bm-bridge-kind="wellness-lab" aria-label="225 Free Wellness Labs Bridge" style="margin-top:16px;padding:14px;border-radius:12px;border:1px solid rgba(99,102,241,0.28);background:rgba(99,102,241,0.08);box-sizing:border-box;">
-                    <div style="font-size:12px;font-weight:700;letter-spacing:0.06em;margin-bottom:8px;opacity:0.9;">NEXT PRIVATE STEP &middot; 225 FREE WELLNESS LABS</div>
-                    <div style="display:flex;flex-wrap:wrap;gap:8px;">
-                        <a href="/portal/tools/wellness-lab.html?source=app_animal_personality_bridge" data-preserve-lang="1" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:rgba(99,102,241,0.2);color:inherit;text-decoration:none;font-size:13px;font-weight:600;box-sizing:border-box;">🧪 225 Free Wellness Labs</a>
-                        <a href="/portal/tools/emotional-energy-audit.html?source=app_animal_personality_bridge" data-preserve-lang="1" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.08);color:inherit;text-decoration:none;font-size:13px;font-weight:600;box-sizing:border-box;">⚡ Emotional Energy Audit</a>
-                        <a href="/portal/blog/en/animal-personality-test-guide.html?source=app_animal_personality_bridge" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.08);color:inherit;text-decoration:none;font-size:13px;font-weight:600;box-sizing:border-box;">📖 Animal Personality Guide</a>
-                    </div>
-                </section>
             </div>
         </section>
 
@@ -569,6 +505,5 @@
         }
     </script>
     <script src="/portal/js/tool-story-card.js" defer></script>
-    <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

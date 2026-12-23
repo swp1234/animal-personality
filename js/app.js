@@ -12,6 +12,21 @@ const BIOMES = {
 };
 
 // 12 existing animals mapped to 4 biomes (3 per biome)
+// Character art, one file per animal. The canvas cards draw the same files as the page.
+const animalArt = (key) => '/portal/img/domains/persona/animals/' + key + '.svg';
+const animalImg = (key) => `<img src="${animalArt(key)}" alt="" width="240" height="240" decoding="async">`;
+const artCache = {};
+function loadArt(keys) {
+    return Promise.all(keys.map((key) => {
+        artCache[key] = artCache[key] || new Promise((resolve) => {
+            const img = new Image();
+            img.onload = () => resolve(img);
+            img.onerror = () => resolve(null);
+            img.src = animalArt(key);
+        });
+        return artCache[key];
+    }));
+}
 const ANIMALS = {
     wolf:      { emoji: '🐺', biome: 'forest',   traits: ['loyalty', 'instinct', 'independence', 'mystery'],   pack: ['bear', 'fox'],      rival: 'cat' },
     bear:      { emoji: '🐻', biome: 'forest',   traits: ['strength', 'protection', 'patience', 'warmth'],     pack: ['wolf', 'owl'],      rival: 'butterfly' },
@@ -331,6 +346,7 @@ class WildernessSurvivalApp {
 
         if (emojiEl && this.primaryRelatedEmoji) this.primaryRelatedEmoji.textContent = emojiEl.textContent;
         if (titleEl && this.primaryRelatedTitle) this.primaryRelatedTitle.textContent = titleEl.textContent;
+        this.relatedCards.forEach((card) => { card.hidden = card === featuredCard; });
         if (this.primaryRelatedDesc) {
             this.primaryRelatedDesc.textContent = i18n.t('result.nextStepDesc');
         }
@@ -586,7 +602,7 @@ class WildernessSurvivalApp {
 
         const flash = document.createElement('div');
         flash.className = 'animal-flash';
-        flash.textContent = ANIMALS[randomAnimal].emoji;
+        flash.innerHTML = animalImg(randomAnimal);
         document.body.appendChild(flash);
 
         setTimeout(() => flash.remove(), 900);
@@ -644,7 +660,7 @@ class WildernessSurvivalApp {
         resultBg.className = 'result-bg ' + this.selectedBiome;
 
         // Animal icon
-        document.getElementById('resultAnimalIcon').textContent = animal.emoji;
+        document.getElementById('resultAnimalIcon').innerHTML = animalImg(key);
 
         // Title and subtitle
         document.getElementById('resultTitle').textContent = i18n.t('animals.' + key + '.name');
@@ -684,11 +700,10 @@ class WildernessSurvivalApp {
         const compatContainer = document.getElementById('compatAnimals');
         compatContainer.innerHTML = '';
         animal.pack.forEach(packKey => {
-            const packAnimal = ANIMALS[packKey];
             const div = document.createElement('div');
             div.className = 'compat-animal';
             div.innerHTML = `
-                <span class="compat-animal-emoji">${packAnimal.emoji}</span>
+                <span class="compat-animal-emoji" aria-hidden="true">${animalImg(packKey)}</span>
                 <span data-i18n="animals.${packKey}.name">${i18n.t('animals.' + packKey + '.name')}</span>
             `;
             compatContainer.appendChild(div);
@@ -698,11 +713,10 @@ class WildernessSurvivalApp {
         const rivalContainer = document.getElementById('rivalAnimal');
         rivalContainer.innerHTML = '';
         const rivalKey = animal.rival;
-        const rivalData = ANIMALS[rivalKey];
         const rivalDiv = document.createElement('div');
         rivalDiv.className = 'compat-animal rival-animal';
         rivalDiv.innerHTML = `
-            <span class="compat-animal-emoji">${rivalData.emoji}</span>
+            <span class="compat-animal-emoji" aria-hidden="true">${animalImg(rivalKey)}</span>
             <span data-i18n="animals.${rivalKey}.name">${i18n.t('animals.' + rivalKey + '.name')}</span>
         `;
         rivalContainer.appendChild(rivalDiv);
@@ -715,177 +729,92 @@ class WildernessSurvivalApp {
         this.ensureResultAdLoaded();
     }
 
-    generateResultCanvas() {
+    async generateResultCanvas() {
         const canvas = this.resultCanvas;
-        const ctx = canvas.getContext('2d');
-        const key = this.result.key;
-        const animal = this.result.data;
-
-        // Biome background gradient
-        const biomeColors = {
-            forest: ['#0b3d1e', '#2d6a4f'],
-            ocean: ['#03045e', '#0077b6'],
-            mountain: ['#2b2d42', '#495057'],
-            desert: ['#7f5539', '#ddb892']
-        };
-        const colors = biomeColors[this.selectedBiome] || ['#0f0f23', '#1a1a2e'];
-        const gradient = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
-        gradient.addColorStop(0, colors[0]);
-        gradient.addColorStop(1, colors[1]);
-        ctx.fillStyle = gradient;
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-        // Dark overlay for readability
-        ctx.fillStyle = 'rgba(0, 0, 0, 0.4)';
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-        // Title
-        ctx.fillStyle = '#ffffff';
-        ctx.font = 'bold 22px Arial';
-        ctx.textAlign = 'center';
-        ctx.fillText(i18n.t('result.wilderness_spoken'), canvas.width / 2, 50);
-
-        // Animal emoji
-        ctx.font = '80px Arial';
-        ctx.fillText(animal.emoji, canvas.width / 2, 150);
-
-        // Animal name
-        ctx.font = 'bold 28px Arial';
-        ctx.fillStyle = '#b56edb';
-        ctx.fillText(i18n.t('animals.' + key + '.name'), canvas.width / 2, 210);
-
-        // Biome
-        ctx.font = '14px Arial';
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.6)';
-        ctx.fillText(BIOMES[this.selectedBiome].emoji + ' ' + i18n.t('biome.' + this.selectedBiome), canvas.width / 2, 240);
-
-        // Traits
-        ctx.font = 'bold 14px Arial';
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
-        const traitTexts = animal.traits.map(t => i18n.t('traits.' + t));
-        ctx.fillText(traitTexts.join(' · '), canvas.width / 2, 280);
-
-        // Description
-        ctx.font = '13px Arial';
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
-        const desc = i18n.t('animals.' + key + '.description');
-        const words = desc.split(' ');
-        let line = '';
-        let y = 320;
-        words.forEach(word => {
-            const testLine = line + word + ' ';
-            if (ctx.measureText(testLine).width > canvas.width - 60) {
-                ctx.fillText(line.trim(), canvas.width / 2, y);
-                line = word + ' ';
-                y += 20;
-            } else {
-                line = testLine;
-            }
-        });
-        if (line.trim()) ctx.fillText(line.trim(), canvas.width / 2, y);
-
-        // Pack
-        y += 40;
-        ctx.font = 'bold 13px Arial';
-        ctx.fillStyle = 'rgba(181, 110, 219, 0.9)';
-        ctx.fillText(i18n.t('result.your_pack'), canvas.width / 2, y);
-        y += 22;
-        ctx.font = '24px Arial';
-        const packEmojis = animal.pack.map(p => ANIMALS[p].emoji).join('  ');
-        ctx.fillText(packEmojis, canvas.width / 2, y);
-
-        // Footer
-        ctx.font = '12px Arial';
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.4)';
-        ctx.fillText('DopaBrain.com', canvas.width / 2, canvas.height - 20);
+        canvas.width = 1080;
+        canvas.height = 1350;
+        await this.paintPoster(canvas);
     }
 
-    generateStoryCardCanvas() {
+    async generateStoryCardCanvas() {
         const story = document.createElement('canvas');
         story.width = 1080;
         story.height = 1920;
-        const ctx = story.getContext('2d');
-        const key = this.result.key;
-        const animal = this.result.data;
-        const biomeColors = {
-            forest: ['#0b3d1e', '#1b4332', '#2d6a4f'],
-            ocean: ['#03045e', '#023e8a', '#0077b6'],
-            mountain: ['#1e1b2e', '#2b2d42', '#495057'],
-            desert: ['#4a2c17', '#7f5539', '#b08968']
-        };
-        const palette = biomeColors[this.selectedBiome] || ['#0f0f23', '#1a1a2e', '#2d1b4e'];
-        const grad = ctx.createLinearGradient(0, 0, 1080, 1920);
-        grad.addColorStop(0, palette[0]);
-        grad.addColorStop(0.55, palette[1]);
-        grad.addColorStop(1, palette[2]);
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, 1080, 1920);
-
-        ctx.fillStyle = 'rgba(0, 0, 0, 0.32)';
-        ctx.fillRect(0, 0, 1080, 1920);
-
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
-        ctx.beginPath();
-        ctx.arc(540, 620, 320, 0, Math.PI * 2);
-        ctx.fill();
-
-        ctx.textAlign = 'center';
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
-        ctx.font = 'bold 34px Arial';
-        ctx.fillText('DOPABRAIN · SPIRIT ANIMAL', 540, 160);
-
-        ctx.fillStyle = '#ffffff';
-        ctx.font = 'bold 46px Arial';
-        ctx.fillText(i18n.t('result.wilderness_spoken'), 540, 250);
-
-        ctx.font = '220px Arial';
-        ctx.fillText(animal.emoji, 540, 660);
-
-        ctx.fillStyle = '#e0aaff';
-        ctx.font = 'bold 74px Arial';
-        ctx.fillText(i18n.t('animals.' + key + '.name'), 540, 860);
-
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
-        ctx.font = 'bold 34px Arial';
-        ctx.fillText(BIOMES[this.selectedBiome].emoji + ' ' + i18n.t('biome.' + this.selectedBiome), 540, 935);
-
-        ctx.fillStyle = '#f8f9fa';
-        ctx.font = 'bold 32px Arial';
-        const traitText = animal.traits.map(t => '#' + i18n.t('traits.' + t)).join('   ');
-        ctx.fillText(traitText, 540, 1040);
-
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';
-        ctx.font = '32px Arial';
-        const desc = i18n.t('animals.' + key + '.description') || '';
-        const words = desc.split(' ');
-        let line = '';
-        let y = 1150;
-        words.forEach(word => {
-            const testLine = line + word + ' ';
-            if (ctx.measureText(testLine).width > 860) {
-                ctx.fillText(line.trim(), 540, y);
-                line = word + ' ';
-                y += 48;
-            } else {
-                line = testLine;
-            }
-        });
-        if (line.trim()) ctx.fillText(line.trim(), 540, y);
-
-        ctx.fillStyle = '#e0aaff';
-        ctx.font = 'bold 30px Arial';
-        ctx.fillText(i18n.t('result.your_pack'), 540, 1480);
-        ctx.font = '68px Arial';
-        ctx.fillText(animal.pack.map(p => ANIMALS[p].emoji).join('   '), 540, 1570);
-
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.55)';
-        ctx.font = 'bold 28px Arial';
-        ctx.fillText('dopabrain.com/animal-personality/', 540, 1810);
+        await this.paintPoster(story);
         return story;
     }
 
-    downloadResultImage() {
-        const storyCanvas = this.generateStoryCardCanvas();
+    async paintPoster(canvas) {
+        const key = this.result.key;
+        const biome = this.selectedBiome;
+        const animal = this.result.data;
+        const [art, ...pack] = await loadArt([key, ...animal.pack]);
+        const headFont = "'Black Han Sans', 'Arial Black', Impact, sans-serif";
+        const headWeight = /^(zh|ja|hi|ru)/.test(document.documentElement.lang) ? '800 ' : '';
+        const bodyFont = "'Noto Sans KR', Arial, sans-serif";
+        const name = i18n.t('animals.' + key + '.name');
+        if (document.fonts && document.fonts.load) await document.fonts.load("100px 'Black Han Sans'", name).catch(() => {});
+        const ctx = canvas.getContext('2d');
+        const W = canvas.width;
+        const H = canvas.height;
+        const tall = H > 1500;
+        ctx.fillStyle = { forest: '#FFD21F', ocean: '#8FD3FF', mountain: '#FF9EC4', desert: '#C8F0D4' }[biome] || '#FFD21F';
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = 'rgba(17, 17, 17, 0.13)';
+        for (let y = 0; y < H; y += 30) for (let x = 0; x < W; x += 30) { ctx.beginPath(); ctx.arc(x, y, 4, 0, Math.PI * 2); ctx.fill(); }
+        const size = tall ? 900 : 700;
+        const top = tall ? 170 : 60;
+        if (art) ctx.drawImage(art, (W - size) / 2, top, size, size);
+
+        const boxTop = top + size - 6;
+        const boxHeight = H - boxTop - (tall ? 190 : 110);
+        ctx.fillStyle = '#111111';
+        ctx.fillRect(72, boxTop + 16, W - 120, boxHeight);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(56, boxTop, W - 120, boxHeight);
+        ctx.lineWidth = 10;
+        ctx.strokeStyle = '#111111';
+        ctx.strokeRect(56, boxTop, W - 120, boxHeight);
+
+        const left = 100;
+        const width = W - 210;
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'alphabetic';
+        ctx.fillStyle = '#111111';
+        let nameSize = 150;
+        do { ctx.font = headWeight + nameSize + 'px ' + headFont; nameSize -= 6; } while (ctx.measureText(name).width > width - 250 && nameSize > 60);
+        ctx.fillText(name, left, boxTop + 160);
+        pack.forEach((img, i) => { if (img) ctx.drawImage(img, W - 330 + i * 120, boxTop + 40, 112, 112); });
+
+        const wrap = (text, y, font, step, maxLines) => {
+            ctx.font = font;
+            const units = /\s/.test(text.trim()) ? text.split(/(\s+)/) : Array.from(text);
+            let line = '';
+            let lines = 0;
+            for (const unit of units) {
+                if (ctx.measureText(line + unit).width > width && line) {
+                    lines += 1;
+                    ctx.fillText(line.trim(), left, y);
+                    y += step;
+                    line = '';
+                    if (lines === maxLines) return y;
+                }
+                line += unit;
+            }
+            if (line.trim()) { ctx.fillText(line.trim(), left, y); y += step; }
+            return y;
+        };
+        ctx.fillStyle = '#1F3FBF';
+        let y = wrap(animal.traits.map(t => '#' + i18n.t('traits.' + t).replace(/\s+/g, '')).join('  '), boxTop + 226, '700 36px ' + bodyFont, 48, 2);
+        ctx.fillStyle = '#111111';
+        wrap(i18n.t('animals.' + key + '.description'), y + 14, '500 36px ' + bodyFont, 52, Math.floor((boxTop + boxHeight - y - 40) / 52));
+        ctx.textAlign = 'center';
+        ctx.font = '700 34px ' + bodyFont;
+        ctx.fillText('dopabrain.com/animal-personality', W / 2, H - (tall ? 90 : 34));
+    }
+
+    async downloadResultImage() {
+        const storyCanvas = await this.generateStoryCardCanvas();
         const link = document.createElement('a');
         link.href = storyCanvas.toDataURL('image/png');
         link.download = `spirit-animal-${this.result.key}-story.png`;
@@ -973,7 +902,7 @@ class WildernessSurvivalApp {
     }
 
     friendAnimalMarkup(key) {
-        return `<span class="friend-animal"><span class="friend-emoji" aria-hidden="true">${ANIMALS[key].emoji}</span><span data-i18n="animals.${key}.name">${i18n.t('animals.' + key + '.name')}</span></span>`;
+        return `<span class="friend-animal"><span class="friend-emoji" aria-hidden="true">${animalImg(key)}</span><span data-i18n="animals.${key}.name">${i18n.t('animals.' + key + '.name')}</span></span>`;
     }
 
     showFriendInvite() {
