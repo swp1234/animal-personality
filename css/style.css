@@ -1651,3 +1651,6 @@ body {
 [data-domain="persona"][data-theme="dark"] .result-animal-icon img { background: #FFD21F; border: 3px solid var(--t-ink); margin-bottom: 14px; }
 [data-domain="persona"] .result-title { font-size: clamp(30px, 11vw, 48px) !important; max-width: 100%; overflow-wrap: anywhere; }
 [data-domain="persona"] .biome-title { font-weight: var(--x-head-weight) !important; }
+
+/* Opened from a friend link: their animal leads and the start button stays in view. */
+#homeScreen:has(#friendInvite:not([hidden])) .cast-grid { display: none; }
