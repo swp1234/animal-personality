@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • Wie Temperament, Wachsamkeit und Sensibilität Stärken prägen.",
     "readPill": "Buch ansehen ↗",
     "disclosure": "Hinweis zu Affiliate-Links: Als Amazon-Partner verdient DopaBrain an qualifizierten Käufen, ohne Mehrkosten für dich."
+  },
+  "friend": {
+    "invite_title": "Das Tier deines Kontakts",
+    "invite_text": "Mach den Test und sieh, wie gut eure beiden Tiere zusammenpassen.",
+    "match_title": "Ihr beide",
+    "same": "Dasselbe Tier. Ihr entscheidet euch im selben Moment oft gleich.",
+    "pack": "Ein Rudel. Gemeinsam seid ihr stärker.",
+    "rival": "Rivalen. Ihr geratet oft aneinander, aber langweilig wird es nie.",
+    "mixed": "Es ist kompliziert: Für die eine Seite ist es ein Rudel, für die andere Rivalität.",
+    "other": "Verschiedene Wege. Ihr seht jeweils, was die andere Seite übersieht.",
+    "send_title": "Mit anderen vergleichen",
+    "send_text": "Wer deinen Link öffnet, sieht dein Tier und nach dem Test, wie gut beide Tiere zusammenpassen. Der Link enthält dein Tier, nicht deine Antworten.",
+    "send_btn": "Link verschicken"
   }
 }

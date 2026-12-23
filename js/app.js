@@ -117,6 +117,7 @@ class WildernessSurvivalApp {
             this.loadRecommendations();
             this.setupTheme();
             this.renderBiomeCards();
+            this.showFriendInvite();
             this.startResultCarousel();
             this.trackIntroView();
             this.trackIntroCtaView();
@@ -203,7 +204,6 @@ class WildernessSurvivalApp {
     getShareUrl() {
         const lang = this.getCurrentLang();
         const resultKey = this.result?.key || 'unknown';
-        const biome = this.selectedBiome || this.result?.data?.biome || '';
         const baseHref = typeof i18n?.getSeoHref === 'function'
             ? i18n.getSeoHref(lang)
             : (lang ? `https://dopabrain.com/animal-personality/?lang=${lang}` : 'https://dopabrain.com/animal-personality/');
@@ -213,9 +213,7 @@ class WildernessSurvivalApp {
             url.searchParams.set('utm_source', 'share');
             url.searchParams.set('utm_medium', 'animal_result');
             url.searchParams.set('utm_campaign', 'animal_mx');
-            url.searchParams.set('utm_content', resultKey);
             if (resultKey !== 'unknown') url.searchParams.set('animal_result', resultKey);
-            if (biome) url.searchParams.set('animal_biome', biome);
             return url.toString();
         } catch (error) {
             console.warn('Share URL build failed:', error.message);
@@ -372,6 +370,7 @@ class WildernessSurvivalApp {
         this.shareKakaoBtn = document.getElementById('shareKakaoBtn');
         this.shareTwitterBtn = document.getElementById('shareTwitterBtn');
         this.shareUrlBtn = document.getElementById('shareUrlBtn');
+        this.sendFriendBtn = document.getElementById('sendFriendBtn');
         this.langToggle = document.getElementById('lang-toggle');
         this.langMenu = document.getElementById('lang-menu');
         this.langOptions = document.querySelectorAll('.lang-option');
@@ -402,6 +401,9 @@ class WildernessSurvivalApp {
         this.shareKakaoBtn.addEventListener('click', () => this.shareKakao());
         this.shareTwitterBtn.addEventListener('click', () => this.shareTwitter());
         this.shareUrlBtn.addEventListener('click', () => this.shareUrl());
+        this.sendFriendBtn.addEventListener('click', () => this.sendToFriend());
+        // Without the Kakao SDK this button only copies the link; the send button covers that.
+        this.shareKakaoBtn.hidden = !window.Kakao;
         this.primaryRelatedCta?.addEventListener('click', () => {
             this.trackEvent('animal_primary_cta_click', {
                 app_name: 'animal-personality',
@@ -595,6 +597,7 @@ class WildernessSurvivalApp {
         this.calculateResult();
         this.switchScreen(this.scenarioScreen, this.resultScreen);
         this.displayResult();
+        if (this.getFriendKey()) this.trackEvent('animal_friend_match', { app_name: 'animal-personality' });
 
         this.trackEvent('result_view', {
             app_name: 'animal-personality',
@@ -634,6 +637,7 @@ class WildernessSurvivalApp {
         const animal = this.result.data;
         const key = this.result.key;
         this.resultShareUrl = this.getShareUrl();
+        this.showFriendMatch();
 
         // Set biome background
         const resultBg = document.getElementById('resultBg');
@@ -936,6 +940,60 @@ class WildernessSurvivalApp {
         const params = this.getShareEventParams('clipboard', { share_url: shareUrl });
         this.trackEvent('animal_copy_open', params);
         this.copyShareUrl(shareUrl, 'clipboard', this.shareUrlBtn);
+    }
+
+    async sendToFriend() {
+        const url = this.resultShareUrl || this.getShareUrl();
+        const animal = i18n.t('animals.' + this.result.key + '.name') + ' ' + this.result.data.emoji;
+        const text = i18n.t('share.twitter_text').replace('{animal}', animal);
+        if (!navigator.share) {
+            this.copyShareUrl(url, 'friend_copy', this.sendFriendBtn);
+            return;
+        }
+        try {
+            await navigator.share({ text, url });
+            this.trackEvent('share', this.getShareEventParams('friend_native'));
+        } catch (error) {
+            if (error.name !== 'AbortError') this.copyShareUrl(url, 'friend_copy', this.sendFriendBtn);
+        }
+    }
+
+    // =========== FRIEND COMPARISON ===========
+    getFriendKey() {
+        const key = new URLSearchParams(window.location.search).get('animal_result');
+        return Object.hasOwn(ANIMALS, key) ? key : null;
+    }
+
+    getRelation(a, b) {
+        if (a === b) return 'same';
+        const pack = ANIMALS[a].pack.includes(b) || ANIMALS[b].pack.includes(a);
+        const rival = ANIMALS[a].rival === b || ANIMALS[b].rival === a;
+        if (pack && rival) return 'mixed';
+        return pack ? 'pack' : rival ? 'rival' : 'other';
+    }
+
+    friendAnimalMarkup(key) {
+        return `<span class="friend-animal"><span class="friend-emoji" aria-hidden="true">${ANIMALS[key].emoji}</span><span data-i18n="animals.${key}.name">${i18n.t('animals.' + key + '.name')}</span></span>`;
+    }
+
+    showFriendInvite() {
+        const friend = this.getFriendKey();
+        if (!friend) return;
+        document.getElementById('friendInviteAnimals').innerHTML = this.friendAnimalMarkup(friend);
+        document.getElementById('friendInvite').hidden = false;
+        this.trackEvent('animal_friend_open', { app_name: 'animal-personality' });
+    }
+
+    showFriendMatch() {
+        const friend = this.getFriendKey();
+        if (!friend) return null;
+        const relation = this.getRelation(this.result.key, friend);
+        document.getElementById('friendMatchAnimals').innerHTML = this.friendAnimalMarkup(this.result.key) + this.friendAnimalMarkup(friend);
+        const text = document.getElementById('friendMatchText');
+        text.dataset.i18n = 'friend.' + relation;
+        text.textContent = i18n.t('friend.' + relation);
+        document.getElementById('friendMatch').hidden = false;
+        return relation;
     }
 
     // =========== NAVIGATION ===========

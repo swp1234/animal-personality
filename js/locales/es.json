@@ -306,10 +306,10 @@
     "shadow_work": "Trabajo de Sombra"
   },
   "share": {
-    "copied": "Enlace copiado!",
-    "download_success": "Imagen descargada!",
-    "twitter_text": "Mi resultado fue {animal}. Haz el test y dime cual te sale.",
-    "native_text": "Mi resultado fue {animal}. Haz el test y dime cual te sale."
+    "copied": "¡Enlace copiado!",
+    "download_success": "¡Imagen descargada!",
+    "twitter_text": "Mi resultado fue {animal}. Haz el test y dime cuál te sale.",
+    "native_text": "Mi resultado fue {animal}. Haz el test y dime cuál te sale."
   },
   "accessibility": {
     "skipMain": "Ir al contenido"
@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • Cómo el temperamento y la sensibilidad forman fortalezas reales.",
     "readPill": "Ver libro ↗",
     "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
+  },
+  "friend": {
+    "invite_title": "El animal de tu amistad",
+    "invite_text": "Haz el test y descubre cómo se llevan vuestros dos animales.",
+    "match_title": "Tú y tu amistad",
+    "same": "El mismo animal. Soléis elegir lo mismo en el mismo momento.",
+    "pack": "La misma manada. Juntos tenéis más fuerza.",
+    "rival": "Rivales. Chocáis a menudo, pero nunca os aburrís.",
+    "mixed": "Es complicado: una parte dice manada y la otra dice rival.",
+    "other": "Caminos distintos. Cada parte ve lo que a la otra se le escapa.",
+    "send_title": "Compara con alguien",
+    "send_text": "Quien abra tu enlace verá tu animal y, al terminar el test, cómo se llevan los dos. El enlace lleva tu animal, no tus respuestas.",
+    "send_btn": "Enviar a alguien"
   }
 }

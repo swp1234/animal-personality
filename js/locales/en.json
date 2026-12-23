@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • How temperament, vigilance, and sensitivity shape our strengths.",
     "readPill": "View Book ↗",
     "disclosure": "Affiliate disclosure: As an Amazon Associate, DopaBrain earns from qualifying purchases, at no extra cost to you."
+  },
+  "friend": {
+    "invite_title": "Your friend's animal",
+    "invite_text": "Take the test to see how your two animals get along.",
+    "match_title": "You and your friend",
+    "same": "Same animal. You tend to make the same call at the same moment.",
+    "pack": "Same pack. You are stronger when you travel together.",
+    "rival": "Rivals. You clash often, but you are never bored.",
+    "mixed": "It is complicated. One of you says pack, the other says rival.",
+    "other": "Different paths. Each of you notices what the other misses.",
+    "send_title": "Compare with a friend",
+    "send_text": "When a friend opens your link, they see your animal. After the test, they see how the two animals get along. The link carries your animal, not your answers.",
+    "send_btn": "Send to a friend"
   }
 }

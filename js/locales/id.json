@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • Bagaimana temperamen dan kepekaan membentuk kekuatan diri.",
     "readPill": "Lihat Buku ↗",
     "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+  },
+  "friend": {
+    "invite_title": "Hewan temanmu",
+    "invite_text": "Ikuti tesnya dan lihat bagaimana kedua hewan kalian bergaul.",
+    "match_title": "Kamu dan temanmu",
+    "same": "Hewan yang sama. Kalian sering mengambil pilihan yang sama di saat yang sama.",
+    "pack": "Satu kawanan. Kalian lebih kuat saat berjalan bersama.",
+    "rival": "Rival. Kalian sering beradu, tapi tidak pernah bosan.",
+    "mixed": "Agak rumit: yang satu bilang kawanan, yang lain bilang rival.",
+    "other": "Jalan yang berbeda. Kalian melihat hal yang dilewatkan satu sama lain.",
+    "send_title": "Bandingkan dengan teman",
+    "send_text": "Saat temanmu membuka tautan, ia melihat hewanmu. Setelah tes, ia melihat hubungan kedua hewan. Tautan hanya memuat hewanmu, bukan jawabanmu.",
+    "send_btn": "Kirim ke teman"
   }
 }

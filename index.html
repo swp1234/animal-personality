@@ -287,6 +287,12 @@
                     </div>
                 </div>
 
+                <div class="result-card friend-card" id="friendInvite" hidden>
+                    <p class="friend-label" data-i18n="friend.invite_title">친구의 동물</p>
+                    <div class="friend-animals" id="friendInviteAnimals"></div>
+                    <p class="friend-text" data-i18n="friend.invite_text">테스트를 마치면 두 동물이 어떤 사이인지 알려 드려요.</p>
+                </div>
+
                 <button id="startBtn" class="btn btn-primary btn-large" data-i18n="btn.start">나의 영혼 동물은?</button>
 
                 <div class="home-description" data-i18n="home.description">
@@ -399,6 +405,12 @@
                 <h2 class="result-title" id="resultTitle"></h2>
                 <p class="result-subtitle" id="resultSubtitle"></p>
 
+                <div class="result-card friend-card" id="friendMatch" hidden>
+                    <p class="friend-label" data-i18n="friend.match_title">나와 친구</p>
+                    <div class="friend-animals" id="friendMatchAnimals"></div>
+                    <p class="friend-text" id="friendMatchText"></p>
+                </div>
+
                 <div class="trait-cards" id="traitCards">
                     <!-- 4 trait cards rendered by JS -->
                 </div>
@@ -438,6 +450,12 @@
                         <span id="primary-related-cta-text" data-i18n="result.nextStepCta">다음 테스트 시작</span>
                     </a>
                 </section>
+
+                <div class="result-card friend-card">
+                    <p class="friend-label" data-i18n="friend.send_title">친구와 비교하기</p>
+                    <p class="friend-text" data-i18n="friend.send_text">친구가 링크를 열면 내 동물이 보이고, 테스트를 마치면 두 동물의 사이를 알려 줘요. 링크에는 동물만 담기고 내 답변은 담기지 않아요.</p>
+                    <button id="sendFriendBtn" class="btn btn-primary" type="button" data-i18n="friend.send_btn">친구에게 보내기</button>
+                </div>
 
                 <div class="share-buttons">
                     <button id="downloadBtn" class="btn btn-secondary" data-i18n="btn.download">이미지 다운로드</button>
@@ -552,6 +570,5 @@
     </script>
     <script src="/portal/js/tool-story-card.js" defer></script>
     <script src="/portal/js/cross-promo.js" defer></script>
-    <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>
 </html>

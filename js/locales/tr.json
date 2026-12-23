@@ -306,10 +306,10 @@
     "shadow_work": "Gölge Çalışması"
   },
   "share": {
-    "copied": "Baglanti kopyalandi!",
-    "download_success": "Gorsel indirildi!",
-    "twitter_text": "Ruh hayvanim {animal}! Seninki ne?",
-    "native_text": "Ruh hayvanim {animal}!"
+    "copied": "Bağlantı kopyalandı!",
+    "download_success": "Görsel indirildi!",
+    "twitter_text": "Ruh hayvanım {animal}! Seninki ne?",
+    "native_text": "Ruh hayvanım {animal}!"
   },
   "accessibility": {
     "skipMain": "Icerige atla"
@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • Mizaç, dikkat ve duyarlılığın nasıl güç yarattığını inceler.",
     "readPill": "Kitabı Gör ↗",
     "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+  },
+  "friend": {
+    "invite_title": "Arkadaşının hayvanı",
+    "invite_text": "Testi bitir, iki hayvanın nasıl anlaştığını gör.",
+    "match_title": "Sen ve arkadaşın",
+    "same": "Aynı hayvan. Aynı anda aynı seçimi yapmaya yatkınsınız.",
+    "pack": "Aynı sürü. Birlikteyken daha güçlüsünüz.",
+    "rival": "Rakipsiniz. Sık sık çatışırsınız ama hiç sıkılmazsınız.",
+    "mixed": "Biraz karışık: biriniz sürü diyor, diğeriniz rakip.",
+    "other": "Farklı yollar. Birinizin kaçırdığını diğeriniz fark eder.",
+    "send_title": "Arkadaşınla karşılaştır",
+    "send_text": "Arkadaşın bağlantıyı açınca hayvanını, testten sonra da iki hayvanın nasıl anlaştığını görür. Bağlantıda yalnızca hayvanın var, cevapların yok.",
+    "send_btn": "Arkadaşına gönder"
   }
 }

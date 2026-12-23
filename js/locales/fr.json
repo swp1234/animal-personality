@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • Comment tempérament et vigilance façonnent nos forces.",
     "readPill": "Voir le livre ↗",
     "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
+  },
+  "friend": {
+    "invite_title": "L'animal de la personne qui t'invite",
+    "invite_text": "Fais le test et découvre comment vos deux animaux s’entendent.",
+    "match_title": "Vous deux",
+    "same": "Le même animal. Vous faites souvent le même choix au même moment.",
+    "pack": "La même meute. Ensemble, vous êtes plus forts.",
+    "rival": "Rivaux. Vous vous heurtez souvent, mais sans jamais vous ennuyer.",
+    "mixed": "C’est compliqué : d’un côté on dit meute, de l’autre on dit rival.",
+    "other": "Des chemins différents. Chacun voit ce que l’autre laisse passer.",
+    "send_title": "Comparer à deux",
+    "send_text": "La personne qui ouvre ton lien voit ton animal puis, après le test, comment les deux s’entendent. Le lien contient ton animal, pas tes réponses.",
+    "send_btn": "Envoyer le lien"
   }
 }

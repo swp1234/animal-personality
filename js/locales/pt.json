@@ -308,8 +308,8 @@
   "share": {
     "copied": "Link copiado!",
     "download_success": "Imagem baixada!",
-    "twitter_text": "Meu animal espiritual e {animal}! Qual e o seu?",
-    "native_text": "Meu animal espiritual e {animal}!"
+    "twitter_text": "Meu animal espiritual é {animal}! Qual é o seu?",
+    "native_text": "Meu animal espiritual é {animal}!"
   },
   "accessibility": {
     "skipMain": "Ir para o conteudo"
@@ -368,5 +368,18 @@
     "book2Desc": "Susan Cain • Como temperamento, atenção e sensibilidade moldam forças.",
     "readPill": "Ver livro ↗",
     "disclosure": "Aviso de afiliação: como associado da Amazon, o DopaBrain ganha comissão por compras qualificadas, sem custo extra para você."
+  },
+  "friend": {
+    "invite_title": "O animal do seu amigo ou amiga",
+    "invite_text": "Faça o teste e veja como os dois animais se dão.",
+    "match_title": "Vocês dois",
+    "same": "O mesmo animal. Vocês costumam fazer a mesma escolha no mesmo momento.",
+    "pack": "A mesma matilha. Juntos, vocês ficam mais fortes.",
+    "rival": "Rivais. Vocês batem de frente, mas nunca ficam no tédio.",
+    "mixed": "É complicado: um lado diz matilha, o outro diz rival.",
+    "other": "Caminhos diferentes. Cada um percebe o que o outro deixa passar.",
+    "send_title": "Compare com alguém",
+    "send_text": "Quem abrir seu link verá seu animal e, depois do teste, como os dois animais se dão. O link leva seu animal, não suas respostas.",
+    "send_btn": "Enviar para alguém"
   }
 }

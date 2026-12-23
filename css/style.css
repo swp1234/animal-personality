@@ -1594,3 +1594,13 @@ body {
 /* Fade the result backdrop out and keep the heading clear of the fixed buttons. */
 .result-bg { -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
 #resultScreen, #biomeScreen { padding-top: 72px; }
+
+/* Friend comparison */
+[hidden] { display: none !important; }
+.friend-card { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.friend-label { margin: 0; font-size: 16px; font-weight: 700; color: var(--text-primary); }
+.friend-text { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-primary); }
+.friend-animals { display: flex; justify-content: center; gap: 32px; }
+.friend-animal { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 15px; font-weight: 600; color: var(--text-primary); }
+.friend-emoji { font-size: 48px; line-height: 1.1; }
+.friend-card .btn { width: 100%; min-height: 48px; }
