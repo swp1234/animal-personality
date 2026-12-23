@@ -102,18 +102,18 @@ class WildernessSurvivalApp {
         this.resultShareUrl = '';
         this.introCtaViewed = false;
         this.recommendationPriority = {
-            wolf: ['stress-check', 'stress-type', 'hsp-test', 'future-self', 'attachment-style', 'iq-test', 'soul-age', 'kpop-position'],
-            bear: ['stress-check', 'hsp-test', 'attachment-style', 'future-self', 'stress-type', 'soul-age', 'iq-test', 'kpop-position'],
-            fox: ['future-self', 'iq-test', 'kpop-position', 'stress-check', 'attachment-style', 'stress-type', 'hsp-test', 'soul-age'],
-            dolphin: ['attachment-style', 'hsp-test', 'kpop-position', 'future-self', 'stress-check', 'soul-age', 'stress-type', 'iq-test'],
-            cat: ['hsp-test', 'stress-type', 'attachment-style', 'future-self', 'stress-check', 'soul-age', 'iq-test', 'kpop-position'],
-            owl: ['iq-test', 'hsp-test', 'future-self', 'stress-type', 'stress-check', 'soul-age', 'attachment-style', 'kpop-position'],
-            eagle: ['future-self', 'iq-test', 'stress-check', 'attachment-style', 'stress-type', 'kpop-position', 'soul-age', 'hsp-test'],
-            lion: ['future-self', 'kpop-position', 'attachment-style', 'stress-check', 'iq-test', 'stress-type', 'soul-age', 'hsp-test'],
-            dragon: ['future-self', 'stress-type', 'iq-test', 'stress-check', 'attachment-style', 'soul-age', 'kpop-position', 'hsp-test'],
-            rabbit: ['hsp-test', 'attachment-style', 'stress-check', 'future-self', 'soul-age', 'stress-type', 'kpop-position', 'iq-test'],
-            butterfly: ['future-self', 'kpop-position', 'attachment-style', 'hsp-test', 'soul-age', 'stress-check', 'stress-type', 'iq-test'],
-            unicorn: ['future-self', 'soul-age', 'attachment-style', 'hsp-test', 'kpop-position', 'stress-type', 'stress-check', 'iq-test']
+            wolf: ['stress-check', 'hsp-test', 'future-self', 'attachment-style', 'iq-test', 'soul-age', 'kpop-position'],
+            bear: ['stress-check', 'hsp-test', 'attachment-style', 'future-self', 'soul-age', 'iq-test', 'kpop-position'],
+            fox: ['future-self', 'iq-test', 'kpop-position', 'stress-check', 'attachment-style', 'hsp-test', 'soul-age'],
+            dolphin: ['attachment-style', 'hsp-test', 'kpop-position', 'future-self', 'stress-check', 'soul-age', 'iq-test'],
+            cat: ['hsp-test', 'attachment-style', 'future-self', 'stress-check', 'soul-age', 'iq-test', 'kpop-position'],
+            owl: ['iq-test', 'hsp-test', 'future-self', 'stress-check', 'soul-age', 'attachment-style', 'kpop-position'],
+            eagle: ['future-self', 'iq-test', 'stress-check', 'attachment-style', 'kpop-position', 'soul-age', 'hsp-test'],
+            lion: ['future-self', 'kpop-position', 'attachment-style', 'stress-check', 'iq-test', 'soul-age', 'hsp-test'],
+            dragon: ['future-self', 'iq-test', 'stress-check', 'attachment-style', 'soul-age', 'kpop-position', 'hsp-test'],
+            rabbit: ['hsp-test', 'attachment-style', 'stress-check', 'future-self', 'soul-age', 'kpop-position', 'iq-test'],
+            butterfly: ['future-self', 'kpop-position', 'attachment-style', 'hsp-test', 'soul-age', 'stress-check', 'iq-test'],
+            unicorn: ['future-self', 'soul-age', 'attachment-style', 'hsp-test', 'kpop-position', 'stress-check', 'iq-test']
         };
         this.init();
     }
