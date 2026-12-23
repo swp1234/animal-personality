@@ -120,6 +120,7 @@ class WildernessSurvivalApp {
             this.startResultCarousel();
             this.trackIntroView();
             this.trackIntroCtaView();
+            if (new URLSearchParams(window.location.search).get('start') === '1') this.startJourney();
         } catch (e) {
             console.error('App init error:', e);
         } finally {
