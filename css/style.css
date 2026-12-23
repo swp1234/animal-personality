@@ -1590,3 +1590,7 @@ body {
     }
     .result-text { color: black; }
 }
+
+/* Fade the result backdrop out and keep the heading clear of the fixed buttons. */
+.result-bg { -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+#resultScreen, #biomeScreen { padding-top: 72px; }
