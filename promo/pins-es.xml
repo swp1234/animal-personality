@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>DopaBrain: test de animales</title>
+    <link>https://dopabrain.com/animal-personality/?lang=es</link>
+    <description>DopaBrain: test de animales</description>
+    <language>es</language>
+    <item>
+      <title>¿Manada o rivales? Compara tu animal con el de tu amigo</title>
+      <link>https://dopabrain.com/animal-personality/?lang=es&amp;utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=friend_match_es&amp;utm_content=fox_bear</link>
+      <guid isPermaLink="false">animal-fox_bear-es</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Hice este test gratis: recorre 6 escenas en la naturaleza y descubre cuál de los 12 animales te toca. Luego envía tu enlace y mira si sois manada o rivales. Es para divertirse, sin registro.</description>
+      <enclosure url="https://dopabrain.com/animal-personality/promo/animal-fox-bear-es.png" type="image/png" length="171926"/>
+    </item>
+    <item>
+      <title>12 animales. ¿Cuál te toca?</title>
+      <link>https://dopabrain.com/animal-personality/?lang=es&amp;utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=friend_match_es&amp;utm_content=cast</link>
+      <guid isPermaLink="false">animal-cast-es</guid>
+      <pubDate>Wed, 23 Dec 2026 15:10:00 GMT</pubDate>
+      <description>¿Zorro, búho, dragón? Hice un test gratis de 2 minutos con 6 decisiones en la naturaleza y 12 resultados ilustrados. Es un juego, no una prueba psicológica.</description>
+      <enclosure url="https://dopabrain.com/animal-personality/promo/animal-cast-es.png" type="image/png" length="265622"/>
+    </item>
+  </channel>
+</rss>
