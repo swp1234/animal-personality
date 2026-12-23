@@ -1,4 +1,4 @@
-const CACHE_NAME = 'animal-personality-v7-storycard-bridge225-pngld';
+const CACHE_NAME = 'animal-personality-v8-storycard-bridge225-pngld';
 const URLS_TO_CACHE = [
   './',
   './index.html',
