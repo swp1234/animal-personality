@@ -280,37 +280,7 @@ class WildernessSurvivalApp {
             this.showTemporaryButtonText(button, 'share.copied');
         };
 
-        if (navigator.clipboard?.writeText) {
-            navigator.clipboard.writeText(shareUrl)
-                .then(onSuccess)
-                .catch((error) => {
-                    this.trackEvent('animal_copy_link_error', {
-                        ...params,
-                        error_name: error?.name || 'clipboard_error'
-                    });
-                });
-            return;
-        }
-
-        const textarea = document.createElement('textarea');
-        textarea.value = shareUrl;
-        textarea.setAttribute('readonly', '');
-        textarea.style.position = 'fixed';
-        textarea.style.opacity = '0';
-        document.body.appendChild(textarea);
-        textarea.select();
-
-        try {
-            document.execCommand('copy');
-            onSuccess();
-        } catch (error) {
-            this.trackEvent('animal_copy_link_error', {
-                ...params,
-                error_name: error?.name || 'exec_copy_error'
-            });
-        } finally {
-            textarea.remove();
-        }
+        SaveShare.copy(shareUrl).then((copied) => { if (copied) onSuccess(); });
     }
 
     prioritizeRelatedCards() {
@@ -567,6 +537,7 @@ class WildernessSurvivalApp {
     }
 
     makeChoice(choice, scenario) {
+        if (this.choices[this.currentScenario]) return; // a second Enter must not count twice
         const scoring = choice === 'A' ? scenario.choiceA : scenario.choiceB;
         this.trackEvent('animal_choice_select', {
             app_name: 'animal-personality',
@@ -869,16 +840,14 @@ class WildernessSurvivalApp {
 
     async downloadResultImage() {
         const storyCanvas = await this.generateStoryCardCanvas();
-        const link = document.createElement('a');
-        link.href = storyCanvas.toDataURL('image/png');
-        link.download = `spirit-animal-${this.result.key}-story.png`;
-        link.click();
+        // Browsers inside other apps cannot download: the picture is shown there to be saved by hand.
+        const downloaded = SaveShare.download(SaveShare.png(storyCanvas), `spirit-animal-${this.result.key}-story.png`);
 
         const params = this.getShareEventParams('download', { save_surface: 'result_story_1080x1920' });
         this.trackEvent('save_image', params);
         this.trackEvent('animal_save_click', params);
 
-        this.showTemporaryButtonText(this.downloadBtn, 'share.download_success');
+        if (downloaded) this.showTemporaryButtonText(this.downloadBtn, 'share.download_success');
     }
 
     shareKakao() {
