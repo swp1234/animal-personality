@@ -1,10 +1,11 @@
 {
   "meta": {
+    "title": "Test de personnalité animale - trouvez votre animal totem | DopaBrain",
     "description": "Quel est votre animal totem ? 🦁 Découvrez-le à travers un voyage de survie en pleine nature. Lequel des 12 types êtes-vous ? Test de personnalité immersif !",
     "keywords": "animal totem, test de personnalité, survie en nature, personnalité animale",
-    "og_title": "Votre Animal Totem 🦁 Voyage de Survie",
+    "og_title": "Test de personnalité animale - trouvez votre animal totem | DopaBrain",
     "og_description": "Découvrez votre animal totem à travers des scénarios de survie en pleine nature !",
-    "twitter_title": "Votre Animal Totem 🦁 Voyage de Survie",
+    "twitter_title": "Test de personnalité animale - trouvez votre animal totem | DopaBrain",
     "twitter_description": "Découvrez votre animal totem avec des scénarios de survie !"
   },
   "loader": {
@@ -14,8 +15,8 @@
     "language": "Choisir la langue"
   },
   "home": {
-    "title": "Voyage de Survie Sauvage",
-    "subtitle": "Vous êtes entré dans la nature sauvage. Vos instincts de survie révéleront votre animal totem.",
+    "title": "Test de personnalité animale",
+    "subtitle": "Vous voilà en pleine nature sauvage. Vos instincts de survie révéleront votre animal totem.",
     "description": "Vivez 6 scénarios de survie dans 4 biomes pour découvrir votre animal totem. Suivez vos instincts — la nature donnera la réponse.",
     "resultTease": "🦁 La plupart des gens obtiennent...",
     "quickStrip": "⏱ ~2 min · 🐾 12 archétypes animaux · 🌲 4 biomes"
@@ -222,63 +223,63 @@
   "animals": {
     "wolf": {
       "name": "Loup",
-      "description": "Vous êtes un esprit d'indépendance mystérieuse. Vous suivez votre propre chemin et formez des liens profonds avec quelques élus.",
-      "characteristics": "Tempérament indépendant et énigmatique. Préfère son propre chemin, formant des connexions profondes avec des compagnons loyaux."
+      "description": "Vous avez un esprit indépendant et mystérieux. Vous suivez votre propre chemin et tissez des liens profonds avec quelques personnes choisies.",
+      "characteristics": "Vous avez un tempérament indépendant et un peu énigmatique. Vous préférez votre propre chemin et restez proche de quelques personnes loyales."
     },
     "bear": {
       "name": "Ours",
       "description": "Vous êtes fiable et digne de confiance. Votre présence stable apporte du réconfort à ceux qui vous entourent.",
-      "characteristics": "Nature fiable et protectrice. Se déplace lentement mais sûrement, avec un instinct naturel de protection."
+      "characteristics": "Vous êtes une personne fiable et protectrice. Vous avancez lentement mais sûrement, avec un instinct naturel de protection."
     },
     "fox": {
       "name": "Renard",
-      "description": "Vous êtes rusé et créatif. Votre pensée flexible mène à des solutions uniques.",
-      "characteristics": "Rusé et créatif. Brise les conventions et résout les problèmes à sa façon."
+      "description": "Vous avez de la ruse et de la créativité. Votre pensée flexible mène à des solutions uniques.",
+      "characteristics": "Vous avez l'esprit vif et créatif. Vous bousculez les conventions et résolvez les problèmes à votre façon."
     },
     "dolphin": {
       "name": "Dauphin",
       "description": "Vous avez un cœur chaleureux et une empathie profonde. Votre gentillesse illumine tout autour de vous.",
-      "characteristics": "Gentil et émotionnellement perspicace. Comprend facilement les sentiments des autres, cherche harmonie et paix."
+      "characteristics": "Vous avez de la gentillesse et une grande finesse émotionnelle. Vous comprenez facilement les sentiments des autres et cherchez l'harmonie."
     },
     "cat": {
       "name": "Chat",
       "description": "Vous êtes une âme élégante et indépendante. Vous vivez à votre propre rythme, révélant des émotions profondes quand cela compte.",
-      "characteristics": "Indépendant mais émotionnellement nuancé. Agit selon ses propres termes, montrant ses vrais sentiments aux moments cruciaux."
+      "characteristics": "Vous tenez à votre indépendance, avec beaucoup de nuances dans les émotions. Vous agissez selon vos propres règles et montrez ce que vous ressentez aux moments importants."
     },
     "owl": {
       "name": "Hibou",
       "description": "Vous possédez une sagesse profonde et de la perspicacité. Votre observation silencieuse et vos conseils ont une valeur immense.",
-      "characteristics": "Sage, préfère la réflexion profonde. Observe en silence mais offre des conseils perspicaces."
+      "characteristics": "Vous aimez réfléchir en profondeur. Vous observez en silence, mais vos conseils tombent juste."
     },
     "eagle": {
       "name": "Aigle",
-      "description": "Vous êtes un stratège avec une vision exceptionnelle. Vous voyez la vue d'ensemble et agissez avec précision.",
-      "characteristics": "Perceptif et orienté vers les objectifs. Juge les situations de haut avec des capacités analytiques et intuitives."
+      "description": "Vous avez le sens de la stratégie et une vision exceptionnelle. Vous voyez l'ensemble et agissez avec précision.",
+      "characteristics": "Vous percevez vite les choses et gardez votre but en vue. Vous regardez les situations de haut, avec analyse et intuition."
     },
     "lion": {
       "name": "Lion",
-      "description": "Vous êtes un leader né. Votre bravoure et votre charisme inspirent les autres à suivre.",
-      "characteristics": "Leader confiant et audacieux. Poursuit ses objectifs avec une volonté forte et de la passion."
+      "description": "Vous avez le leadership dans le sang. Votre bravoure et votre charisme donnent envie de vous suivre.",
+      "characteristics": "Vous avancez avec assurance et audace. Vous poursuivez vos objectifs avec une volonté forte et de la passion."
     },
     "dragon": {
       "name": "Dragon",
       "description": "Vous possédez une puissance et un mysticisme extraordinaires. Votre influence et votre vision peuvent transformer le monde.",
-      "characteristics": "Puissant, mystérieux et charismatique. Rêve grand et s'efforce d'accomplir l'extraordinaire."
+      "characteristics": "Vous dégagez de la puissance, du mystère et du charisme. Vous rêvez en grand et visez l'extraordinaire."
     },
     "rabbit": {
       "name": "Lapin",
-      "description": "Vous êtes sensible et attentionné. Votre empathie et votre prévenance approfondissent chaque relation.",
-      "characteristics": "Doux avec des émotions sensibles. Réflexes rapides et grande vigilance, cherchant toujours la sécurité."
+      "description": "Vous avez de la sensibilité et de l'attention pour les autres. Votre empathie et votre prévenance approfondissent chaque relation.",
+      "characteristics": "Vous avez de la douceur et des émotions sensibles. Vos réflexes sont rapides, votre vigilance est grande et vous cherchez toujours la sécurité."
     },
     "butterfly": {
       "name": "Papillon",
       "description": "Vous aimez la beauté et la créativité. Votre inspiration rend tout plus lumineux et coloré.",
-      "characteristics": "Embrasse le changement et recherche la beauté. Aspire à des expériences diverses, ajoutant de la créativité à la vie."
+      "characteristics": "Vous accueillez le changement et recherchez la beauté. Vous avez soif d'expériences variées et mettez de la créativité dans la vie."
     },
     "unicorn": {
       "name": "Licorne",
-      "description": "Vous possédez une unicité magique. Vos croyances pures et votre créativité rendent le monde plus beau.",
-      "characteristics": "Tempérament rare et spécial. Idéaliste avec un noyau intérieur fort."
+      "description": "Vous avez quelque chose d'unique et de magique. Vos convictions sincères et votre créativité rendent le monde plus beau.",
+      "characteristics": "Vous avez un tempérament rare et spécial. Vous tenez à vos idéaux, avec une grande force intérieure."
     }
   },
   "result": {
@@ -308,7 +309,7 @@
   "share": {
     "copied": "Lien copié !",
     "download_success": "Image téléchargée !",
-    "twitter_text": "Mon animal totem est {animal} ! Et le vôtre ?",
+    "twitter_text": "Mon animal totem est {animal} ! Et le tien ?",
     "native_text": "Mon animal totem est {animal} !"
   },
   "accessibility": {
@@ -339,7 +340,7 @@
     "forestTitle": "🌲 Forêt — Adaptabilité & instinct",
     "forestDesc": "Loup (loyauté & instinct), Ours (protection & force), Renard (ruse & agilité)",
     "oceanTitle": "🌊 Océan — Profondeur & harmonie sociale",
-    "oceanDesc": "Dauphin (empathie & sociabilité), Chat (indépendance & intuition), Chouette (sagesse & analyse)",
+    "oceanDesc": "Dauphin (empathie & sociabilité), Chat (indépendance & intuition), Hibou (sagesse & analyse)",
     "mountainTitle": "🏔️ Montagne — Vision & détermination",
     "mountainDesc": "Aigle (lucidité stratégique), Lion (courage & leadership), Dragon (ambition & puissance)",
     "desertTitle": "🏜️ Désert — Résilience & métamorphose",
@@ -369,8 +370,8 @@
     "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
   },
   "friend": {
-    "invite_title": "L'animal de la personne qui t'invite",
-    "invite_text": "Fais le test et découvre comment vos deux animaux s’entendent.",
+    "invite_title": "L'animal de la personne qui vous invite",
+    "invite_text": "Faites le test et découvrez comment vos deux animaux s’entendent.",
     "match_title": "Vous deux",
     "same": "Le même animal. Vous faites souvent le même choix au même moment.",
     "pack": "La même meute. Ensemble, vous êtes plus forts.",
@@ -378,7 +379,7 @@
     "mixed": "C’est compliqué : d’un côté on dit meute, de l’autre on dit rival.",
     "other": "Des chemins différents. Chacun voit ce que l’autre laisse passer.",
     "send_title": "Comparer à deux",
-    "send_text": "La personne qui ouvre ton lien voit ton animal puis, après le test, comment les deux s’entendent. Le lien contient ton animal, pas tes réponses.",
+    "send_text": "La personne qui ouvre votre lien voit votre animal puis, après le test, comment les deux s’entendent. Le lien contient votre animal, pas vos réponses.",
     "send_btn": "Envoyer le lien"
   },
   "reading": {

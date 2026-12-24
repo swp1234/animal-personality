@@ -1,10 +1,11 @@
 {
   "meta": {
+    "title": "Animal Personality Test - Find Your Spirit Animal | DopaBrain",
     "description": "What is your spirit animal? 🦁 Discover your spirit animal through a wilderness survival journey. Which of 12 animal types are you? An immersive personality test!",
     "keywords": "spirit animal test, personality test, wilderness survival, animal personality, personality types, viral test",
-    "og_title": "Your Spirit Animal 🦁 Wilderness Survival Journey",
+    "og_title": "Animal Personality Test - Find Your Spirit Animal | DopaBrain",
     "og_description": "Discover your spirit animal through immersive wilderness survival scenarios! 12 animal types await.",
-    "twitter_title": "Your Spirit Animal 🦁 Wilderness Survival Journey",
+    "twitter_title": "Animal Personality Test - Find Your Spirit Animal | DopaBrain",
     "twitter_description": "Discover your spirit animal through wilderness survival scenarios!"
   },
   "loader": {
@@ -14,7 +15,7 @@
     "language": "Select Language"
   },
   "home": {
-    "title": "Wilderness Survival Journey",
+    "title": "Animal Personality Test",
     "subtitle": "You've wandered into the wilderness. Your survival instincts will reveal your spirit animal.",
     "description": "Experience 6 survival scenarios across 4 biomes to discover your spirit animal. Follow your instincts — the wilderness will reveal the answer.",
     "resultTease": "🦁 Most people get...",

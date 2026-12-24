@@ -1,10 +1,11 @@
 {
   "meta": {
+    "title": "Hayvan Kişilik Testi - Ruh hayvanını bul | DopaBrain",
     "description": "Ruh hayvanın ne? 🦁 Vahşi doğada hayatta kalma yolculuğuyla ruh hayvanını keşfet. 12 hayvan türünün hangisisin?",
     "keywords": "ruh hayvanı testi, kişilik testi, vahşi doğa hayatta kalma, hayvan kişiliği",
-    "og_title": "Ruh Hayvanın 🦁 Vahşi Doğa Yolculuğu",
+    "og_title": "Hayvan Kişilik Testi - Ruh hayvanını bul | DopaBrain",
     "og_description": "Vahşi doğa hayatta kalma senaryolarıyla ruh hayvanını keşfet!",
-    "twitter_title": "Ruh Hayvanın 🦁 Vahşi Doğa Yolculuğu",
+    "twitter_title": "Hayvan Kişilik Testi - Ruh hayvanını bul | DopaBrain",
     "twitter_description": "Vahşi doğa senaryolarıyla ruh hayvanını keşfet!"
   },
   "loader": {
@@ -14,9 +15,9 @@
     "language": "Dil Seçin"
   },
   "home": {
-    "title": "Vahşi Doğa Hayatta Kalma Yolculuğu",
+    "title": "Hayvan Kişilik Testi",
     "subtitle": "Vahşi doğaya adım attın. Hayatta kalma içgüdülerin ruh hayvanını ortaya çıkaracak.",
-    "description": "4 biyomda 6 hayatta kalma senaryosu deneyimleyerek ruh hayvanını keşfet. İçgüdülerini takip et — vahşi doğa cevabı verecek.",
+    "description": "4 farklı doğa ortamında 6 hayatta kalma sahnesi yaşa ve ruh hayvanını keşfet. İçgüdülerini takip et, cevabı vahşi doğa verecek.",
     "resultTease": "🦁 Çoğu kişinin sonucu...",
     "quickStrip": "⏱ ~2 dk · 🐾 12 hayvan arketipi · 🌲 4 biyom"
   },
@@ -49,22 +50,22 @@
   "scenarios": {
     "forest": {
       "0": {
-        "text": "Gece aniden bastırır.",
+        "text": "Gece aniden bastırıyor.",
         "a": "Sığınak kur",
         "b": "Ay ışığında ilerlemeye devam et"
       },
       "1": {
-        "text": "Yakınlarda bir hırıldama duyarsın.",
-        "a": "Yerinde dur",
+        "text": "Yakından bir hırlama duyuyorsun.",
+        "a": "Geri çekilme, karşısında dur",
         "b": "Ağaca tırman"
       },
       "2": {
-        "text": "Bir dere bulursun.",
-        "a": "Aşağı akışı takip et",
-        "b": "Kal ve kamp kur"
+        "text": "Bir dere buluyorsun.",
+        "a": "Akıntı yönünde ilerle",
+        "b": "Burada kal ve kamp kur"
       },
       "3": {
-        "text": "Başka bir yaratık yaklaşır.",
+        "text": "Başka bir canlı yaklaşıyor.",
         "a": "Sessizce gözle",
         "b": "Varlığını belli et"
       },
@@ -74,105 +75,105 @@
         "b": "Dallardan çatı yap"
       },
       "5": {
-        "text": "Yukarıda yiyecek görürsün.",
+        "text": "Yüksekte yiyecek görüyorsun.",
         "a": "Tırmanıp al",
-        "b": "Yerde ara"
+        "b": "Yerde başka bir şey ara"
       }
     },
     "ocean": {
       "0": {
         "text": "Dalgalar güçleniyor.",
-        "a": "Dalgalara bin",
+        "a": "Dalgaların üstünde kay",
         "b": "Sakin sular ara"
       },
       "1": {
-        "text": "Bir balık sürüsü görürsün.",
-        "a": "Dal",
+        "text": "Bir balık sürüsü görüyorsun.",
+        "a": "Aralarına dal",
         "b": "Yüzeyde sabırla bekle"
       },
       "2": {
-        "text": "Uzakta bir ada belirir.",
+        "text": "Uzakta bir ada görünüyor.",
         "a": "Yüzerek git",
         "b": "Açık denizde kal"
       },
       "3": {
-        "text": "Akım seni çeker.",
+        "text": "Akıntı seni çekiyor.",
         "a": "Kendini akıntıya bırak",
-        "b": "Karşı koy"
+        "b": "Akıntıya karşı yüz"
       },
       "4": {
-        "text": "Suyun üzerine gece düşer.",
-        "a": "Suda süzül ve dinlen",
+        "text": "Denizin üstüne gece çöküyor.",
+        "a": "Suyun üstünde kalıp dinlen",
         "b": "Yüzmeye devam et"
       },
       "5": {
-        "text": "Başka bir yaratık çıkar.",
+        "text": "Başka bir canlı su yüzüne çıkıyor.",
         "a": "Merakla yaklaş",
         "b": "Mesafeni koru"
       }
     },
     "mountain": {
       "0": {
-        "text": "Yol ikiye ayrılır.",
+        "text": "Yol ikiye ayrılıyor.",
         "a": "Dik kısayolu seç",
-        "b": "Uzun güvenli yolu takip et"
+        "b": "Uzun ama güvenli yolu izle"
       },
       "1": {
-        "text": "Sıcaklık hızla düşer.",
+        "text": "Sıcaklık hızla düşüyor.",
         "a": "Tırmanmaya devam et",
         "b": "Sığınak bul ve bekle"
       },
       "2": {
-        "text": "Bir kartal tepede döner.",
+        "text": "Tepende bir kartal dönüyor.",
         "a": "Onu takip et",
         "b": "Kendi rotanı çiz"
       },
       "3": {
-        "text": "Uçurum kenarında duruyorsun.",
+        "text": "Bir uçurumun kenarındasın.",
         "a": "Aşağı bak",
         "b": "Zirveye odaklan"
       },
       "4": {
-        "text": "Sis basar.",
+        "text": "Sis bastırıyor.",
         "a": "İçgüdüne güven",
-        "b": "Dağılmasını bekle"
+        "b": "Sisin dağılmasını bekle"
       },
       "5": {
         "text": "Bir platoya ulaştın.",
         "a": "Dinlen ve etrafına bak",
-        "b": "Zirveye devam et"
+        "b": "Zirveye doğru devam et"
       }
     },
     "desert": {
       "0": {
         "text": "Güneş kavuruyor.",
         "a": "Gece yolculuk yap",
-        "b": "Sıcakta ilerle"
+        "b": "Sıcağa rağmen ilerle"
       },
       "1": {
-        "text": "Bir vaha bulursun.",
+        "text": "Bir vaha buluyorsun.",
         "a": "Bol bol iç",
         "b": "İdareli iç"
       },
       "2": {
-        "text": "Kum fırtınası yaklaşır.",
+        "text": "Kum fırtınası yaklaşıyor.",
         "a": "Kuma sokul ve bekle",
-        "b": "Kaya sığınak bul"
+        "b": "Kayalık bir sığınak bul"
       },
       "3": {
-        "text": "Kumda izler görürsün.",
-        "a": "Onları takip et",
-        "b": "Kendi yolunu yap"
+        "text": "Kumda ayak izleri görüyorsun.",
+        "a": "İzleri takip et",
+        "b": "Kendi yolunu çiz"
       },
       "4": {
-        "text": "Yıldızlar çıkar.",
-        "a": "Onlarla yol bul",
-        "b": "Geceyi kamp yap"
+        "text": "Yıldızlar çıkıyor.",
+        "a": "Yönünü yıldızlarla bul",
+        "b": "Kamp kurup geceyi geçir"
       },
       "5": {
-        "text": "Serap mi gerçek mi?",
-        "a": "Araştır",
-        "b": "Duyularına güven"
+        "text": "Serap mı, gerçek mi?",
+        "a": "Gidip bak",
+        "b": "Hislerine güven"
       }
     }
   },
@@ -185,18 +186,18 @@
     "protection": "Koruma",
     "patience": "Sabır",
     "warmth": "Sıcaklık",
-    "cleverness": "Zeka",
-    "adaptability": "Uyum",
+    "cleverness": "Zekâ",
+    "adaptability": "Uyum Yeteneği",
     "charm": "Cazibe",
     "creativity": "Yaratıcılık",
     "empathy": "Empati",
-    "social": "Sosyal",
-    "harmony": "Uyum",
-    "playfulness": "Neşeli",
+    "social": "Sosyallik",
+    "harmony": "Ahenk",
+    "playfulness": "Neşe",
     "elegance": "Zarafet",
     "intuition": "Sezgi",
     "wisdom": "Bilgelik",
-    "insight": "Icsgorü",
+    "insight": "İçgörü",
     "analysis": "Analiz",
     "vision": "Vizyon",
     "strategy": "Strateji",
@@ -206,11 +207,11 @@
     "courage": "Cesaret",
     "charisma": "Karizma",
     "determination": "Kararlılık",
-    "power": "Güc",
+    "power": "Kudret",
     "ambition": "Hırs",
     "influence": "Etki",
     "sensitivity": "Hassasiyet",
-    "gentleness": "Şefkat",
+    "gentleness": "Naziklik",
     "transformation": "Dönüşüm",
     "freedom": "Özgürlük",
     "beauty": "Güzellik",
@@ -222,63 +223,63 @@
   "animals": {
     "wolf": {
       "name": "Kurt",
-      "description": "Sen gizemli bir bağımsızlık ruhusun. Kendi yolunda yürürken az sayıda insanla derin bağlar kurarsın.",
-      "characteristics": "Bağımsız ve gizemli mizaç. Kendi yolunu tercih eder, sadık yoldaşlarla derin bağlar kurar."
+      "description": "Gizemli ve bağımsız bir ruhsun. Kendi yolunda yürür, az sayıda insanla derin bağlar kurarsın.",
+      "characteristics": "Bağımsız ve gizemli bir mizaç. Kendi yolundan gitmeyi sever, sadık birkaç kişiyle derin bağlar kurar."
     },
     "bear": {
       "name": "Ayı",
-      "description": "Güvenilir ve sağlamsın. İstikrarın çevrene rahatlık verir.",
-      "characteristics": "Güvenilir ve koruyucu doğası var. Yavaş ama emin hareket eder, koruma içgüdüsü taşır."
+      "description": "Güvenilir ve sağlam birisin. Sakin duruşun çevrendekileri rahatlatır.",
+      "characteristics": "Güvenilir ve koruyucu bir yapısı var. Yavaş ama emin adımlarla ilerler, başkalarını koruma içgüdüsü taşır."
     },
     "fox": {
       "name": "Tilki",
-      "description": "Kurnaz ve yaratıcısın. Esnek düşüncen benzersiz çözümler bulur.",
-      "characteristics": "Kurnaz ve yaratıcı. Kuralları kırar ve sorunları kendine özgü şekilde çözer."
+      "description": "Zeki ve yaratıcısın. Esnek düşünür, kendine özgü çözümler bulursun.",
+      "characteristics": "Zeki ve yaratıcı. Kuralların dışına çıkar, sorunları kendine özgü biçimde çözer."
     },
     "dolphin": {
       "name": "Yunus",
-      "description": "Sıcak bir kalbin ve derin bir empatin var. İyiliğin çevreni aydınlatır.",
-      "characteristics": "Nazik ve duygusal açıdan algılı. Başkalarının duygularını kolayca anlar, uyum ve barış arar."
+      "description": "Sıcak bir kalbin ve güçlü bir empatin var. İyiliğin çevreni aydınlatır.",
+      "characteristics": "Nazik ve duygulara karşı duyarlı. Başkalarının hislerini kolayca anlar, uyum ve huzur arar."
     },
     "cat": {
       "name": "Kedi",
       "description": "Zarif ve bağımsız bir ruhsun. Kendi ritminle yaşarsın, önemli anlarda derin duygularını gösterirsin.",
-      "characteristics": "Bağımsız ama duygusal olarak incelikli. Kendi şartlarında hareket eder, önemli anlarda gerçek duygularını gösterir."
+      "characteristics": "Bağımsız ama duygularını incelikle gösterir. Kendi bildiği gibi hareket eder, önemli anlarda içini açar."
     },
     "owl": {
       "name": "Baykuş",
-      "description": "Derin bilgelik ve içgörüye sahipsin. Sessiz gözlem ve tavsiyelerin büyük değer taşır.",
-      "characteristics": "Bilge, derin düşünmeyi tercih eder. Sessizce gözler ama içgörülü rehberlik sunar."
+      "description": "Derin bir bilgeliğin ve içgörün var. Sessiz gözlemlerin ve tavsiyelerin çok değerli.",
+      "characteristics": "Bilge, derin düşünmeyi sever. Sessizce gözler ama yerinde tavsiyeler verir."
     },
     "eagle": {
       "name": "Kartal",
-      "description": "Olağanüstü vizyona sahip bir stratejistsin. Büyük resmi görür ve hassas davranırsın.",
-      "characteristics": "Algılı ve hedefe yönelik. Durumu yüksekten değerlendirir, analitik ve sezgisel yetenekleri birleştirir."
+      "description": "Uzağı gören bir stratejistsin. Büyük resmi görür, isabetli hareket edersin.",
+      "characteristics": "Gözlem gücü yüksek ve hedefe odaklı. Durumu yukarıdan değerlendirir, analizle sezgiyi birleştirir."
     },
     "lion": {
       "name": "Aslan",
-      "description": "Doğal bir lidersin. Cesaretin ve karizman başkalarını takip etmeye ilham verir.",
-      "characteristics": "Kendine güvenen ve cesur lider. Güçlü irade ve tutkuyla hedeflere ulaşır."
+      "description": "Doğal bir lidersin. Cesaretin ve karizmanla başkalarına yol gösterebilirsin.",
+      "characteristics": "Kendine güvenen, cesur bir lider. Güçlü iradesi ve tutkusuyla hedeflerinin peşinden gider."
     },
     "dragon": {
       "name": "Ejderha",
-      "description": "Olağanüstü güç ve gizemliliğe sahipsin. Etkin ve vizyonun dünyayı değiştirebilir.",
-      "characteristics": "Güçlü, gizemli ve karizmatik. Büyük hayaller kurar ve olağanüstü işleri başarmayı hedefler."
+      "description": "Olağanüstü bir gücün ve gizemli bir havan var. Etkin ve vizyonun dünyayı değiştirebilir.",
+      "characteristics": "Güçlü, gizemli ve karizmatik. Büyük hayaller kurar, olağanüstü işler başarmak ister."
     },
     "rabbit": {
       "name": "Tavşan",
       "description": "Hassas ve özenlisin. Empatin ve düşünceliliğin her ilişkiyi derinleştirir.",
-      "characteristics": "Yumuşak ve hassas duygulara sahip. Hızlı refleks ve yüksek uyanıklık, güvenlik arar."
+      "characteristics": "Yumuşak huylu ve hassas. Çabuk tepki verir, hep tetiktedir ve güvende olmak ister."
     },
     "butterfly": {
       "name": "Kelebek",
       "description": "Güzellik ve yaratıcılığı seversin. İlhamın her şeyi daha parlak ve renkli kılar.",
-      "characteristics": "Değişimi benimser ve güzelliği kovalar. Çeşitli deneyimler arar, hayata yaratıcılık katar."
+      "characteristics": "Değişimi sever, güzelliğin peşinden gider. Farklı deneyimler arar, hayata yaratıcılık ve renk katar."
     },
     "unicorn": {
       "name": "Tekboynuz",
-      "description": "Büyülü bir benzersizliğe sahipsin. Saf inançların ve yaratıcılığın dünyayı güzelleştirir.",
-      "characteristics": "Nadir ve özel mizaç. Güçlü bir iç çekirdeğe sahip idealist."
+      "description": "Büyülü bir farklılığın var. Saf inancın ve yaratıcılığın dünyayı güzelleştirir.",
+      "characteristics": "Nadir ve özel bir mizaç. İdealist, aynı zamanda içi güçlü."
     }
   },
   "result": {
@@ -288,16 +289,16 @@
     "your_rival": "Rakibin",
     "moreTests": "Daha fazla test keşfet",
     "nextStepLabel": "Önerilen Sonraki Adım",
-    "nextStepDesc": "Ruh hayvanı sonucunuza en uygun takip testini başlatın.",
+    "nextStepDesc": "Ruh hayvanı sonucuna en uygun bir sonraki teste geç.",
     "nextStepCta": "Sonraki Testi Başlat",
     "jumpToMore": "Daha Fazlasını Gör"
   },
   "rec": {
     "title": "Diğer eğlenceli testler",
     "brain_type": "Beyin Tipi",
-    "mbti_love": "MBTI Aşk",
-    "dream_fortune": "Rüya/Şans",
-    "color_personality": "Renk Kişilik",
+    "mbti_love": "MBTI ve Aşk",
+    "dream_fortune": "Rüya ve Fal",
+    "color_personality": "Renk Kişiliği",
     "emotion_temp": "Duygu Sıcaklığı",
     "hsp_test": "HSP Testi",
     "stress_check": "Stres Testi",
@@ -317,7 +318,7 @@
   "related": {
     "colorPersonality": "Renk Kişiliği",
     "brainType": "Beyin Tipi",
-    "mbtiLove": "MBTI Aşk",
+    "mbtiLove": "MBTI ve Aşk",
     "burnoutTest": "Tükenmişlik Testi",
     "stressResponse": "Stres Tepkisi",
     "anxietyType": "Kaygı Tipi",
@@ -332,9 +333,9 @@
     "stressType": "Stres Tipi"
   },
   "guide": {
-    "summaryTitle": "📖 Bu test hayvanınızı nasıl seçiyor",
+    "summaryTitle": "📖 Bu test hayvanını nasıl seçiyor",
     "frameworkTitle": "Puanlar ve sonuç",
-    "frameworkText": "Bir ortam seçtiğinizde orada yaşayan üç hayvan aday olur. Altı sahnedeki her cevap bu hayvanlara 0 ile 2 arasında puan verir ve en çok puanı alan hayvan gösterilir. Puanlar eşitse bunu da belirtiriz. Puanları ve yorumları eğlence olsun, biraz da kendinize bakın diye kendimiz yazdık. Bu, bilimsel olarak sınanmış bir kişilik testi değildir.",
+    "frameworkText": "Bir ortam seçtiğinde orada yaşayan üç hayvan aday olur. Altı sahnedeki her cevap bu hayvanlara 0 ile 2 arasında puan verir ve en çok puanı alan hayvan gösterilir. Puanlar eşitse bunu da belirtiriz. Puanları ve yorumları eğlence olsun, biraz da kendine bak diye kendimiz yazdık. Bu, bilimsel olarak sınanmış bir kişilik testi değildir.",
     "biomesTitle": "4 Biyom ve 12 Hayatta Kalma Arketipi",
     "forestTitle": "🌲 Orman — Uyum Yeteneği & Sezgi",
     "forestDesc": "Kurt (sadakat & içgüdü), Ayı (koruma & güç), Tilki (kurnazlık & çeviklik)",
@@ -345,16 +346,16 @@
     "desertTitle": "🏜️ Çöl — Dayanıklılık & Dönüşüm",
     "desertDesc": "Tavşan (duyarlılık & hız), Kelebek (değişim & yaratıcılık), Tekboynuz (saf idealizm)",
     "faqTitle": "Sıkça Sorulan Sorular (SSS)",
-    "faq1Q": "Q: Ruh hayvanı testi nasıl çalışır?",
-    "faq1A": "A: Dört ortamdan birini seçip altı sahneyi cevaplamanız yeterli. Sonuçta puan getiren cevapları, beklenmedik cevabı ve ikinci sıradaki hayvanı görürsünüz. Böylece neden o hayvanın çıktığı anlaşılır.",
-    "faq2Q": "Q: Bu test klinik bir teşhis midir?",
-    "faq2A": "A: Hayır. Kişisel farkındalık ve eğlence amaçlı hazırlanmış olup tıbbi veya psikolojik bir teşhis niteliği taşımaz.",
-    "faq3Q": "Q: MBTI veya Beş Faktör modellerinden farkı nedir?",
-    "faq3A": "A: MBTI veya Beş Faktör gibi kişiliği ölçmeye çalışan bir araç değildir. Hayali sahnelere verdiğiniz cevapları hayvanlara benzeterek yorumlayan bir oyundur.",
-    "faq4Q": "Q: Cevaplarım saklanıyor veya paylaşılıyor mu?",
-    "faq4A": "A: Hayır. Tüm işlemler tarayıcınızda yerel olarak gerçekleşir; sunuculara veri aktarılmaz.",
-    "faq5Q": "Q: Zamanla ruh hayvanım değişebilir mi?",
-    "faq5A": "A: Evet. Yaşam evreleriniz, stres düzeyiniz ve deneyimleriniz geliştikçe içgüdüsel başa çıkma stratejileriniz de değişebilir.",
+    "faq1Q": "S: Ruh hayvanı testi nasıl çalışır?",
+    "faq1A": "C: Dört ortamdan birini seçip altı sahneyi cevaplaman yeterli. Sonuçta puan getiren cevapları, beklenmedik cevabı ve ikinci sıradaki hayvanı görürsün. Böylece neden o hayvanın çıktığı anlaşılır.",
+    "faq2Q": "S: Bu test klinik bir teşhis mi?",
+    "faq2A": "C: Hayır. Kendine bakman ve eğlenmen için hazırlandı; tıbbi ya da psikolojik bir teşhisin yerini tutmaz.",
+    "faq3Q": "S: MBTI ya da Beş Faktör modelinden farkı ne?",
+    "faq3A": "C: MBTI ya da Beş Faktör gibi kişiliği ölçmeye çalışan bir araç değil. Hayali sahnelere verdiğin cevapları hayvanlara benzeterek yorumlayan bir oyun.",
+    "faq4Q": "S: Cevaplarım saklanıyor veya paylaşılıyor mu?",
+    "faq4A": "C: Hayır. Her şey kendi tarayıcında hesaplanır; cevapların ve puanların sunucuya gönderilmez.",
+    "faq5Q": "S: Zamanla ruh hayvanım değişebilir mi?",
+    "faq5A": "C: Evet. Hayatındaki döneme ve stres düzeyine göre seni çeken ortam ve içgüdülerin değişebilir, bu yüzden başka bir zaman başka bir hayvan çıkabilir.",
     "reviewDate": "Son güncelleme: Aralık 2026",
     "reviewTeam": "DopaBrain editörlüğü"
   },
@@ -366,7 +367,7 @@
     "book2Title": "Sessiz (Quiet)",
     "book2Desc": "Susan Cain • Mizaç, dikkat ve duyarlılığın nasıl güç yarattığını inceler.",
     "readPill": "Kitabı Gör ↗",
-    "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+    "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Sana ek maliyeti yoktur."
   },
   "friend": {
     "invite_title": "Arkadaşının hayvanı",
@@ -511,7 +512,7 @@
         },
         "1": {
           "a": "Güzel bir şey buldun ve tadını çıkardın. Yarını düşünüp bugünden kısmıyorsun.",
-          "b": "Bol olduğu halde birazını ayırdın. Kenarda bir şey olunca için rahat ediyor."
+          "b": "Bol olduğu hâlde birazını ayırdın. Kenarda bir şey olunca için rahat ediyor."
         },
         "2": {
           "a": "Yere çöküp geçmesini bekledin. Nasılsa bitecekse beklemek sana daha iyi geliyor.",

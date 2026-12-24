@@ -1,10 +1,11 @@
 {
   "meta": {
-    "description": "Apa hewan jiwamu? 🦁 Temukan melalui perjalanan bertahan hidup di alam liar. Yang mana dari 12 tipe? Tes kepribadian imersif!",
+    "title": "Tes Kepribadian Hewan - Temukan Hewan Jiwamu | DopaBrain",
+    "description": "Apa hewan jiwamu? 🦁 Temukan lewat perjalanan bertahan hidup di alam liar. Dari 12 hewan, mana yang paling mirip denganmu?",
     "keywords": "hewan jiwa, tes kepribadian, bertahan hidup alam liar, kepribadian hewan",
-    "og_title": "Hewan Jiwamu 🦁 Perjalanan Bertahan Hidup",
+    "og_title": "Tes Kepribadian Hewan - Temukan Hewan Jiwamu | DopaBrain",
     "og_description": "Temukan hewan jiwamu melalui skenario bertahan hidup di alam liar!",
-    "twitter_title": "Hewan Jiwamu 🦁 Perjalanan Bertahan Hidup",
+    "twitter_title": "Tes Kepribadian Hewan - Temukan Hewan Jiwamu | DopaBrain",
     "twitter_description": "Temukan hewan jiwamu dengan skenario bertahan hidup!"
   },
   "loader": {
@@ -14,9 +15,9 @@
     "language": "Pilih Bahasa"
   },
   "home": {
-    "title": "Perjalanan Bertahan Hidup di Alam Liar",
-    "subtitle": "Kamu telah masuk ke alam liar. Insting bertahan hidupmu akan mengungkap hewan jiwamu.",
-    "description": "Alami 6 skenario bertahan hidup di 4 bioma untuk menemukan hewan jiwamu. Ikuti instingmu — alam liar akan memberikan jawaban.",
+    "title": "Tes Kepribadian Hewan",
+    "subtitle": "Kamu telah masuk ke alam liar. Naluri bertahan hidupmu akan mengungkap hewan jiwamu.",
+    "description": "Jalani 6 situasi bertahan hidup di 4 alam yang berbeda dan temukan hewan jiwamu. Ikuti instingmu, alam liar yang akan memberi jawaban.",
     "resultTease": "🦁 Kebanyakan orang mendapat...",
     "quickStrip": "⏱ ~2 mnt · 🐾 12 arketipe hewan · 🌲 4 bioma"
   },
@@ -27,7 +28,7 @@
     "dolphin": "Lumba-lumba — Empati & Harmoni"
   },
   "btn": {
-    "start": "Hewan apa kamu?",
+    "start": "Kamu hewan apa?",
     "download": "Unduh Gambar",
     "share_kakao": "KakaoTalk",
     "share_twitter": "Twitter",
@@ -36,7 +37,7 @@
   },
   "biome": {
     "title": "Pilih lingkungan yang menarikmu",
-    "subtitle": "Pergi ke mana instingmu membimbing",
+    "subtitle": "Pergilah ke mana instingmu membawamu",
     "forest": "Hutan",
     "forest_desc": "Berjalan di antara pohon-pohon sunyi",
     "ocean": "Laut",
@@ -55,13 +56,13 @@
       },
       "1": {
         "text": "Terdengar geraman di dekatmu.",
-        "a": "Berdiri teguh",
+        "a": "Hadapi tanpa mundur",
         "b": "Panjat pohon"
       },
       "2": {
         "text": "Kamu menemukan sungai kecil.",
         "a": "Ikuti ke hilir",
-        "b": "Tinggal dan berkemah"
+        "b": "Tinggal di sini dan berkemah"
       },
       "3": {
         "text": "Makhluk lain mendekat.",
@@ -69,14 +70,14 @@
         "b": "Perlihatkan dirimu"
       },
       "4": {
-        "text": "Badai datang.",
+        "text": "Badai mendekat.",
         "a": "Cari gua",
-        "b": "Bangun kanopi dari ranting"
+        "b": "Buat atap dari ranting"
       },
       "5": {
-        "text": "Kamu melihat makanan di atas.",
+        "text": "Kamu melihat makanan di tempat tinggi.",
         "a": "Panjat untuk mengambilnya",
-        "b": "Cari di tanah"
+        "b": "Cari yang lain di tanah"
       }
     },
     "ocean": {
@@ -87,8 +88,8 @@
       },
       "1": {
         "text": "Kamu melihat sekumpulan ikan.",
-        "a": "Menyelam",
-        "b": "Tunggu sabar di permukaan"
+        "a": "Terjun ke dalamnya",
+        "b": "Tunggu dengan sabar di permukaan"
       },
       "2": {
         "text": "Sebuah pulau muncul di kejauhan.",
@@ -96,18 +97,18 @@
         "b": "Tetap di laut terbuka"
       },
       "3": {
-        "text": "Arus menarikmu.",
+        "text": "Arus menyeretmu.",
         "a": "Ikuti arus",
         "b": "Lawan arusnya"
       },
       "4": {
-        "text": "Malam turun di atas air.",
+        "text": "Malam turun di atas laut.",
         "a": "Mengapung dan istirahat",
         "b": "Terus berenang"
       },
       "5": {
-        "text": "Makhluk lain muncul.",
-        "a": "Mendekati dengan penasaran",
+        "text": "Makhluk lain muncul ke permukaan.",
+        "a": "Dekati karena penasaran",
         "b": "Jaga jarak"
       }
     },
@@ -115,7 +116,7 @@
       "0": {
         "text": "Jalan bercabang.",
         "a": "Ambil jalan pintas yang curam",
-        "b": "Ikuti jalur panjang yang aman"
+        "b": "Ikuti jalan panjang yang aman"
       },
       "1": {
         "text": "Suhu turun drastis.",
@@ -124,7 +125,7 @@
       },
       "2": {
         "text": "Seekor elang berputar di atas.",
-        "a": "Ikuti dia",
+        "a": "Ikuti elang itu",
         "b": "Tentukan jalanmu sendiri"
       },
       "3": {
@@ -133,9 +134,9 @@
         "b": "Fokus pada puncak"
       },
       "4": {
-        "text": "Kabut datang.",
+        "text": "Kabut mulai turun.",
         "a": "Percaya instingmu",
-        "b": "Tunggu sampai reda"
+        "b": "Tunggu sampai kabut hilang"
       },
       "5": {
         "text": "Kamu mencapai dataran tinggi.",
@@ -147,17 +148,17 @@
       "0": {
         "text": "Matahari menyengat.",
         "a": "Berjalan di malam hari",
-        "b": "Terobos panas"
+        "b": "Terus maju menembus panas"
       },
       "1": {
         "text": "Kamu menemukan oasis.",
-        "a": "Minum banyak",
-        "b": "Jatah dengan hati-hati"
+        "a": "Minum sepuasnya",
+        "b": "Minum sedikit demi sedikit, sisakan untuk nanti"
       },
       "2": {
         "text": "Badai pasir mendekat.",
         "a": "Berlindung di balik pasir dan tunggu",
-        "b": "Cari perlindungan batu"
+        "b": "Cari tempat berlindung di bebatuan"
       },
       "3": {
         "text": "Kamu melihat jejak di pasir.",
@@ -167,12 +168,12 @@
       "4": {
         "text": "Bintang-bintang muncul.",
         "a": "Cari arah dari bintang",
-        "b": "Berkemah untuk malam"
+        "b": "Berkemah malam ini"
       },
       "5": {
         "text": "Fatamorgana atau nyata?",
-        "a": "Selidiki",
-        "b": "Percaya indra"
+        "a": "Pergi memeriksanya",
+        "b": "Percaya perasaanmu"
       }
     }
   },
@@ -209,7 +210,7 @@
     "power": "Kekuasaan",
     "ambition": "Ambisi",
     "influence": "Pengaruh",
-    "sensitivity": "Sensitivitas",
+    "sensitivity": "Kepekaan",
     "gentleness": "Kelembutan",
     "transformation": "Transformasi",
     "freedom": "Kebebasan",
@@ -222,18 +223,18 @@
   "animals": {
     "wolf": {
       "name": "Serigala",
-      "description": "Kamu adalah jiwa yang misterius dan mandiri. Berjalan di jalanmu sendiri dan membentuk ikatan mendalam dengan sedikit orang.",
-      "characteristics": "Temperamen mandiri dan misterius. Lebih suka jalannya sendiri, membentuk koneksi mendalam dengan sahabat setia."
+      "description": "Kamu berjiwa misterius dan mandiri. Kamu berjalan di jalanmu sendiri dan menjalin ikatan yang dalam dengan sedikit orang.",
+      "characteristics": "Watak mandiri dan misterius. Suka menempuh jalannya sendiri, tapi punya hubungan yang dalam dengan beberapa sahabat setia."
     },
     "bear": {
       "name": "Beruang",
-      "description": "Kamu dapat diandalkan dan dipercaya. Kehadiranmu yang stabil memberi kenyamanan.",
-      "characteristics": "Sifat yang andal dan protektif. Bergerak pelan tapi pasti, dengan insting melindungi."
+      "description": "Kamu bisa diandalkan dan dipercaya. Ketenanganmu membuat orang di sekitarmu nyaman.",
+      "characteristics": "Bisa diandalkan dan suka melindungi. Bergerak pelan tapi pasti, dengan insting untuk menjaga orang lain."
     },
     "fox": {
       "name": "Rubah",
-      "description": "Kamu cerdik dan kreatif. Pemikiranmu yang fleksibel menemukan solusi unik.",
-      "characteristics": "Cerdik dan kreatif. Melanggar konvensi dan menyelesaikan masalah dengan caranya sendiri."
+      "description": "Kamu cerdik dan kreatif. Cara berpikirmu yang luwes menemukan solusi yang unik.",
+      "characteristics": "Cerdik dan kreatif. Keluar dari aturan dan menyelesaikan masalah dengan caranya sendiri."
     },
     "dolphin": {
       "name": "Lumba-lumba",
@@ -242,43 +243,43 @@
     },
     "cat": {
       "name": "Kucing",
-      "description": "Kamu jiwa yang elegan dan mandiri. Hidup dengan iramamu, menunjukkan emosi mendalam saat penting.",
-      "characteristics": "Mandiri namun bernuansa emosional. Bertindak sesuai keinginannya, menunjukkan perasaan sejati di momen krusial."
+      "description": "Kamu berjiwa anggun dan mandiri. Kamu hidup dengan iramamu sendiri dan menunjukkan perasaan terdalam di saat yang penting.",
+      "characteristics": "Mandiri, tapi halus dalam menunjukkan perasaan. Bertindak dengan caranya sendiri dan membuka isi hati di saat penting."
     },
     "owl": {
       "name": "Burung Hantu",
       "description": "Kamu memiliki kebijaksanaan dan wawasan yang dalam. Pengamatan dan nasihatmu sangat berharga.",
-      "characteristics": "Bijaksana, menyukai pemikiran mendalam. Mengamati diam-diam tapi memberikan bimbingan berwawasan."
+      "characteristics": "Bijaksana dan suka berpikir mendalam. Mengamati diam-diam, lalu memberi nasihat yang tajam."
     },
     "eagle": {
       "name": "Elang",
-      "description": "Kamu adalah ahli strategi dengan visi luar biasa. Melihat gambaran besar dan bertindak presisi.",
-      "characteristics": "Perseptif dan berorientasi tujuan. Menilai situasi dari ketinggian dengan kemampuan analitis dan intuitif."
+      "description": "Kamu ahli strategi dengan pandangan jauh. Kamu melihat gambaran besar dan bertindak dengan tepat.",
+      "characteristics": "Jeli dan terarah pada tujuan. Menilai situasi dari atas, memadukan analisis dan intuisi."
     },
     "lion": {
       "name": "Singa",
       "description": "Kamu adalah pemimpin alami. Keberanian dan karismamu menginspirasi orang lain.",
-      "characteristics": "Pemimpin yang percaya diri dan berani. Mengejar tujuan dengan kemauan kuat dan gairah."
+      "characteristics": "Pemimpin yang percaya diri dan berani. Mengejar tujuan dengan kemauan kuat dan semangat."
     },
     "dragon": {
       "name": "Naga",
-      "description": "Kamu memiliki kekuatan dan mistisisme luar biasa. Pengaruh dan visimu bisa mengubah dunia.",
-      "characteristics": "Kuat, misterius, dan karismatik. Bermimpi besar dan berjuang untuk hal-hal luar biasa."
+      "description": "Kamu punya kekuatan luar biasa dan aura misterius. Pengaruh dan visimu bisa mengubah dunia.",
+      "characteristics": "Kuat, misterius, dan karismatik. Bermimpi besar dan ingin mencapai hal-hal luar biasa."
     },
     "rabbit": {
       "name": "Kelinci",
-      "description": "Kamu sensitif dan perhatian. Empati dan perhatianmu memperdalam setiap hubungan.",
-      "characteristics": "Lembut dengan emosi sensitif. Refleks cepat dan waspada, selalu mencari keamanan."
+      "description": "Kamu peka dan perhatian. Empati dan kepedulianmu memperdalam setiap hubungan.",
+      "characteristics": "Lembut dan peka. Cepat bereaksi, selalu waspada, dan mencari rasa aman."
     },
     "butterfly": {
       "name": "Kupu-kupu",
       "description": "Kamu mencintai keindahan dan kreativitas. Inspirasimu membuat segalanya lebih cerah dan berwarna.",
-      "characteristics": "Merangkul perubahan dan mengejar keindahan. Mendambakan pengalaman beragam, menambahkan kreativitas."
+      "characteristics": "Menyukai perubahan dan mengejar keindahan. Ingin mencicipi banyak pengalaman, menambah kreativitas dan warna dalam hidup."
     },
     "unicorn": {
       "name": "Unicorn",
-      "description": "Kamu memiliki keunikan yang magis. Keyakinan murni dan kreativitasmu membuat dunia lebih indah.",
-      "characteristics": "Temperamen langka dan istimewa. Idealis dengan inti dalam yang kuat."
+      "description": "Kamu punya keistimewaan yang magis. Keyakinanmu yang murni dan kreativitasmu membuat dunia lebih indah.",
+      "characteristics": "Watak yang langka dan istimewa. Idealis dengan batin yang kuat."
     }
   },
   "result": {
@@ -288,16 +289,16 @@
     "your_rival": "Rivalmu",
     "moreTests": "Jelajahi tes lainnya",
     "nextStepLabel": "Langkah Selanjutnya",
-    "nextStepDesc": "Buka tes lanjutan yang paling sesuai dengan hasil hewan roh Anda.",
+    "nextStepDesc": "Lanjut ke tes yang paling sesuai dengan hasil hewan jiwamu.",
     "nextStepCta": "Mulai Tes Lanjutan",
     "jumpToMore": "Lihat Rekomendasi Lain"
   },
   "rec": {
     "title": "Tes seru lainnya",
     "brain_type": "Tipe Otak",
-    "mbti_love": "MBTI Cinta",
-    "dream_fortune": "Mimpi/Keberuntungan",
-    "color_personality": "Warna Kepribadian",
+    "mbti_love": "MBTI dan Cinta",
+    "dream_fortune": "Mimpi dan Ramalan",
+    "color_personality": "Kepribadian Warna",
     "emotion_temp": "Suhu Emosi",
     "hsp_test": "Tes HSP",
     "stress_check": "Cek Stres",
@@ -317,7 +318,7 @@
   "related": {
     "colorPersonality": "Kepribadian Warna",
     "brainType": "Tipe Otak",
-    "mbtiLove": "MBTI Cinta",
+    "mbtiLove": "MBTI dan Cinta",
     "burnoutTest": "Tes Burnout",
     "stressResponse": "Respons Stres",
     "anxietyType": "Tipe Kecemasan",
@@ -345,16 +346,16 @@
     "desertTitle": "🏜️ Gurun — Ketahanan & Transformasi",
     "desertDesc": "Kelinci (kepekaan & kelincahan), Kupu-kupu (perubahan & kreativitas), Unicorn (idealisme murni)",
     "faqTitle": "Pertanyaan yang Sering Diajukan (FAQ)",
-    "faq1Q": "Q: Bagaimana cara kerja tes kepribadian hewan roh?",
-    "faq1A": "A: Pilih satu dari empat bioma, lalu jawab enam adegan. Hasilnya menampilkan jawaban yang memberi poin, jawaban yang tak terduga, dan hewan di posisi kedua, jadi kamu tahu kenapa hewan itu yang muncul.",
-    "faq2Q": "Q: Apakah tes ini diagnosis klinis?",
-    "faq2A": "A: Tidak. Ini adalah latihan refleksi diri dan edukasi psikologis, bukan diagnosis medis atau psikologis.",
-    "faq3Q": "Q: Apa perbedaannya dengan MBTI atau Big Five?",
-    "faq3A": "A: Tes ini tidak mengukur kepribadian seperti MBTI atau Big Five. Ini permainan yang membaca pilihanmu di adegan khayalan lewat hewan.",
-    "faq4Q": "Q: Apakah jawaban saya disimpan?",
-    "faq4A": "A: Tidak. Seluruh pemrosesan berjalan di browser lokal Anda tanpa pengiriman data ke server.",
-    "faq5Q": "Q: Bisakah hasil hewan roh saya berubah seiring waktu?",
-    "faq5A": "A: Ya. Seiring perubahan fase kehidupan dan tingkat stres, strategi adaptif Anda dapat berkembang secara alami.",
+    "faq1Q": "T: Bagaimana cara kerja tes hewan jiwa?",
+    "faq1A": "J: Pilih satu dari empat bioma, lalu jawab enam adegan. Hasilnya menampilkan jawaban yang memberi poin, jawaban yang tak terduga, dan hewan di posisi kedua, jadi kamu tahu kenapa hewan itu yang muncul.",
+    "faq2Q": "T: Apakah tes ini diagnosis klinis?",
+    "faq2A": "J: Tidak. Tes ini dibuat untuk refleksi diri dan hiburan, bukan diagnosis medis atau psikologis.",
+    "faq3Q": "T: Apa perbedaannya dengan MBTI atau Big Five?",
+    "faq3A": "J: Tes ini tidak mengukur kepribadian seperti MBTI atau Big Five. Ini permainan yang membaca pilihanmu di adegan khayalan lewat hewan.",
+    "faq4Q": "T: Apakah jawabanku disimpan?",
+    "faq4A": "J: Tidak. Semuanya dihitung di browser kamu sendiri; jawaban dan poinmu tidak dikirim ke server.",
+    "faq5Q": "T: Bisakah hewan jiwaku berubah seiring waktu?",
+    "faq5A": "J: Bisa. Lingkungan yang menarikmu dan instingmu dapat berubah mengikuti fase hidup dan tingkat stres, jadi di lain waktu hewan lain bisa muncul.",
     "reviewDate": "Terakhir diperbarui: Desember 2026",
     "reviewTeam": "Redaksi DopaBrain"
   },
@@ -366,7 +367,7 @@
     "book2Title": "Quiet: The Power of Introverts",
     "book2Desc": "Susan Cain • Bagaimana temperamen dan kepekaan membentuk kekuatan diri.",
     "readPill": "Lihat Buku ↗",
-    "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+    "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untukmu."
   },
   "friend": {
     "invite_title": "Hewan temanmu",

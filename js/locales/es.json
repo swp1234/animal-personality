@@ -1,10 +1,11 @@
 {
   "meta": {
+    "title": "Test de personalidad animal - descubre tu animal espiritual | DopaBrain",
     "description": "¿Cuál es tu animal espiritual? 🦁 Descúbrelo a través de un viaje de supervivencia salvaje. ¿Cuál de los 12 tipos eres? ¡Test de personalidad inmersivo!",
     "keywords": "animal espiritual, test de personalidad, supervivencia salvaje, personalidad animal",
-    "og_title": "Tu Animal Espiritual 🦁 Viaje de Supervivencia",
+    "og_title": "Test de personalidad animal - descubre tu animal espiritual | DopaBrain",
     "og_description": "¡Descubre tu animal espiritual a través de escenarios de supervivencia salvaje!",
-    "twitter_title": "Tu Animal Espiritual 🦁 Viaje de Supervivencia",
+    "twitter_title": "Test de personalidad animal - descubre tu animal espiritual | DopaBrain",
     "twitter_description": "¡Descubre tu animal espiritual con escenarios de supervivencia!"
   },
   "loader": {
@@ -14,7 +15,7 @@
     "language": "Seleccionar idioma"
   },
   "home": {
-    "title": "Viaje de Supervivencia Salvaje",
+    "title": "Test de personalidad animal",
     "subtitle": "Te has adentrado en la naturaleza. Tus instintos de supervivencia revelarán tu animal espiritual.",
     "description": "Experimenta 6 escenarios de supervivencia en 4 biomas para descubrir tu animal espiritual. Sigue tus instintos: la naturaleza te dará la respuesta.",
     "resultTease": "🦁 La mayoría obtiene...",

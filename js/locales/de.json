@@ -1,10 +1,11 @@
 {
   "meta": {
+    "title": "Tier-Persönlichkeitstest - Finde dein Seelentier | DopaBrain",
     "description": "Was ist dein Seelentier? 🦁 Entdecke es durch eine Wildnis-Überlebensreise. Welcher der 12 Tiertypen bist du? Immersiver Persönlichkeitstest!",
     "keywords": "Seelentier Test, Persönlichkeitstest, Wildnis Überleben, Tier Persönlichkeit",
-    "og_title": "Dein Seelentier 🦁 Wildnis-Überlebensreise",
+    "og_title": "Tier-Persönlichkeitstest - Finde dein Seelentier | DopaBrain",
     "og_description": "Entdecke dein Seelentier durch immersive Wildnis-Überlebensszenarien!",
-    "twitter_title": "Dein Seelentier 🦁 Wildnis-Überlebensreise",
+    "twitter_title": "Tier-Persönlichkeitstest - Finde dein Seelentier | DopaBrain",
     "twitter_description": "Entdecke dein Seelentier durch Wildnis-Szenarien!"
   },
   "loader": {
@@ -14,7 +15,7 @@
     "language": "Sprache wählen"
   },
   "home": {
-    "title": "Wildnis-Überlebensreise",
+    "title": "Tier-Persönlichkeitstest",
     "subtitle": "Du bist in die Wildnis gewandert. Deine Überlebensinstinkte werden dein Seelentier enthüllen.",
     "description": "Erlebe 6 Überlebensszenarien in 4 Biomen und entdecke dein Seelentier. Folge deinen Instinkten — die Wildnis wird die Antwort geben.",
     "resultTease": "🦁 Die meisten bekommen...",
@@ -223,62 +224,62 @@
     "wolf": {
       "name": "Wolf",
       "description": "Du bist ein Geist geheimnisvoller Unabhängigkeit. Du gehst deinen eigenen Weg und bildest tiefe Bindungen mit wenigen Auserwählten.",
-      "characteristics": "Unabhängiges und enigmatisches Temperament. Bevorzugt den eigenen Weg und bildet tiefe Verbindungen mit treuen Gefährten."
+      "characteristics": "Du bist unabhängig und ein wenig rätselhaft. Du gehst lieber deinen eigenen Weg und hältst engen Kontakt zu wenigen treuen Menschen."
     },
     "bear": {
       "name": "Bär",
       "description": "Du bist zuverlässig und vertrauenswürdig. Deine beständige Präsenz gibt den Menschen um dich herum Geborgenheit.",
-      "characteristics": "Zuverlässige und schützende Natur. Bewegt sich langsam aber sicher, mit natürlichem Beschützerinstinkt."
+      "characteristics": "Du bist verlässlich und beschützend. Du gehst es langsam an, aber sicher, und passt ganz von selbst auf andere auf."
     },
     "fox": {
       "name": "Fuchs",
       "description": "Du bist klug und kreativ. Dein flexibles Denken führt zu einzigartigen Lösungen.",
-      "characteristics": "Klug und kreativ. Bricht Konventionen und löst Probleme auf eigene Weise."
+      "characteristics": "Du bist klug und kreativ. Du brichst mit Gewohnheiten und löst Probleme auf deine eigene Art."
     },
     "dolphin": {
       "name": "Delfin",
       "description": "Du hast ein warmes Herz und tiefe Empathie. Deine Freundlichkeit erhellt alles um dich herum.",
-      "characteristics": "Freundlich und emotional wahrnehmend. Versteht leicht die Gefühle anderer, sucht Harmonie und Frieden."
+      "characteristics": "Du bist freundlich und feinfühlig. Du verstehst leicht, was andere fühlen, und suchst Harmonie und Frieden."
     },
     "cat": {
       "name": "Katze",
       "description": "Du bist eine elegante, unabhängige Seele. Du lebst in deinem eigenen Rhythmus und zeigst tiefe Emotionen, wenn es darauf ankommt.",
-      "characteristics": "Unabhängig aber emotional nuanciert. Handelt nach eigenen Bedingungen, zeigt wahre Gefühle in entscheidenden Momenten."
+      "characteristics": "Du bist unabhängig, aber voller feiner Gefühle. Du handelst nach deinen eigenen Regeln und zeigst im entscheidenden Moment, was du wirklich fühlst."
     },
     "owl": {
       "name": "Eule",
-      "description": "Du besitzt tiefe Weisheit und Einsicht. Deine stille Beobachtung und Ratschläge sind von immensem Wert.",
-      "characteristics": "Weise, bevorzugt tiefes Denken. Beobachtet still, bietet aber einsichtsvolle Anleitung."
+      "description": "Du besitzt tiefe Weisheit und Einsicht. Deine stille Beobachtung und dein Rat sind sehr viel wert.",
+      "characteristics": "Du denkst gern gründlich nach. Du beobachtest still, gibst aber klugen Rat."
     },
     "eagle": {
       "name": "Adler",
-      "description": "Du bist ein Stratege mit außergewöhnlicher Vision. Du siehst das große Ganze und handelst präzise.",
-      "characteristics": "Wahrnehmend und zielorientiert. Beurteilt Situationen aus der Höhe mit analytischer und intuitiver Fähigkeit."
+      "description": "Du hast einen strategischen Blick und eine außergewöhnliche Vision. Du siehst das große Ganze und handelst präzise.",
+      "characteristics": "Du bist aufmerksam und zielstrebig. Du siehst Situationen von oben und verbindest Analyse mit Intuition."
     },
     "lion": {
       "name": "Löwe",
-      "description": "Du bist ein geborener Anführer. Dein Mut und Charisma inspirieren andere, dir zu folgen.",
-      "characteristics": "Selbstbewusster und kühner Anführer. Verfolgt Ziele mit starkem Willen und Leidenschaft."
+      "description": "Führen liegt dir im Blut. Dein Mut und dein Charisma inspirieren andere, dir zu folgen.",
+      "characteristics": "Du gehst selbstbewusst und kühn voran. Deine Ziele verfolgst du mit starkem Willen und Leidenschaft."
     },
     "dragon": {
       "name": "Drache",
       "description": "Du besitzt außerordentliche Kraft und Mystik. Dein Einfluss und deine Vision können die Welt verändern.",
-      "characteristics": "Mächtig, geheimnisvoll und charismatisch. Träumt groß und strebt nach dem Außergewöhnlichen."
+      "characteristics": "Du wirkst mächtig, geheimnisvoll und charismatisch. Du träumst groß und strebst nach dem Außergewöhnlichen."
     },
     "rabbit": {
       "name": "Hase",
       "description": "Du bist sensibel und fürsorglich. Deine Empathie und Rücksichtnahme vertiefen jede Beziehung.",
-      "characteristics": "Sanft mit sensiblen Emotionen. Schnelle Reflexe und hohe Aufmerksamkeit, sucht stets Sicherheit."
+      "characteristics": "Du bist sanft und empfindsam. Du reagierst schnell, bist sehr aufmerksam und suchst stets Sicherheit."
     },
     "butterfly": {
       "name": "Schmetterling",
       "description": "Du liebst Schönheit und Kreativität. Deine Inspiration macht alles heller und bunter.",
-      "characteristics": "Umarmt Veränderung und sucht Schönheit. Sehnt sich nach vielfältigen Erfahrungen und fügt dem Leben Kreativität hinzu."
+      "characteristics": "Du magst Veränderung und suchst das Schöne. Du sehnst dich nach vielfältigen Erfahrungen und bringst Kreativität ins Leben."
     },
     "unicorn": {
       "name": "Einhorn",
       "description": "Du besitzt eine magische Einzigartigkeit. Deine reinen Überzeugungen und Kreativität machen die Welt schöner.",
-      "characteristics": "Seltenes und besonderes Temperament. Idealist mit einem starken inneren Kern."
+      "characteristics": "Du hast ein seltenes, besonderes Wesen. Du hältst an deinen Idealen fest und hast einen starken inneren Kern."
     }
   },
   "result": {
@@ -288,7 +289,7 @@
     "your_rival": "Dein Rivale",
     "moreTests": "Weitere Tests entdecken",
     "nextStepLabel": "Bester nächster Schritt",
-    "nextStepDesc": "Starten Sie den Folgetest, der am besten zu Ihrem Krafttier-Ergebnis passt.",
+    "nextStepDesc": "Starte den Folgetest, der am besten zu deinem Seelentier passt.",
     "nextStepCta": "Folgetest starten",
     "jumpToMore": "Mehr Empfehlungen"
   },
@@ -345,15 +346,15 @@
     "desertTitle": "🏜️ Wüste — Resilienz & Wandlung",
     "desertDesc": "Hase (Wachsamkeit & Schnelligkeit), Schmetterling (Transformation & Kreativität), Einhorn (Idealismus)",
     "faqTitle": "Häufig gestellte Fragen (FAQ)",
-    "faq1Q": "Q: Wie funktioniert der Krafttier-Persönlichkeitstest?",
+    "faq1Q": "Q: Wie funktioniert der Seelentier-Persönlichkeitstest?",
     "faq1A": "A: Einfach eine von vier Umgebungen wählen und sechs Szenen beantworten. Das Ergebnis zeigt die Antworten, die Punkte gebracht haben, die Antwort, die aus der Reihe tanzt, und das Tier auf Platz zwei. So ist zu sehen, warum es dieses Tier geworden ist.",
     "faq2Q": "Q: Handelt es sich um eine klinische Diagnose?",
     "faq2A": "A: Nein. Es ist ein spielerisches Selbstreflexionsinstrument basierend auf Archetypenpsychologie und Tierverhaltensforschung.",
     "faq3Q": "Q: Wie unterscheidet sich der Test von MBTI oder Big Five?",
     "faq3A": "A: Dieser Test misst die Persönlichkeit nicht, wie es MBTI oder Big Five versuchen. Er ist ein Spiel, das Antworten auf ausgedachte Szenen mit Tieren vergleicht.",
     "faq4Q": "Q: Werden meine Antworten gespeichert?",
-    "faq4A": "A: Nein. Alle Berechnungen laufen ausschließlich lokal in Ihrem Browser ab. Keine Daten werden an Server übertragen.",
-    "faq5Q": "Q: Kann sich mein Krafttier im Laufe der Zeit ändern?",
+    "faq4A": "A: Nein. Alle Berechnungen laufen ausschließlich lokal in deinem Browser ab. Keine Daten werden an Server übertragen.",
+    "faq5Q": "Q: Kann sich mein Seelentier im Laufe der Zeit ändern?",
     "faq5A": "A: Ja. Mit veränderten Lebensphasen, Stressleveln und Erfahrungen passen sich auch instinktive Bewältigungsmuster an.",
     "reviewDate": "Zuletzt aktualisiert: Dezember 2026",
     "reviewTeam": "DopaBrain Redaktion"
