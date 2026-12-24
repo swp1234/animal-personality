@@ -27,7 +27,7 @@
     "dolphin": "Yunus — Empati & Uyum"
   },
   "btn": {
-    "start": "Sen hangi hayvansin?",
+    "start": "Sen hangi hayvansın?",
     "download": "Görsel İndir",
     "share_kakao": "KakaoTalk",
     "share_twitter": "Twitter",
@@ -65,23 +65,23 @@
       },
       "3": {
         "text": "Başka bir yaratık yaklaşır.",
-        "a": "Sessizce gozle",
-        "b": "Varligini belli et"
+        "a": "Sessizce gözle",
+        "b": "Varlığını belli et"
       },
       "4": {
-        "text": "Firtina geliyor.",
-        "a": "Magara bul",
-        "b": "Dallardan govdelik yap"
+        "text": "Fırtına geliyor.",
+        "a": "Mağara bul",
+        "b": "Dallardan gölgelik yap"
       },
       "5": {
         "text": "Yukarıda yiyecek görürsün.",
-        "a": "Tirmanip al",
+        "a": "Tırmanıp al",
         "b": "Yerde ara"
       }
     },
     "ocean": {
       "0": {
-        "text": "Dalgalar gucleniyor.",
+        "text": "Dalgalar güçleniyor.",
         "a": "Dalgalara bin",
         "b": "Sakin sular ara"
       },
@@ -92,7 +92,7 @@
       },
       "2": {
         "text": "Uzakta bir ada belirir.",
-        "a": "Yuzerek git",
+        "a": "Yüzerek git",
         "b": "Açık denizde kal"
       },
       "3": {
@@ -102,24 +102,24 @@
       },
       "4": {
         "text": "Suyun üzerine gece düşer.",
-        "a": "Suz ve dinlen",
-        "b": "Yuzmeye devam et"
+        "a": "Süz ve dinlen",
+        "b": "Yüzmeye devam et"
       },
       "5": {
         "text": "Başka bir yaratık çıkar.",
-        "a": "Merakla yaklas",
+        "a": "Merakla yaklaş",
         "b": "Mesafeni koru"
       }
     },
     "mountain": {
       "0": {
-        "text": "Yol ikiye ayrilir.",
+        "text": "Yol ikiye ayrılır.",
         "a": "Dik kısayolu seç",
         "b": "Uzun güvenli yolu takip et"
       },
       "1": {
         "text": "Sıcaklık hızla düşer.",
-        "a": "Tirmanmaya devam et",
+        "a": "Tırmanmaya devam et",
         "b": "Sığınak bul ve bekle"
       },
       "2": {
@@ -128,18 +128,18 @@
         "b": "Kendi rotanı çiz"
       },
       "3": {
-        "text": "Uçurum kenarinda duruyorsun.",
+        "text": "Uçurum kenarında duruyorsun.",
         "a": "Aşağı bak",
         "b": "Zirveye odaklan"
       },
       "4": {
         "text": "Sis basar.",
         "a": "İçgüdüne güven",
-        "b": "Dagulmesini bekle"
+        "b": "Dağılmasını bekle"
       },
       "5": {
         "text": "Bir platoya ulaştın.",
-        "a": "Dinlen ve etrafina bak",
+        "a": "Dinlen ve etrafına bak",
         "b": "Zirveye devam et"
       }
     },
@@ -147,7 +147,7 @@
       "0": {
         "text": "Güneş kavuruyor.",
         "a": "Gece yolculuk yap",
-        "b": "Sicakta ilerle"
+        "b": "Sıcakta ilerle"
       },
       "1": {
         "text": "Bir vaha bulursun.",
@@ -157,11 +157,11 @@
       "2": {
         "text": "Kum fırtınası yaklaşır.",
         "a": "Kazarak bekle",
-        "b": "Kaya signak bul"
+        "b": "Kaya sığınak bul"
       },
       "3": {
         "text": "Kumda izler görürsün.",
-        "a": "Onlari takip et",
+        "a": "Onları takip et",
         "b": "Kendi yolunu yap"
       },
       "4": {
@@ -201,11 +201,11 @@
     "vision": "Vizyon",
     "strategy": "Strateji",
     "speed": "Hız",
-    "objectivity": "Tarafsizlik",
+    "objectivity": "Tarafsızlık",
     "leadership": "Liderlik",
     "courage": "Cesaret",
     "charisma": "Karizma",
-    "determination": "Kararlilik",
+    "determination": "Kararlılık",
     "power": "Güc",
     "ambition": "Hırs",
     "influence": "Etki",
@@ -214,7 +214,7 @@
     "transformation": "Dönüşüm",
     "freedom": "Özgürlük",
     "beauty": "Güzellik",
-    "idealism": "Idealizm",
+    "idealism": "İdealizm",
     "uniqueness": "Benzersizlik",
     "purity": "Saflık",
     "imagination": "Hayal Gücü"
@@ -222,12 +222,12 @@
   "animals": {
     "wolf": {
       "name": "Kurt",
-      "description": "Sen gizemli bir bagimsizlik ruhusun. Kendi yolunda yururken az sayida insanla derin baglar kurarsın.",
-      "characteristics": "Bagimsiz ve gizemli mizac. Kendi yolunu tercih eder, sadik yoldaşlarla derin baglar kurar."
+      "description": "Sen gizemli bir bağımsızlık ruhusun. Kendi yolunda yürürken az sayıda insanla derin bağlar kurarsın.",
+      "characteristics": "Bağımsız ve gizemli mizaç. Kendi yolunu tercih eder, sadık yoldaşlarla derin bağlar kurar."
     },
     "bear": {
       "name": "Ayı",
-      "description": "Guvenilir ve saglamsin. Istikrarin cevrene rahatlık verir.",
+      "description": "Güvenilir ve sağlamsın. İstikrarın çevrene rahatlık verir.",
       "characteristics": "Güvenilir ve koruyucu doğası var. Yavaş ama emin hareket eder, koruma içgüdüsü taşır."
     },
     "fox": {
@@ -237,8 +237,8 @@
     },
     "dolphin": {
       "name": "Yunus",
-      "description": "Sicak bir kalbin ve derin empatın var. Iyiligin cevreni aydinlatir.",
-      "characteristics": "Nazik ve duygusal acidan algili. Baskaların duygularini kolayca anlar, uyum ve baris arar."
+      "description": "Sıcak bir kalbin ve derin bir empatin var. İyiliğin çevreni aydınlatır.",
+      "characteristics": "Nazik ve duygusal açıdan algılı. Başkalarının duygularını kolayca anlar, uyum ve barış arar."
     },
     "cat": {
       "name": "Kedi",
@@ -247,22 +247,22 @@
     },
     "owl": {
       "name": "Baykuş",
-      "description": "Derin bilgelik ve icgoruye sahipsin. Sessiz gozlem ve tavsiyelerin büyuk deger tasir.",
-      "characteristics": "Bilge, derin düsünmeyi tercih eder. Sessizce gozler ama icgorulu rehberlik sunar."
+      "description": "Derin bilgelik ve içgörüye sahipsin. Sessiz gözlem ve tavsiyelerin büyük değer taşır.",
+      "characteristics": "Bilge, derin düşünmeyi tercih eder. Sessizce gözler ama içgörülü rehberlik sunar."
     },
     "eagle": {
       "name": "Kartal",
       "description": "Olağanüstü vizyona sahip bir stratejistsin. Büyük resmi görür ve hassas davranırsın.",
-      "characteristics": "Algili ve hedefe yönelik. Durumu yüksekten degerlendirir, analitik ve sezgisel yetenekleri birlestir."
+      "characteristics": "Algılı ve hedefe yönelik. Durumu yüksekten değerlendirir, analitik ve sezgisel yetenekleri birleştirir."
     },
     "lion": {
       "name": "Aslan",
-      "description": "Dogal bir lidersin. Cesaretın ve karisman baskalarini takip etmeye ilham verir.",
-      "characteristics": "Kendine güvenen ve cesur lider. Güclü irade ve tutkuyla hedeflere ulasir."
+      "description": "Doğal bir lidersin. Cesaretin ve karizman başkalarını takip etmeye ilham verir.",
+      "characteristics": "Kendine güvenen ve cesur lider. Güçlü irade ve tutkuyla hedeflere ulaşır."
     },
     "dragon": {
       "name": "Ejderha",
-      "description": "Olaganustu guc ve gizemlilige sahipsin. Etkin ve vizyonun dünyayi degistirebilir.",
+      "description": "Olağanüstü güç ve gizemliliğe sahipsin. Etkin ve vizyonun dünyayı değiştirebilir.",
       "characteristics": "Güçlü, gizemli ve karizmatik. Büyük hayaller kurar ve olağanüstü işleri başarmayı hedefler."
     },
     "rabbit": {
@@ -273,18 +273,18 @@
     "butterfly": {
       "name": "Kelebek",
       "description": "Güzellik ve yaratıcılığı seversin. İlhamın her şeyi daha parlak ve renkli kılar.",
-      "characteristics": "Degisimi benimser ve güzelligi kovalar. Cesitli deneyimler arar, hayata yaraticilik katar."
+      "characteristics": "Değişimi benimser ve güzelliği kovalar. Çeşitli deneyimler arar, hayata yaratıcılık katar."
     },
     "unicorn": {
       "name": "Tekboynuz",
-      "description": "Buyulu bir benzersizlige sahipsin. Saf inancarin ve yaraticiligin dünyayi güzellestir.",
+      "description": "Büyülü bir benzersizliğe sahipsin. Saf inançların ve yaratıcılığın dünyayı güzelleştirir.",
       "characteristics": "Nadir ve özel mizaç. Güçlü bir iç çekirdeğe sahip idealist."
     }
   },
   "result": {
     "wilderness_spoken": "Vahşi doğa konuştu...",
     "characteristics": "Özellikler",
-    "your_pack": "Surun",
+    "your_pack": "Sürün",
     "your_rival": "Rakibin",
     "moreTests": "Daha fazla test keşfet",
     "nextStepLabel": "Önerilen Sonraki Adım",
