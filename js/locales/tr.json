@@ -1,70 +1,70 @@
 {
   "meta": {
-    "description": "Ruh hayvanin ne? 🦁 Vahsi dogada hayatta kalma yolculuguyla ruh hayvanini kesfet. 12 hayvan turunun hangisisin?",
-    "keywords": "ruh hayvani testi, kisilik testi, vahsi doga hayatta kalma, hayvan kisiligi",
-    "og_title": "Ruh Hayvanin 🦁 Vahsi Doga Yolculugu",
-    "og_description": "Vahsi doga hayatta kalma senaryolariyla ruh hayvanini kesfet!",
-    "twitter_title": "Ruh Hayvanin 🦁 Vahsi Doga Yolculugu",
-    "twitter_description": "Vahsi doga senaryolariyla ruh hayvanini kesfet!"
+    "description": "Ruh hayvanın ne? 🦁 Vahşi doğada hayatta kalma yolculuğuyla ruh hayvanını keşfet. 12 hayvan türünün hangisisin?",
+    "keywords": "ruh hayvanı testi, kişilik testi, vahşi doğa hayatta kalma, hayvan kişiliği",
+    "og_title": "Ruh Hayvanın 🦁 Vahşi Doğa Yolculuğu",
+    "og_description": "Vahşi doğa hayatta kalma senaryolarıyla ruh hayvanını keşfet!",
+    "twitter_title": "Ruh Hayvanın 🦁 Vahşi Doğa Yolculuğu",
+    "twitter_description": "Vahşi doğa senaryolarıyla ruh hayvanını keşfet!"
   },
   "loader": {
-    "text": "Yukleniyor..."
+    "text": "Yükleniyor..."
   },
   "a11y": {
-    "language": "Dil Secin"
+    "language": "Dil Seçin"
   },
   "home": {
-    "title": "Vahsi Doga Hayatta Kalma Yolculugu",
-    "subtitle": "Vahsi dogaya adim attin. Hayatta kalma icegunlerin ruh hayvanini ortaya cikaracak.",
-    "description": "4 biyomda 6 hayatta kalma senaryosu deneyimleyerek ruh hayvanini kesfet. Icgudulerini takip et — vahsi doga cevabi verecek.",
-    "resultTease": "🦁 Cogu kisinin sonucu...",
+    "title": "Vahşi Doğa Hayatta Kalma Yolculuğu",
+    "subtitle": "Vahşi doğaya adım attın. Hayatta kalma içgüdülerin ruh hayvanını ortaya çıkaracak.",
+    "description": "4 biyomda 6 hayatta kalma senaryosu deneyimleyerek ruh hayvanını keşfet. İçgüdülerini takip et — vahşi doğa cevabı verecek.",
+    "resultTease": "🦁 Çoğu kişinin sonucu...",
     "quickStrip": "⏱ ~2 dk · 🐾 12 hayvan arketipi · 🌲 4 biyom"
   },
   "carousel": {
-    "fox": "Tilki — Yaratici & Bagimsiz",
-    "bear": "Ayi — Koruyucu & Sadik",
+    "fox": "Tilki — Yaratıcı & Bağımsız",
+    "bear": "Ayı — Koruyucu & Sadık",
     "lion": "Aslan — Cesur Lider",
     "dolphin": "Yunus — Empati & Uyum"
   },
   "btn": {
     "start": "Sen hangi hayvansin?",
-    "download": "Gorsel Indir",
+    "download": "Görsel İndir",
     "share_kakao": "KakaoTalk",
     "share_twitter": "Twitter",
-    "share_url": "Baglanti Kopyala",
+    "share_url": "Bağlantı Kopyala",
     "retake": "Tekrar Dene"
   },
   "biome": {
-    "title": "Seni ceken ortami sec",
-    "subtitle": "Icgudulerinin goturdugu yere git",
+    "title": "Seni çeken ortamı seç",
+    "subtitle": "İçgüdülerinin götürdüğü yere git",
     "forest": "Orman",
-    "forest_desc": "Sessiz agaclarin arasinda yuru",
+    "forest_desc": "Sessiz ağaçların arasında yürü",
     "ocean": "Okyanus",
-    "ocean_desc": "Sonsuz ufkun otesine dal",
-    "mountain": "Dag",
-    "mountain_desc": "Zirveye dogru tirman",
-    "desert": "Col",
-    "desert_desc": "Sonsuz kumlarin uzerinde yuru"
+    "ocean_desc": "Sonsuz ufkun ötesine dal",
+    "mountain": "Dağ",
+    "mountain_desc": "Zirveye doğru tırman",
+    "desert": "Çöl",
+    "desert_desc": "Sonsuz kumların üzerinde yürü"
   },
   "scenarios": {
     "forest": {
       "0": {
-        "text": "Gece aniden bastirir.",
-        "a": "Siginak kur",
-        "b": "Ay isiginda ilerlemeye devam et"
+        "text": "Gece aniden bastırır.",
+        "a": "Sığınak kur",
+        "b": "Ay ışığında ilerlemeye devam et"
       },
       "1": {
-        "text": "Yakinlarda bir hirildama duyarsin.",
+        "text": "Yakınlarda bir hırıldama duyarsın.",
         "a": "Yerinde dur",
-        "b": "Agaca tirman"
+        "b": "Ağaca tırman"
       },
       "2": {
         "text": "Bir dere bulursun.",
-        "a": "Asagi akisi takip et",
+        "a": "Aşağı akışı takip et",
         "b": "Kal ve kamp kur"
       },
       "3": {
-        "text": "Baska bir yaratik yaklasir.",
+        "text": "Başka bir yaratık yaklaşır.",
         "a": "Sessizce gozle",
         "b": "Varligini belli et"
       },
@@ -74,7 +74,7 @@
         "b": "Dallardan govdelik yap"
       },
       "5": {
-        "text": "Yukarda yiyecek gorursun.",
+        "text": "Yukarıda yiyecek görürsün.",
         "a": "Tirmanip al",
         "b": "Yerde ara"
       }
@@ -86,27 +86,27 @@
         "b": "Sakin sular ara"
       },
       "1": {
-        "text": "Bir balik sursu gorursun.",
+        "text": "Bir balık sürüsü görürsün.",
         "a": "Dal",
-        "b": "Yuzeyde sabir bekle"
+        "b": "Yüzeyde sabır bekle"
       },
       "2": {
         "text": "Uzakta bir ada belirir.",
         "a": "Yuzerek git",
-        "b": "Acik denizde kal"
+        "b": "Açık denizde kal"
       },
       "3": {
-        "text": "Akim seni ceker.",
-        "a": "Akisa birak",
-        "b": "Karsi koy"
+        "text": "Akım seni çeker.",
+        "a": "Akışa bırak",
+        "b": "Karşı koy"
       },
       "4": {
-        "text": "Suyun uzerine gece duser.",
+        "text": "Suyun üzerine gece düşer.",
         "a": "Suz ve dinlen",
         "b": "Yuzmeye devam et"
       },
       "5": {
-        "text": "Baska bir yaratik cikar.",
+        "text": "Başka bir yaratık çıkar.",
         "a": "Merakla yaklas",
         "b": "Mesafeni koru"
       }
@@ -114,85 +114,85 @@
     "mountain": {
       "0": {
         "text": "Yol ikiye ayrilir.",
-        "a": "Dik kisayolu sec",
-        "b": "Uzun guvenli yolu takip et"
+        "a": "Dik kısayolu seç",
+        "b": "Uzun güvenli yolu takip et"
       },
       "1": {
-        "text": "Sicaklik hizla duser.",
+        "text": "Sıcaklık hızla düşer.",
         "a": "Tirmanmaya devam et",
-        "b": "Siginak bul ve bekle"
+        "b": "Sığınak bul ve bekle"
       },
       "2": {
-        "text": "Bir kartal tepede doner.",
+        "text": "Bir kartal tepede döner.",
         "a": "Onu takip et",
-        "b": "Kendi rotani ciz"
+        "b": "Kendi rotanı çiz"
       },
       "3": {
         "text": "Uçurum kenarinda duruyorsun.",
-        "a": "Asagi bak",
+        "a": "Aşağı bak",
         "b": "Zirveye odaklan"
       },
       "4": {
         "text": "Sis basar.",
-        "a": "Icguduune guven",
+        "a": "İçgüdüne güven",
         "b": "Dagulmesini bekle"
       },
       "5": {
-        "text": "Bir platoya ulastin.",
+        "text": "Bir platoya ulaştın.",
         "a": "Dinlen ve etrafina bak",
         "b": "Zirveye devam et"
       }
     },
     "desert": {
       "0": {
-        "text": "Gunes kavuruyor.",
+        "text": "Güneş kavuruyor.",
         "a": "Gece yolculuk yap",
         "b": "Sicakta ilerle"
       },
       "1": {
         "text": "Bir vaha bulursun.",
-        "a": "Bol bol ic",
+        "a": "Bol bol iç",
         "b": "Dikkatli paylaştir"
       },
       "2": {
-        "text": "Kum firtinasi yaklasir.",
+        "text": "Kum fırtınası yaklaşır.",
         "a": "Kazarak bekle",
         "b": "Kaya signak bul"
       },
       "3": {
-        "text": "Kumda izler gorursun.",
+        "text": "Kumda izler görürsün.",
         "a": "Onlari takip et",
         "b": "Kendi yolunu yap"
       },
       "4": {
-        "text": "Yildizlar cikar.",
+        "text": "Yıldızlar çıkar.",
         "a": "Onlarla yol bul",
         "b": "Geceyi kamp yap"
       },
       "5": {
-        "text": "Serap mi gercek mi?",
-        "a": "Arastir",
-        "b": "Duyularina guven"
+        "text": "Serap mi gerçek mi?",
+        "a": "Araştır",
+        "b": "Duyularına güven"
       }
     }
   },
   "traits": {
     "loyalty": "Sadakat",
-    "instinct": "Icgudu",
-    "independence": "Bagimsizlik",
+    "instinct": "İçgüdü",
+    "independence": "Bağımsızlık",
     "mystery": "Gizem",
-    "strength": "Guc",
+    "strength": "Güç",
     "protection": "Koruma",
-    "patience": "Sabir",
-    "warmth": "Sicaklik",
+    "patience": "Sabır",
+    "warmth": "Sıcaklık",
     "cleverness": "Zeka",
     "adaptability": "Uyum",
     "charm": "Cazibe",
-    "creativity": "Yaraticilik",
+    "creativity": "Yaratıcılık",
     "empathy": "Empati",
     "social": "Sosyal",
     "harmony": "Uyum",
-    "playfulness": "Neseli",
+    "playfulness": "Neşeli",
     "elegance": "Zarafet",
     "intuition": "Sezgi",
     "wisdom": "Bilgelik",
@@ -200,24 +200,24 @@
     "analysis": "Analiz",
     "vision": "Vizyon",
     "strategy": "Strateji",
-    "speed": "Hiz",
+    "speed": "Hız",
     "objectivity": "Tarafsizlik",
     "leadership": "Liderlik",
     "courage": "Cesaret",
     "charisma": "Karizma",
     "determination": "Kararlilik",
     "power": "Güc",
-    "ambition": "Hirs",
+    "ambition": "Hırs",
     "influence": "Etki",
     "sensitivity": "Hassasiyet",
-    "gentleness": "Sefkat",
-    "transformation": "Donusum",
-    "freedom": "Ozgurluk",
-    "beauty": "Guzellik",
+    "gentleness": "Şefkat",
+    "transformation": "Dönüşüm",
+    "freedom": "Özgürlük",
+    "beauty": "Güzellik",
     "idealism": "Idealizm",
     "uniqueness": "Benzersizlik",
     "purity": "Saflık",
-    "imagination": "Hayal Gucu"
+    "imagination": "Hayal Gücü"
   },
   "animals": {
     "wolf": {
@@ -226,14 +226,14 @@
       "characteristics": "Bagimsiz ve gizemli mizac. Kendi yolunu tercih eder, sadik yoldaşlarla derin baglar kurar."
     },
     "bear": {
-      "name": "Ayi",
+      "name": "Ayı",
       "description": "Guvenilir ve saglamsin. Istikrarin cevrene rahatlık verir.",
-      "characteristics": "Guvenilir ve koruyucu dogasi var. Yavas ama emin hareket eder, koruma icgudusu tasir."
+      "characteristics": "Güvenilir ve koruyucu doğası var. Yavaş ama emin hareket eder, koruma içgüdüsü taşır."
     },
     "fox": {
       "name": "Tilki",
-      "description": "Kurnaz ve yaraticisin. Esnek dusuncen benzersiz cozumler bulur.",
-      "characteristics": "Kurnaz ve yaratici. Kurallari kirar ve sorunlari kendine ozgu sekilde cozer."
+      "description": "Kurnaz ve yaratıcısın. Esnek düşüncen benzersiz çözümler bulur.",
+      "characteristics": "Kurnaz ve yaratıcı. Kuralları kırar ve sorunları kendine özgü şekilde çözer."
     },
     "dolphin": {
       "name": "Yunus",
@@ -242,17 +242,17 @@
     },
     "cat": {
       "name": "Kedi",
-      "description": "Zarif ve bagimsiz bir ruhsun. Kendi ritminle yasarsin, onemli anlarda derin duygularini gosterirsin.",
-      "characteristics": "Bagimsiz ama duygusal olarak incelikli. Kendi sartlarinda hareket eder, onemli anlarda gercek duygularini gosterir."
+      "description": "Zarif ve bağımsız bir ruhsun. Kendi ritminle yaşarsın, önemli anlarda derin duygularını gösterirsin.",
+      "characteristics": "Bağımsız ama duygusal olarak incelikli. Kendi şartlarında hareket eder, önemli anlarda gerçek duygularını gösterir."
     },
     "owl": {
-      "name": "Baykus",
+      "name": "Baykuş",
       "description": "Derin bilgelik ve icgoruye sahipsin. Sessiz gozlem ve tavsiyelerin büyuk deger tasir.",
       "characteristics": "Bilge, derin düsünmeyi tercih eder. Sessizce gozler ama icgorulu rehberlik sunar."
     },
     "eagle": {
       "name": "Kartal",
-      "description": "Olaganustu vizyona sahip bir stratejistsin. Buyuk resmi gorur ve hassas davranirsin.",
+      "description": "Olağanüstü vizyona sahip bir stratejistsin. Büyük resmi görür ve hassas davranırsın.",
       "characteristics": "Algili ve hedefe yönelik. Durumu yüksekten degerlendirir, analitik ve sezgisel yetenekleri birlestir."
     },
     "lion": {
@@ -263,27 +263,27 @@
     "dragon": {
       "name": "Ejderha",
       "description": "Olaganustu guc ve gizemlilige sahipsin. Etkin ve vizyonun dünyayi degistirebilir.",
-      "characteristics": "Guclu, gizemli ve karizmatik. Buyuk hayaller kurar ve olaganustu isleri basarmayi hedefler."
+      "characteristics": "Güçlü, gizemli ve karizmatik. Büyük hayaller kurar ve olağanüstü işleri başarmayı hedefler."
     },
     "rabbit": {
-      "name": "Tavsan",
-      "description": "Hassas ve ozenlisin. Empatin ve dusunceliligin her iliskiyi derinlestirir.",
-      "characteristics": "Yumusak ve hassas duygulara sahip. Hizli refleks ve yuksek uyaniklik, guvenlik arar."
+      "name": "Tavşan",
+      "description": "Hassas ve özenlisin. Empatin ve düşünceliliğin her ilişkiyi derinleştirir.",
+      "characteristics": "Yumuşak ve hassas duygulara sahip. Hızlı refleks ve yüksek uyanıklık, güvenlik arar."
     },
     "butterfly": {
       "name": "Kelebek",
-      "description": "Guzellik ve yaraticiligi seversin. Ilhamin her seyi daha parlak ve renkli kilar.",
+      "description": "Güzellik ve yaratıcılığı seversin. İlhamın her şeyi daha parlak ve renkli kılar.",
       "characteristics": "Degisimi benimser ve güzelligi kovalar. Cesitli deneyimler arar, hayata yaraticilik katar."
     },
     "unicorn": {
       "name": "Tekboynuz",
       "description": "Buyulu bir benzersizlige sahipsin. Saf inancarin ve yaraticiligin dünyayi güzellestir.",
-      "characteristics": "Nadir ve ozel mizac. Guclu bir ic cekirdege sahip idealist."
+      "characteristics": "Nadir ve özel mizaç. Güçlü bir iç çekirdeğe sahip idealist."
     }
   },
   "result": {
-    "wilderness_spoken": "Vahsi doga konustu...",
-    "characteristics": "Ozellikler",
+    "wilderness_spoken": "Vahşi doğa konuştu...",
+    "characteristics": "Özellikler",
     "your_pack": "Surun",
     "your_rival": "Rakibin",
     "moreTests": "Daha fazla test keşfet",
@@ -293,12 +293,12 @@
     "jumpToMore": "Daha Fazlasını Gör"
   },
   "rec": {
-    "title": "Diger eglenceli testler",
+    "title": "Diğer eğlenceli testler",
     "brain_type": "Beyin Tipi",
-    "mbti_love": "MBTI Ask",
-    "dream_fortune": "Ruya/Sans",
-    "color_personality": "Renk Kisilik",
-    "emotion_temp": "Duygu Sicakligi",
+    "mbti_love": "MBTI Aşk",
+    "dream_fortune": "Rüya/Şans",
+    "color_personality": "Renk Kişilik",
+    "emotion_temp": "Duygu Sıcaklığı",
     "hsp_test": "HSP Testi",
     "stress_check": "Stres Testi",
     "attachment_style": "Bağlanma Stili",
@@ -312,7 +312,7 @@
     "native_text": "Ruh hayvanım {animal}!"
   },
   "accessibility": {
-    "skipMain": "Icerige atla"
+    "skipMain": "İçeriğe atla"
   },
   "related": {
     "colorPersonality": "Renk Kişiliği",
