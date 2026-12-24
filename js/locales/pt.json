@@ -1,11 +1,11 @@
 {
   "meta": {
-    "description": "Qual e seu animal espiritual? 🦁 Descubra atraves de uma jornada de sobrevivencia selvagem. Qual dos 12 tipos voce e? Teste de personalidade imersivo!",
-    "keywords": "animal espiritual, teste de personalidade, sobrevivencia selvagem, personalidade animal",
-    "og_title": "Seu Animal Espiritual 🦁 Jornada de Sobrevivencia",
-    "og_description": "Descubra seu animal espiritual atraves de cenarios de sobrevivencia selvagem!",
-    "twitter_title": "Seu Animal Espiritual 🦁 Jornada de Sobrevivencia",
-    "twitter_description": "Descubra seu animal espiritual com cenarios de sobrevivencia!"
+    "description": "Qual é seu animal espiritual? 🦁 Descubra através de uma jornada de sobrevivência selvagem. Qual dos 12 tipos você é? Teste de personalidade imersivo!",
+    "keywords": "animal espiritual, teste de personalidade, sobrevivência selvagem, personalidade animal",
+    "og_title": "Seu Animal Espiritual 🦁 Jornada de Sobrevivência",
+    "og_description": "Descubra seu animal espiritual através de cenários de sobrevivência selvagem!",
+    "twitter_title": "Seu Animal Espiritual 🦁 Jornada de Sobrevivência",
+    "twitter_description": "Descubra seu animal espiritual com cenários de sobrevivência!"
   },
   "loader": {
     "text": "Carregando..."
@@ -14,20 +14,20 @@
     "language": "Selecionar idioma"
   },
   "home": {
-    "title": "Jornada de Sobrevivencia Selvagem",
-    "subtitle": "Voce se aventurou na natureza selvagem. Seus instintos de sobrevivencia revelarao seu animal espiritual.",
-    "description": "Experimente 6 cenarios de sobrevivencia em 4 biomas para descobrir seu animal espiritual. Siga seus instintos — a natureza dara a resposta.",
+    "title": "Jornada de Sobrevivência Selvagem",
+    "subtitle": "Você se aventurou na natureza selvagem. Seus instintos de sobrevivência revelarão seu animal espiritual.",
+    "description": "Experimente 6 cenários de sobrevivência em 4 biomas para descobrir seu animal espiritual. Siga seus instintos — a natureza dará a resposta.",
     "resultTease": "🦁 A maioria das pessoas recebe...",
     "quickStrip": "⏱ ~2 min · 🐾 12 arquétipos animais · 🌲 4 biomas"
   },
   "carousel": {
     "fox": "Raposa — Criativa & Independente",
     "bear": "Urso — Protetor & Leal",
-    "lion": "Leao — Lider Corajoso",
+    "lion": "Leão — Líder Corajoso",
     "dolphin": "Golfinho — Empatia & Harmonia"
   },
   "btn": {
-    "start": "Qual animal voce e?",
+    "start": "Qual animal você é?",
     "download": "Baixar Imagem",
     "share_kakao": "KakaoTalk",
     "share_twitter": "Twitter",
@@ -36,13 +36,13 @@
   },
   "biome": {
     "title": "Escolha o ambiente que te atrai",
-    "subtitle": "Va para onde seus instintos levam",
+    "subtitle": "Vá para onde seus instintos levam",
     "forest": "Floresta",
-    "forest_desc": "Caminhe entre as arvores silenciosas",
+    "forest_desc": "Caminhe entre as árvores silenciosas",
     "ocean": "Oceano",
-    "ocean_desc": "Mergulhe alem do horizonte infinito",
+    "ocean_desc": "Mergulhe além do horizonte infinito",
     "mountain": "Montanha",
-    "mountain_desc": "Escale em direcao ao cume",
+    "mountain_desc": "Escale em direção ao cume",
     "desert": "Deserto",
     "desert_desc": "Caminhe pelas areias infinitas"
   },
@@ -54,18 +54,18 @@
         "b": "Continuar ao luar"
       },
       "1": {
-        "text": "Voce ouve um rosnado proximo.",
-        "a": "Manter sua posicao",
+        "text": "Você ouve um rosnado próximo.",
+        "a": "Manter sua posição",
         "b": "Subir em uma arvore"
       },
       "2": {
-        "text": "Voce encontra um riacho.",
+        "text": "Você encontra um riacho.",
         "a": "Seguir rio abaixo",
         "b": "Ficar e acampar"
       },
       "3": {
         "text": "Outra criatura se aproxima.",
-        "a": "Observar em silencio",
+        "a": "Observar em silêncio",
         "b": "Se fazer notar"
       },
       "4": {
@@ -74,25 +74,25 @@
         "b": "Construir um toldo de galhos"
       },
       "5": {
-        "text": "Voce ve comida no alto.",
+        "text": "Você vê comida no alto.",
         "a": "Escalar para pegar",
         "b": "Procurar no chao"
       }
     },
     "ocean": {
       "0": {
-        "text": "As ondas estao ficando mais fortes.",
+        "text": "As ondas estão ficando mais fortes.",
         "a": "Surfar nelas",
         "b": "Buscar aguas calmas"
       },
       "1": {
-        "text": "Voce ve um cardume de peixes.",
+        "text": "Você vê um cardume de peixes.",
         "a": "Mergulhar",
-        "b": "Esperar pacientemente na superficie"
+        "b": "Esperar pacientemente na superfície"
       },
       "2": {
         "text": "Uma ilha aparece ao longe.",
-        "a": "Nadar ate la",
+        "a": "Nadar até lá",
         "b": "Ficar em mar aberto"
       },
       "3": {
@@ -101,14 +101,14 @@
         "b": "Lutar contra ela"
       },
       "4": {
-        "text": "A noite cai sobre a agua.",
+        "text": "A noite cai sobre a água.",
         "a": "Flutuar e descansar",
         "b": "Continuar nadando"
       },
       "5": {
         "text": "Outra criatura emerge.",
         "a": "Aproximar com curiosidade",
-        "b": "Manter distancia"
+        "b": "Manter distância"
       }
     },
     "mountain": {
@@ -123,12 +123,12 @@
         "b": "Encontrar abrigo e esperar"
       },
       "2": {
-        "text": "Uma aguia circula acima.",
+        "text": "Uma águia circula acima.",
         "a": "Segui-la",
-        "b": "Tracar seu proprio curso"
+        "b": "Traçar seu próprio curso"
       },
       "3": {
-        "text": "Voce esta na beira de um penhasco.",
+        "text": "Você está na beira de um penhasco.",
         "a": "Olhar para baixo",
         "b": "Focar no cume"
       },
@@ -138,19 +138,19 @@
         "b": "Esperar ela dissipar"
       },
       "5": {
-        "text": "Voce chega a um plato.",
+        "text": "Você chega a um platô.",
         "a": "Descansar e observar",
         "b": "Seguir para o pico"
       }
     },
     "desert": {
       "0": {
-        "text": "O sol esta escaldante.",
+        "text": "O sol está escaldante.",
         "a": "Viajar a noite",
         "b": "Avancar no calor"
       },
       "1": {
-        "text": "Voce encontra um oasis.",
+        "text": "Você encontra um oásis.",
         "a": "Beber bastante",
         "b": "Racionar com cuidado"
       },
@@ -160,9 +160,9 @@
         "b": "Encontrar abrigo nas rochas"
       },
       "3": {
-        "text": "Voce ve rastros na areia.",
+        "text": "Você vê rastros na areia.",
         "a": "Segui-los",
-        "b": "Fazer seu proprio caminho"
+        "b": "Fazer seu próprio caminho"
       },
       "4": {
         "text": "As estrelas aparecem.",
@@ -179,11 +179,11 @@
   "traits": {
     "loyalty": "Lealdade",
     "instinct": "Instinto",
-    "independence": "Independencia",
-    "mystery": "Misterio",
-    "strength": "Forca",
-    "protection": "Protecao",
-    "patience": "Paciencia",
+    "independence": "Independência",
+    "mystery": "Mistério",
+    "strength": "Força",
+    "protection": "Proteção",
+    "patience": "Paciência",
     "warmth": "Calor",
     "cleverness": "Astucia",
     "adaptability": "Adaptabilidade",
@@ -192,98 +192,98 @@
     "empathy": "Empatia",
     "social": "Social",
     "harmony": "Harmonia",
-    "playfulness": "Diversao",
+    "playfulness": "Diversão",
     "elegance": "Elegancia",
-    "intuition": "Intuicao",
+    "intuition": "Intuição",
     "wisdom": "Sabedoria",
-    "insight": "Perspicacia",
-    "analysis": "Analise",
-    "vision": "Visao",
-    "strategy": "Estrategia",
+    "insight": "Perspicácia",
+    "analysis": "Análise",
+    "vision": "Visão",
+    "strategy": "Estratégia",
     "speed": "Velocidade",
     "objectivity": "Objetividade",
-    "leadership": "Lideranca",
+    "leadership": "Liderança",
     "courage": "Coragem",
     "charisma": "Carisma",
-    "determination": "Determinacao",
+    "determination": "Determinação",
     "power": "Poder",
-    "ambition": "Ambicao",
-    "influence": "Influencia",
+    "ambition": "Ambição",
+    "influence": "Influência",
     "sensitivity": "Sensibilidade",
     "gentleness": "Gentileza",
-    "transformation": "Transformacao",
+    "transformation": "Transformação",
     "freedom": "Liberdade",
     "beauty": "Beleza",
     "idealism": "Idealismo",
     "uniqueness": "Singularidade",
     "purity": "Pureza",
-    "imagination": "Imaginacao"
+    "imagination": "Imaginação"
   },
   "animals": {
     "wolf": {
       "name": "Lobo",
-      "description": "Voce e um espirito de independencia misteriosa. Caminha seu proprio caminho e forma vinculos profundos com poucos escolhidos.",
-      "characteristics": "Temperamento independente e enigmatico. Prefere seu proprio caminho, formando conexoes profundas com companheiros leais."
+      "description": "Você é um espírito de independência misteriosa. Caminha seu próprio caminho e forma vínculos profundos com poucos escolhidos.",
+      "characteristics": "Temperamento independente e enigmático. Prefere seu próprio caminho, formando conexões profundas com companheiros leais."
     },
     "bear": {
       "name": "Urso",
-      "description": "Voce e confiavel e digno de confianca. Sua presenca estavel traz conforto aos que te cercam.",
-      "characteristics": "Natureza confiavel e protetora. Move-se devagar mas com seguranca, com instinto natural de proteger."
+      "description": "Você é confiável e digno de confiança. Sua presença estável traz conforto aos que te cercam.",
+      "characteristics": "Natureza confiável e protetora. Move-se devagar mas com segurança, com instinto natural de proteger."
     },
     "fox": {
       "name": "Raposa",
-      "description": "Voce e astuto e criativo. Seu pensamento flexivel leva a solucoes unicas.",
-      "characteristics": "Astuto e criativo. Quebra convencoes e resolve problemas a sua maneira."
+      "description": "Você é astuto e criativo. Seu pensamento flexível leva a soluções únicas.",
+      "characteristics": "Astuto e criativo. Quebra convenções e resolve problemas à sua maneira."
     },
     "dolphin": {
       "name": "Golfinho",
-      "description": "Voce tem um coracao caloroso e empatia profunda. Sua bondade ilumina tudo ao redor.",
+      "description": "Você tem um coração caloroso e empatia profunda. Sua bondade ilumina tudo ao redor.",
       "characteristics": "Gentil e emocionalmente perceptivo. Entende facilmente os sentimentos alheios, busca harmonia e paz."
     },
     "cat": {
       "name": "Gato",
-      "description": "Voce e uma alma elegante e independente. Vive no seu proprio ritmo, mostrando emocoes profundas quando importa.",
-      "characteristics": "Independente mas emocionalmente sutil. Age em seus proprios termos, mostrando sentimentos verdadeiros em momentos cruciais."
+      "description": "Você é uma alma elegante e independente. Vive no seu próprio ritmo, mostrando emoções profundas quando importa.",
+      "characteristics": "Independente mas emocionalmente sutil. Age em seus próprios termos, mostrando sentimentos verdadeiros em momentos cruciais."
     },
     "owl": {
       "name": "Coruja",
-      "description": "Voce possui sabedoria profunda e perspicacia. Sua observacao silenciosa e conselhos tem imenso valor.",
-      "characteristics": "Sabio, prefere pensamento profundo. Observa em silencio mas oferece orientacao perspicaz."
+      "description": "Você possui sabedoria profunda e perspicácia. Sua observação silenciosa e conselhos têm imenso valor.",
+      "characteristics": "Sábio, prefere pensamento profundo. Observa em silêncio mas oferece orientação perspicaz."
     },
     "eagle": {
-      "name": "Aguia",
-      "description": "Voce e um estrategista com visao excepcional. Ve o panorama geral e age com precisao.",
-      "characteristics": "Perceptivo e orientado a objetivos. Julga situacoes de um ponto alto com capacidade analitica e intuitiva."
+      "name": "Águia",
+      "description": "Você é um estrategista com visão excepcional. Vê o panorama geral e age com precisão.",
+      "characteristics": "Perceptivo e orientado a objetivos. Julga situações de um ponto alto com capacidade analítica e intuitiva."
     },
     "lion": {
-      "name": "Leao",
-      "description": "Voce e um lider nato. Sua bravura e carisma inspiram outros a seguir.",
-      "characteristics": "Lider confiante e ousado. Persegue objetivos com forte vontade e paixao."
+      "name": "Leão",
+      "description": "Você é um líder nato. Sua bravura e carisma inspiram outros a seguir.",
+      "characteristics": "Líder confiante e ousado. Persegue objetivos com forte vontade e paixão."
     },
     "dragon": {
-      "name": "Dragao",
-      "description": "Voce possui poder e misticismo extraordinarios. Sua influencia e visao podem transformar o mundo.",
-      "characteristics": "Poderoso, misterioso e carismatico. Sonha grande e luta pelo extraordinario."
+      "name": "Dragão",
+      "description": "Você possui poder e misticismo extraordinários. Sua influência e visão podem transformar o mundo.",
+      "characteristics": "Poderoso, misterioso e carismático. Sonha grande e luta pelo extraordinário."
     },
     "rabbit": {
       "name": "Coelho",
-      "description": "Voce e sensivel e cuidadoso. Sua empatia e consideracao aprofundam cada relacionamento.",
-      "characteristics": "Gentil com emocoes sensiveis. Reflexos rapidos e alta alerta, sempre buscando seguranca."
+      "description": "Você é sensível e cuidadoso. Sua empatia e consideração aprofundam cada relacionamento.",
+      "characteristics": "Gentil com emoções sensíveis. Reflexos rápidos e alta alerta, sempre buscando segurança."
     },
     "butterfly": {
       "name": "Borboleta",
-      "description": "Voce ama beleza e criatividade. Sua inspiracao torna tudo mais brilhante e colorido.",
-      "characteristics": "Abraca mudancas e persegue beleza. Anseia por experiencias diversas, adicionando criatividade a vida."
+      "description": "Você ama beleza e criatividade. Sua inspiração torna tudo mais brilhante e colorido.",
+      "characteristics": "Abraça mudanças e persegue beleza. Anseia por experiências diversas, adicionando criatividade à vida."
     },
     "unicorn": {
-      "name": "Unicornio",
-      "description": "Voce possui uma singularidade magica. Suas crencas puras e criatividade tornam o mundo mais belo.",
-      "characteristics": "Temperamento raro e especial. Idealista com um nucleo interior forte."
+      "name": "Unicórnio",
+      "description": "Você possui uma singularidade mágica. Suas crenças puras e criatividade tornam o mundo mais belo.",
+      "characteristics": "Temperamento raro e especial. Idealista com um núcleo interior forte."
     }
   },
   "result": {
     "wilderness_spoken": "A natureza falou...",
-    "characteristics": "Caracteristicas",
+    "characteristics": "Características",
     "your_pack": "Sua Matilha",
     "your_rival": "Seu Rival",
     "moreTests": "Explorar mais testes",
@@ -312,7 +312,7 @@
     "native_text": "Meu animal espiritual é {animal}!"
   },
   "accessibility": {
-    "skipMain": "Ir para o conteudo"
+    "skipMain": "Ir para o conteúdo"
   },
   "related": {
     "colorPersonality": "Personalidade de cor",

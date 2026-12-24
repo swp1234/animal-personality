@@ -1,11 +1,11 @@
 {
   "meta": {
-    "description": "Cual es tu animal espiritual? 🦁 Descubrelo a traves de un viaje de supervivencia salvaje. Cual de los 12 tipos eres? Test de personalidad inmersivo!",
+    "description": "¿Cuál es tu animal espiritual? 🦁 Descúbrelo a través de un viaje de supervivencia salvaje. ¿Cuál de los 12 tipos eres? ¡Test de personalidad inmersivo!",
     "keywords": "animal espiritual, test de personalidad, supervivencia salvaje, personalidad animal",
     "og_title": "Tu Animal Espiritual 🦁 Viaje de Supervivencia",
-    "og_description": "Descubre tu animal espiritual a traves de escenarios de supervivencia salvaje!",
+    "og_description": "¡Descubre tu animal espiritual a través de escenarios de supervivencia salvaje!",
     "twitter_title": "Tu Animal Espiritual 🦁 Viaje de Supervivencia",
-    "twitter_description": "Descubre tu animal espiritual con escenarios de supervivencia!"
+    "twitter_description": "¡Descubre tu animal espiritual con escenarios de supervivencia!"
   },
   "loader": {
     "text": "Cargando..."
@@ -15,19 +15,19 @@
   },
   "home": {
     "title": "Viaje de Supervivencia Salvaje",
-    "subtitle": "Te has adentrado en la naturaleza. Tus instintos de supervivencia revelaran tu animal espiritual.",
-    "description": "Experimenta 6 escenarios de supervivencia en 4 biomas para descubrir tu animal espiritual. Sigue tus instintos: la naturaleza te dara la respuesta.",
-    "resultTease": "🦁 La mayoria obtiene...",
+    "subtitle": "Te has adentrado en la naturaleza. Tus instintos de supervivencia revelarán tu animal espiritual.",
+    "description": "Experimenta 6 escenarios de supervivencia en 4 biomas para descubrir tu animal espiritual. Sigue tus instintos: la naturaleza te dará la respuesta.",
+    "resultTease": "🦁 La mayoría obtiene...",
     "quickStrip": "⏱ ~2 min · 🐾 12 arquetipos animales · 🌲 4 biomas"
   },
   "carousel": {
     "fox": "Zorro — Creativo & Independiente",
     "bear": "Oso — Protector & Leal",
-    "lion": "Leon — Lider Valiente",
-    "dolphin": "Delfin — Empatia & Armonia"
+    "lion": "León — Líder Valiente",
+    "dolphin": "Delfín — Empatía & Armonía"
   },
   "btn": {
-    "start": "Que animal eres?",
+    "start": "¿Qué animal eres?",
     "download": "Descargar Imagen",
     "share_kakao": "KakaoTalk",
     "share_twitter": "Twitter",
@@ -39,9 +39,9 @@
     "subtitle": "Ve donde te lleven tus instintos",
     "forest": "Bosque",
     "forest_desc": "Camina entre los arboles silenciosos",
-    "ocean": "Oceano",
-    "ocean_desc": "Sumérgete mas alla del horizonte",
-    "mountain": "Montana",
+    "ocean": "Océano",
+    "ocean_desc": "Sumérgete más allá del horizonte",
+    "mountain": "Montaña",
     "mountain_desc": "Escala hacia la cumbre",
     "desert": "Desierto",
     "desert_desc": "Camina por las arenas infinitas"
@@ -55,12 +55,12 @@
       },
       "1": {
         "text": "Escuchas un rugido cercano.",
-        "a": "Mantener tu posicion",
+        "a": "Mantener tu posición",
         "b": "Trepar a un arbol"
       },
       "2": {
         "text": "Encuentras un arroyo.",
-        "a": "Seguirlo rio abajo",
+        "a": "Seguirlo río abajo",
         "b": "Quedarte y acampar"
       },
       "3": {
@@ -123,12 +123,12 @@
         "b": "Buscar refugio y esperar"
       },
       "2": {
-        "text": "Un aguila da vueltas arriba.",
+        "text": "Un águila da vueltas arriba.",
         "a": "Seguirla",
         "b": "Trazar tu propio rumbo"
       },
       "3": {
-        "text": "Estas al borde de un precipicio.",
+        "text": "Estás al borde de un precipicio.",
         "a": "Mirar abajo",
         "b": "Concentrarte en la cumbre"
       },
@@ -170,7 +170,7 @@
         "b": "Acampar por la noche"
       },
       "5": {
-        "text": "Espejismo o realidad?",
+        "text": "¿Espejismo o realidad?",
         "a": "Investigar",
         "b": "Confiar en tus sentidos"
       }
@@ -182,48 +182,48 @@
     "independence": "Independencia",
     "mystery": "Misterio",
     "strength": "Fuerza",
-    "protection": "Proteccion",
+    "protection": "Protección",
     "patience": "Paciencia",
     "warmth": "Calidez",
     "cleverness": "Astucia",
     "adaptability": "Adaptabilidad",
     "charm": "Encanto",
     "creativity": "Creatividad",
-    "empathy": "Empatia",
+    "empathy": "Empatía",
     "social": "Social",
-    "harmony": "Armonia",
-    "playfulness": "Alegria",
+    "harmony": "Armonía",
+    "playfulness": "Alegría",
     "elegance": "Elegancia",
-    "intuition": "Intuicion",
-    "wisdom": "Sabiduria",
+    "intuition": "Intuición",
+    "wisdom": "Sabiduría",
     "insight": "Perspicacia",
-    "analysis": "Analisis",
-    "vision": "Vision",
+    "analysis": "Análisis",
+    "vision": "Visión",
     "strategy": "Estrategia",
     "speed": "Velocidad",
     "objectivity": "Objetividad",
     "leadership": "Liderazgo",
     "courage": "Valor",
     "charisma": "Carisma",
-    "determination": "Determinacion",
+    "determination": "Determinación",
     "power": "Poder",
-    "ambition": "Ambicion",
+    "ambition": "Ambición",
     "influence": "Influencia",
     "sensitivity": "Sensibilidad",
     "gentleness": "Dulzura",
-    "transformation": "Transformacion",
+    "transformation": "Transformación",
     "freedom": "Libertad",
     "beauty": "Belleza",
     "idealism": "Idealismo",
     "uniqueness": "Singularidad",
     "purity": "Pureza",
-    "imagination": "Imaginacion"
+    "imagination": "Imaginación"
   },
   "animals": {
     "wolf": {
       "name": "Lobo",
-      "description": "Eres un espiritu de independencia misteriosa. Caminas tu propio camino y formas vinculos profundos con unos pocos elegidos.",
-      "characteristics": "Temperamento independiente y enigmatico. Prefiere su propio camino, formando conexiones profundas con companeros leales."
+      "description": "Eres un espíritu de independencia misteriosa. Caminas tu propio camino y formas vínculos profundos con unos pocos elegidos.",
+      "characteristics": "Temperamento independiente y enigmático. Prefiere su propio camino, formando conexiones profundas con compañeros leales."
     },
     "bear": {
       "name": "Oso",
@@ -232,58 +232,58 @@
     },
     "fox": {
       "name": "Zorro",
-      "description": "Eres astuto y creativo. Tu pensamiento flexible te lleva a soluciones unicas.",
+      "description": "Eres astuto y creativo. Tu pensamiento flexible te lleva a soluciones únicas.",
       "characteristics": "Astuto y creativo. Rompe convenciones y resuelve problemas a su manera."
     },
     "dolphin": {
-      "name": "Delfin",
-      "description": "Tienes un corazon calido y profunda empatia. Tu amabilidad ilumina todo a tu alrededor.",
-      "characteristics": "Amable y emocionalmente perceptivo. Entiende facilmente los sentimientos ajenos, busca armonia y paz."
+      "name": "Delfín",
+      "description": "Tienes un corazón cálido y profunda empatía. Tu amabilidad ilumina todo a tu alrededor.",
+      "characteristics": "Amable y emocionalmente perceptivo. Entiende fácilmente los sentimientos ajenos, busca armonía y paz."
     },
     "cat": {
       "name": "Gato",
       "description": "Eres un alma elegante e independiente. Vives a tu propio ritmo, mostrando emociones profundas cuando importa.",
-      "characteristics": "Independiente pero emocionalmente sutil. Actua en sus propios terminos, mostrando sentimientos verdaderos en momentos cruciales."
+      "characteristics": "Independiente pero emocionalmente sutil. Actúa en sus propios términos, mostrando sentimientos verdaderos en momentos cruciales."
     },
     "owl": {
-      "name": "Buho",
-      "description": "Posees profunda sabiduria y perspicacia. Tu observacion silenciosa y consejos tienen inmenso valor.",
-      "characteristics": "Sabio, prefiere el pensamiento profundo. Observa en silencio pero ofrece orientacion perspicaz."
+      "name": "Búho",
+      "description": "Posees profunda sabiduría y perspicacia. Tu observación silenciosa y consejos tienen inmenso valor.",
+      "characteristics": "Sabio, prefiere el pensamiento profundo. Observa en silencio pero ofrece orientación perspicaz."
     },
     "eagle": {
-      "name": "Aguila",
-      "description": "Eres un estratega con vision excepcional. Ves el panorama general y actuas con precision.",
-      "characteristics": "Perceptivo y orientado a objetivos. Juzga situaciones desde lo alto con capacidad analitica e intuitiva."
+      "name": "Águila",
+      "description": "Eres un estratega con visión excepcional. Ves el panorama general y actúas con precisión.",
+      "characteristics": "Perceptivo y orientado a objetivos. Juzga situaciones desde lo alto con capacidad analítica e intuitiva."
     },
     "lion": {
-      "name": "Leon",
-      "description": "Eres un lider nato. Tu valentia y carisma inspiran a otros a seguirte.",
-      "characteristics": "Lider confiado y audaz. Persigue objetivos con fuerte voluntad y pasion."
+      "name": "León",
+      "description": "Eres un líder nato. Tu valentía y carisma inspiran a otros a seguirte.",
+      "characteristics": "Líder confiado y audaz. Persigue objetivos con fuerte voluntad y pasión."
     },
     "dragon": {
-      "name": "Dragon",
-      "description": "Posees poder y misticismo extraordinarios. Tu influencia y vision pueden transformar el mundo.",
-      "characteristics": "Poderoso, misterioso y carismatico. Suena en grande y lucha por lo extraordinario."
+      "name": "Dragón",
+      "description": "Posees poder y misticismo extraordinarios. Tu influencia y visión pueden transformar el mundo.",
+      "characteristics": "Poderoso, misterioso y carismático. Sueña en grande y lucha por lo extraordinario."
     },
     "rabbit": {
       "name": "Conejo",
-      "description": "Eres sensible y cuidadoso. Tu empatia y consideracion profundizan cada relacion.",
-      "characteristics": "Gentil con emociones sensibles. Reflejos rapidos y alta alerta, siempre buscando seguridad."
+      "description": "Eres sensible y cuidadoso. Tu empatía y consideración profundizan cada relación.",
+      "characteristics": "Gentil con emociones sensibles. Reflejos rápidos y alta alerta, siempre buscando seguridad."
     },
     "butterfly": {
       "name": "Mariposa",
-      "description": "Amas la belleza y la creatividad. Tu inspiracion hace todo mas brillante y colorido.",
-      "characteristics": "Abraza el cambio y persigue la belleza. Anhela experiencias diversas, anadiendo creatividad a la vida."
+      "description": "Amas la belleza y la creatividad. Tu inspiración hace todo más brillante y colorido.",
+      "characteristics": "Abraza el cambio y persigue la belleza. Anhela experiencias diversas, añadiendo creatividad a la vida."
     },
     "unicorn": {
       "name": "Unicornio",
-      "description": "Posees una singularidad magica. Tus creencias puras y creatividad hacen el mundo mas bello.",
-      "characteristics": "Temperamento raro y especial. Idealista con un nucleo interior fuerte."
+      "description": "Posees una singularidad mágica. Tus creencias puras y creatividad hacen el mundo más bello.",
+      "characteristics": "Temperamento raro y especial. Idealista con un núcleo interior fuerte."
     }
   },
   "result": {
     "wilderness_spoken": "La naturaleza ha hablado...",
-    "characteristics": "Caracteristicas",
+    "characteristics": "Características",
     "your_pack": "Tu Manada",
     "your_rival": "Tu Rival",
     "moreTests": "Explorar más tests",
@@ -296,7 +296,7 @@
     "title": "Otros tests divertidos",
     "brain_type": "Tipo de Cerebro",
     "mbti_love": "MBTI Amor",
-    "dream_fortune": "Suenos/Fortuna",
+    "dream_fortune": "Sueños/Fortuna",
     "color_personality": "Color Personalidad",
     "emotion_temp": "Temp. Emocional",
     "hsp_test": "Test HSP",
