@@ -122,7 +122,7 @@
     <meta name="theme-color" content="#FFD21F">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261225">
 
     <!-- Preload critical scripts -->
     <link rel="preload" href="js/i18n.js" as="script">
@@ -202,10 +202,10 @@
 
                 <!-- Educational Trust & Science Guide -->
                 <details class="about-guide" open>
-                    <summary class="about-guide-summary" data-i18n="guide.summaryTitle">📖 Animal Archetypes &amp; Behavioral Science Guide</summary>
+                    <summary class="about-guide-summary" data-i18n="guide.summaryTitle">📖 How this test picks your animal</summary>
                     <div class="about-guide-content">
-                        <h3 class="about-section-heading" data-i18n="guide.frameworkTitle">Behavioral Ecology &amp; Evolutionary Personality</h3>
-                        <p class="about-guide-p" data-i18n="guide.frameworkText">Research in evolutionary biology and comparative psychology (Wilson, 1975; Buss, 1991; Gosling &amp; John, 1999) shows that animal behavioral phenotypes cluster into ecological survival strategies—balancing boldness vs. caution, exploration vs. exploitation, and solitary self-reliance vs. cooperative pack affiliation. This test translates simulated survival decisions into 12 intuitive archetypes.</p>
+                        <h3 class="about-section-heading" data-i18n="guide.frameworkTitle">Points and results</h3>
+                        <p class="about-guide-p" data-i18n="guide.frameworkText">When you pick a biome, the three animals that live there become your candidates. Each answer in the six scenes gives them 0 to 2 points, and you see the one with the most. If two are level, we say so. We wrote the points and the readings ourselves for fun and a little self-reflection. This is not a scientifically tested personality measure.</p>
 
                         <h3 class="about-section-heading" data-i18n="guide.biomesTitle">The 4 Biomes &amp; 12 Survival Archetypes</h3>
                         <div class="biome-guide-list">
@@ -230,7 +230,7 @@
                         <h3 class="about-section-heading" data-i18n="guide.faqTitle">Frequently Asked Questions (FAQ)</h3>
                         <div class="about-faq-item">
                             <strong class="about-faq-q" data-i18n="guide.faq1Q">Q: How does the spirit animal personality test work?</strong>
-                            <p class="about-faq-a" data-i18n="guide.faq1A">A: Choose one of four biomes and navigate six survival scenarios using your instincts. Your choices match your decision patterns against 12 animal archetypes.</p>
+                            <p class="about-faq-a" data-i18n="guide.faq1A">A: Pick one of four biomes and answer six scenes. Your result shows the answers that earned the points, the one that didn't fit, and the animal that came second, so you can see why you got it.</p>
                         </div>
                         <div class="about-faq-item">
                             <strong class="about-faq-q" data-i18n="guide.faq2Q">Q: Is this test a clinical diagnosis?</strong>
@@ -238,7 +238,7 @@
                         </div>
                         <div class="about-faq-item">
                             <strong class="about-faq-q" data-i18n="guide.faq3Q">Q: How does this test compare to MBTI or Big Five models?</strong>
-                            <p class="about-faq-a" data-i18n="guide.faq3A">A: Instead of abstract questionnaires, it uses concrete survival scenarios to explore risk tolerance, pack cooperation, and sensory vigilance through intuitive archetypes.</p>
+                            <p class="about-faq-a" data-i18n="guide.faq3A">A: It doesn't measure personality the way MBTI or the Big Five try to. It is a game that reads your answers to imaginary scenes through animals.</p>
                         </div>
                         <div class="about-faq-item">
                             <strong class="about-faq-q" data-i18n="guide.faq4Q">Q: Are my answers or results saved or transmitted?</strong>
@@ -248,14 +248,6 @@
                             <strong class="about-faq-q" data-i18n="guide.faq5Q">Q: Can my spirit animal change over time?</strong>
                             <p class="about-faq-a" data-i18n="guide.faq5A">A: Yes. As your environment, stress levels, and life stages evolve, your instinctive coping strategies and resonant archetypes can naturally adapt.</p>
                         </div>
-
-                        <h3 class="about-section-heading" data-i18n="guide.referencesTitle">Scientific References &amp; Further Reading</h3>
-                        <ul class="about-guide-list">
-                            <li>Wilson, E. O. (1975). <em>Sociobiology: The New Synthesis</em>. Harvard University Press.</li>
-                            <li>Jung, C. G. (1964). <em>Man and His Symbols</em>. Doubleday.</li>
-                            <li>Gosling, S. D., &amp; John, O. P. (1999). <em>Personality dimensions in nonhuman animals: A cross-species review</em>. Current Directions in Psychological Science, 8(3), 69–75.</li>
-                            <li>Buss, D. M. (1991). <em>Evolutionary personality psychology</em>. Annual Review of Psychology, 42(1), 459–491.</li>
-                        </ul>
 
                         <div class="about-review-meta">
                             <span data-i18n="guide.reviewDate">Last updated: December 2026</span> • 
@@ -304,12 +296,34 @@
                     <div class="result-animal-icon" id="resultAnimalIcon"></div>
                 </div>
                 <h2 class="result-title" id="resultTitle"></h2>
-                <p class="result-subtitle" id="resultSubtitle"></p>
+                <section class="reading" data-answer-reading aria-labelledby="readingTitle">
+                    <p class="reading-mix" id="readingMix"></p>
+                    <div class="result-card reading-card">
+                        <h3 class="reading-title" id="readingTitle" data-i18n="reading.scoreLabel">Points from your six scenes</h3>
+                        <ul class="reading-scores" id="readingScores"></ul>
+                        <p class="reading-text" id="readingGap"></p>
+                    </div>
+                    <div class="result-card reading-card">
+                        <h3 class="reading-title" data-i18n="reading.tryTitle">Something to try today</h3>
+                        <p class="reading-text" id="readingTry"></p>
+                    </div>
+                    <details class="result-card reading-card" id="readingMore">
+                        <summary data-i18n="reading.more">See the answers behind it</summary>
+                        <h3 class="reading-title" data-i18n="reading.whyTitle">Why you got this animal</h3>
+                        <ul class="reading-scenes" id="readingWhy"></ul>
+                        <h3 class="reading-title" data-i18n="reading.twistTitle">The answer that didn't fit</h3>
+                        <ul class="reading-scenes" id="readingTwist"></ul>
+                        <h3 class="reading-title"><span data-i18n="reading.paceLabel">Times you moved first</span> <b id="readingPaceCount"></b></h3>
+                        <p class="reading-text" id="readingPace"></p>
+                    </details>
+                </section>
 
                 <div class="result-card friend-card" id="friendMatch" hidden>
                     <p class="friend-label" data-i18n="friend.match_title">You and your friend</p>
                     <div class="friend-animals" id="friendMatchAnimals"></div>
                     <p class="friend-text" id="friendMatchText"></p>
+                    <p class="friend-label" data-i18n="reading.withTitle">How to get along with this friend</p>
+                    <p class="friend-text" id="friendMatchWith"></p>
                 </div>
 
                 <div class="trait-cards" id="traitCards">
@@ -437,8 +451,8 @@
         </div>
     </main>
 
-    <script src="js/i18n.js"></script>
-    <script src="js/app.js"></script>
+    <script src="js/i18n.js?v=20261225"></script>
+    <script src="js/app.js?v=20261225"></script>
 
 
 

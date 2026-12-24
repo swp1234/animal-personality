@@ -56,7 +56,7 @@
       "1": {
         "text": "Escuchas un rugido cercano.",
         "a": "Mantener tu posición",
-        "b": "Trepar a un arbol"
+        "b": "Subir a un árbol"
       },
       "2": {
         "text": "Encuentras un arroyo.",
@@ -332,9 +332,9 @@
     "stressType": "Tipo de estrés"
   },
   "guide": {
-    "summaryTitle": "📖 Guía de arquetipos animales y ciencia conductual",
-    "frameworkTitle": "Ecología conductual y personalidad evolutiva",
-    "frameworkText": "La investigación en biología evolutiva y psicología comparada (Wilson, 1975; Buss, 1991; Gosling & John, 1999) demuestra que los fenotipos de conducta se agrupan en estrategias ecológicas: audacia vs. cautela, exploración vs. explotación, y cooperación vs. independencia solitaria. Este test traduce decisiones de supervivencia en 12 arquetipos intuitivos.",
+    "summaryTitle": "📖 Cómo elige este test tu animal",
+    "frameworkTitle": "Puntos y resultados",
+    "frameworkText": "Al elegir un bioma, los tres animales que viven en él pasan a ser candidatos. Cada respuesta de las seis escenas les da entre 0 y 2 puntos, y te mostramos el que más suma. Si hay empate, te lo decimos. Los puntos y las lecturas los escribimos nosotros para que te diviertas y pienses un poco en ti. No es una prueba de personalidad validada científicamente.",
     "biomesTitle": "Los 4 biomas y 12 arquetipos de supervivencia",
     "forestTitle": "🌲 Bosque — Adaptabilidad e intuición",
     "forestDesc": "Lobo (lealtad e instinto), Oso (protección y fuerza), Zorro (astucia y agilidad)",
@@ -346,16 +346,15 @@
     "desertDesc": "Conejo (sensibilidad y rapidez), Mariposa (cambio y creatividad), Unicornio (idealismo puro)",
     "faqTitle": "Preguntas frecuentes (FAQ)",
     "faq1Q": "Q: ¿Cómo funciona el test de animal espiritual?",
-    "faq1A": "A: Elige uno de los cuatro biomas y responde a seis escenarios de supervivencia según tu instinto. Tus decisiones se alinean con 12 arquetipos animales.",
+    "faq1A": "A: Elige uno de los cuatro biomas y responde a seis escenas. En el resultado verás las respuestas que dieron puntos, la respuesta inesperada y el animal que quedó segundo, para que entiendas por qué te salió ese.",
     "faq2Q": "Q: ¿Este test es un diagnóstico clínico?",
     "faq2A": "A: No. Es un ejercicio educativo y de autorreflexión basado en psicología de arquetipos y conducta animal comparada.",
     "faq3Q": "Q: ¿Cómo se compara con el MBTI o los Cinco Grandes?",
-    "faq3A": "A: En lugar de cuestionarios abstractos, utiliza escenarios prácticos de supervivencia para explorar tolerancia al riesgo y cooperación social.",
+    "faq3A": "A: No mide la personalidad como el MBTI o los Cinco Grandes. Es un juego que interpreta con animales lo que eliges en escenas imaginarias.",
     "faq4Q": "Q: ¿Se almacenan o envían mis respuestas?",
     "faq4A": "A: No. Todo el análisis se ejecuta localmente en tu navegador web. Ninguna respuesta se transmite a servidores externos.",
     "faq5Q": "Q: ¿Puede cambiar mi animal espiritual con el tiempo?",
     "faq5A": "A: Sí. Conforme evolucionan tus etapas de vida y niveles de estrés, tus estrategias adaptativas e instintos pueden cambiar de forma natural.",
-    "referencesTitle": "Referencias científicas",
     "reviewDate": "Última actualización: diciembre de 2026",
     "reviewTeam": "Redacción de DopaBrain"
   },
@@ -381,5 +380,184 @@
     "send_title": "Compara con alguien",
     "send_text": "Quien abra tu enlace verá tu animal y, al terminar el test, cómo se llevan los dos. El enlace lleva tu animal, no tus respuestas.",
     "send_btn": "Enviar a alguien"
+  },
+  "reading": {
+    "title": "Lo que dicen tus respuestas",
+    "scoreLabel": "Puntos de tus seis escenas",
+    "paceLabel": "Veces que actuaste primero",
+    "whyTitle": "Por qué te salió este animal",
+    "twistTitle": "La respuesta inesperada",
+    "tryTitle": "Algo para probar hoy",
+    "withTitle": "Cómo llevarte bien con este animal",
+    "more": "Ver tus respuestas en detalle",
+    "tie": "Dos animales empataron a puntos. Cualquiera de los dos te representa igual de bien.",
+    "close": "Fue por un solo punto. Con una respuesta distinta podría haberte salido otro animal.",
+    "clear": "Ningún otro animal se acercó. En las seis escenas tiraste casi siempre hacia el mismo lado.",
+    "noTwist": "Ninguna respuesta desentonó. Las seis escenas le dieron puntos a este animal.",
+    "pace": {
+      "fast": "Casi siempre actuaste primero. Por tus respuestas, lo que más te cuesta es esperar.",
+      "mixed": "En unas escenas te moviste y en otras preferiste observar. Miraste cada situación en vez de seguir una regla fija.",
+      "slow": "Casi siempre paraste a mirar primero. Te molesta más pasar algo por alto que llegar tarde."
+    },
+    "mix": {
+      "wolf_bear": "Un lobo que va a lo suyo, pero se planta cuando hay algo que proteger.",
+      "wolf_fox": "Un lobo que viaja solo y siempre tiene pensada otra salida.",
+      "bear_wolf": "Un oso que cuida su sitio, pero sale de noche si hace falta.",
+      "bear_fox": "Un oso que primero busca un lugar firme y luego se las ingenia desde ahí.",
+      "fox_wolf": "Un zorro que se abre camino con ingenio y prefiere recorrerlo solo.",
+      "fox_bear": "Un zorro que explora rápido, pero nunca se olvida de buscar dónde descansar.",
+      "dolphin_cat": "Un delfín que se acerca a jugar y aun así se guarda ratos para él.",
+      "dolphin_owl": "Un delfín que echa un buen vistazo antes de lanzarse al agua.",
+      "cat_dolphin": "Un gato que guarda las distancias y, si le caes bien, aparece de pronto a tu lado.",
+      "cat_owl": "Un gato que se sienta lejos y observa hasta el final.",
+      "owl_dolphin": "Un búho que mira en silencio y se une cuando le da buena espina.",
+      "owl_cat": "Un búho al que no le cuesta esperar ni estar solo.",
+      "eagle_lion": "Un águila que decide desde lejos y luego va por delante.",
+      "eagle_dragon": "Un águila que calcula la ruta segura sin olvidarse de la cumbre.",
+      "lion_eagle": "Un león que va delante, pero antes comprueba el camino.",
+      "lion_dragon": "Un león que empieza a subir aunque haga frío y la cuesta sea dura.",
+      "dragon_lion": "Un dragón que, cuando tiene una corazonada, empuja con todo.",
+      "dragon_eagle": "Un dragón que mira una vez al suelo antes de apostar fuerte.",
+      "rabbit_butterfly": "Un conejo prudente que no puede pasar de largo ante algo curioso.",
+      "rabbit_unicorn": "Un conejo que sabe ahorrar y esconderse, pero tiene su propio criterio.",
+      "butterfly_rabbit": "Una mariposa que vuela hacia lo que le atrae y se aparta enseguida si hay peligro.",
+      "butterfly_unicorn": "Una mariposa que persigue la diversión cercana y también la estrella lejana.",
+      "unicorn_rabbit": "Un unicornio que insiste en su camino, pero sin forzar la máquina.",
+      "unicorn_butterfly": "Un unicornio que ve un lugar donde nadie ha estado y tiene que ir a mirar."
+    },
+    "reads": {
+      "forest": {
+        "0": {
+          "a": "No se veía nada, así que paraste y te hiciste un sitio. Cuando algo te inquieta, reduces lo que tienes por delante.",
+          "b": "La cosa se puso peor y seguiste con lo tuyo. A veces parar te inquieta más que avanzar."
+        },
+        "1": {
+          "a": "No retrocediste ante la amenaza. Es la respuesta de quien cree que, si la evitas, crece.",
+          "b": "En vez de enfrentarte, buscaste un sitio mejor. Te importó más salir sin un rasguño que ganar."
+        },
+        "2": {
+          "a": "Encontraste un buen lugar y aun así querías saber qué venía después. Confiaste en que la corriente llevaría a algo más.",
+          "b": "Era lo bastante bueno y te quedaste. No querías perder lo que tenías por buscar algo mejor."
+        },
+        "3": {
+          "a": "No te mostraste hasta saber quién era. Con gente nueva, quizá escuchas antes de hablar.",
+          "b": "Avisaste de que estabas ahí. Preferiste dejar las cosas claras a un duelo de miradas."
+        },
+        "4": {
+          "a": "Buscaste algo firme que ya existía en vez de hacerlo de cero. Confías en lo que ya ha demostrado que funciona.",
+          "b": "Lo hiciste con lo que había a mano. Te pareció más rápido que ponerte a buscar."
+        },
+        "5": {
+          "a": "Lo viste y fuiste a por ello. Cuando tienes claro lo que quieres, el esfuerzo no te frena.",
+          "b": "Elegiste varias cosas seguras antes que una arriesgada. No tenía que ser justo esa."
+        }
+      },
+      "ocean": {
+        "0": {
+          "a": "Las olas crecían y tú viste diversión. Cuanto más grande se hace algo, más energía te da.",
+          "b": "Saliste del jaleo. Prefieres cambiar de sitio a gastar fuerzas aguantando."
+        },
+        "1": {
+          "a": "Preferiste meterte antes que mirar. Para ti, las cosas se conocen desde dentro.",
+          "b": "Esperaste el momento justo. Sabes que, si te lanzas ya, se dispersan."
+        },
+        "2": {
+          "a": "Estaba lejos, pero se veía, así que saliste. Tener un destino claro te da fuerzas.",
+          "b": "Viste una meta tentadora y seguiste a lo tuyo. El sitio que todos quieren no siempre es tu destino."
+        },
+        "3": {
+          "a": "No fuiste a la contra, miraste adónde llevaba. Guardas fuerzas para lo que sí puedes cambiar.",
+          "b": "No te conformaste con que te arrastrara. Aunque canse, quieres elegir tú la dirección."
+        },
+        "4": {
+          "a": "Tocaba descansar y soltaste el cuerpo. Para ti, descansar también cuenta como tarea.",
+          "b": "Se hizo de noche y no paraste. Te cuesta descansar si queda algo a medias."
+        },
+        "5": {
+          "a": "Diste el primer paso hacia alguien desconocido. Tu curiosidad fue más rápida que el miedo.",
+          "b": "Dejaste espacio ante alguien desconocido. Te gusta marcar tú el ritmo de la confianza."
+        }
+      },
+      "mountain": {
+        "0": {
+          "a": "Fuiste por lo rápido aunque costara. Si hay que pasarlo mal, mejor que sea corto.",
+          "b": "Tomaste el camino más largo, pero seguro. Llegar te importó más que llegar pronto."
+        },
+        "1": {
+          "a": "Se puso difícil y no cambiaste el plan. Parar ahí te habría dado rabia.",
+          "b": "Cambió el tiempo y cambiaste el plan. Distingues entre aguantar y avanzar."
+        },
+        "2": {
+          "a": "Confiaste en quien ve más lejos que tú. No te importa aprovechar una buena guía.",
+          "b": "Había una guía estupenda y aun así elegiste tu ruta. Decidir por tu cuenta te importó más que acertar siguiendo a alguien."
+        },
+        "3": {
+          "a": "Miraste de frente lo que daba miedo. Te calmas cuando sabes cuánto peligro hay.",
+          "b": "Miraste adónde ibas, no el vacío. Sabes que darle vueltas a una preocupación te frena."
+        },
+        "4": {
+          "a": "Te moviste sin verlo todo. Cuando falta información, te fías de tu intuición.",
+          "b": "Esperaste hasta poder ver. Lo que menos te gusta es ir rápido en la dirección equivocada."
+        },
+        "5": {
+          "a": "Paraste a mirar alrededor incluso cerca de la cima. Te gusta saber hasta dónde has llegado.",
+          "b": "Quedaba poco y apretaste más. Descansas cuando está terminado."
+        }
+      },
+      "desert": {
+        "0": {
+          "a": "No peleaste con el calor, cambiaste la hora. Prefieres elegir el momento a tirar de fuerza.",
+          "b": "Sabías que sería incómodo y fuiste ya. Pensaste que dejarlo para luego lo haría más difícil."
+        },
+        "1": {
+          "a": "Encontraste algo bueno y lo disfrutaste a gusto. No recortas el presente por preocuparte del después.",
+          "b": "Había de sobra y aun así guardaste algo. Te relajas cuando tienes una reserva."
+        },
+        "2": {
+          "a": "Te agachaste y dejaste que pasara. Si va a acabar igual, prefieres aguantar.",
+          "b": "Buscaste un sitio mejor antes de que llegara. Quedarte ahí aguantando te habría desesperado."
+        },
+        "3": {
+          "a": "Querías saber quién había dejado esas huellas. Ves una historia que no conoces y te apetece seguirla.",
+          "b": "Viste por dónde fueron otros y tomaste otro camino. Aunque el destino sea el mismo, necesitas ir a tu manera."
+        },
+        "4": {
+          "a": "Te orientaste por algo muy lejano. La dirección te importó más que la comodidad del momento.",
+          "b": "De noche, a descansar. Avanzas lo que da de sí un día."
+        },
+        "5": {
+          "a": "Podía ser un viaje en balde y fuiste a mirar. Te habría molestado más quedarte con la duda.",
+          "b": "Te fiaste de lo que sentías antes de echar a correr. Que algo tenga buena pinta no basta para moverte."
+        }
+      }
+    },
+    "try": {
+      "wolf": "Hoy el lobo fue el que menos puntos sacó. Decide una cosa pequeña sin preguntar a nadie. Con elegir qué comes al mediodía basta.",
+      "bear": "Hoy el oso fue el que menos puntos sacó. Termina de ordenar algo que tenías pendiente y descansa ahí mismo 10 minutos.",
+      "fox": "Hoy el zorro fue el que menos puntos sacó. Haz algo de tu rutina en otro orden.",
+      "dolphin": "Hoy el delfín fue el que menos puntos sacó. Escribe a alguien que te venga a la cabeza solo para saber cómo está.",
+      "cat": "Hoy el gato fue el que menos puntos sacó. Si te piden algo que no te apetece, responde “esta vez no puedo”.",
+      "owl": "Hoy el búho fue el que menos puntos sacó. Elige un mensaje que quieras contestar ya y vuelve a leerlo dentro de una hora.",
+      "eagle": "Hoy el águila fue la que menos puntos sacó. Antes de empezar algo, escribe en una línea cómo se verá cuando esté terminado.",
+      "lion": "Hoy el león fue el que menos puntos sacó. Cuando todos esperen a que hable otra persona, da tu opinión primero.",
+      "dragon": "Hoy el dragón fue el que menos puntos sacó. Escribe en un papel una gran meta que te dé vergüenza decir en voz alta.",
+      "rabbit": "Hoy el conejo fue el que menos puntos sacó. Quita una tarea de tu lista y guarda esa energía para mañana.",
+      "butterfly": "Hoy la mariposa fue la que menos puntos sacó. Vuelve a casa por otro camino, aunque sea una vez.",
+      "unicorn": "Hoy el unicornio fue el que menos puntos sacó. Haz algo solo porque te gusta, sin pensar en lo que dirán."
+    },
+    "with": {
+      "wolf": "No le metas prisa a un lobo para que responda. Lo que dice después de pensarlo a solas es lo que siente de verdad.",
+      "bear": "No le cambies los planes a un oso de repente. Si le avisas con tiempo, acepta casi todo.",
+      "fox": "No le digas a un zorro cómo hacerlo. Cuéntale qué necesitas y encontrará una forma interesante.",
+      "dolphin": "Cuando un delfín intente animar el ambiente, síguele un poco el juego. Si nadie reacciona, se queda preocupado.",
+      "cat": "Que un gato esté callado no significa que esté enfadado. Quédate cerca y no le hagas hablar.",
+      "owl": "Dale tiempo a un búho para pensar. Si le dices que puede contestar mañana, te dará una respuesta mejor.",
+      "eagle": "A un águila cuéntale primero el porqué. Cuando sabe la razón, se encarga del resto.",
+      "lion": "Con un león no te andes con rodeos. Pídele ayuda claramente y se pondrá en marcha.",
+      "dragon": "No le digas que no al gran plan de un dragón nada más oírlo. Mejor pregúntale cuál es el primer paso.",
+      "rabbit": "No sobresaltes a un conejo levantando la voz. Háblale bajito, de una cosa a la vez, y se abrirá.",
+      "butterfly": "Déjale a una mariposa algún rato libre. Una agenda llena le da ganas de salir volando.",
+      "unicorn": "La idea de un unicornio puede sonar rara. Escúchala primero hasta el final y ríete después."
+    }
   }
 }

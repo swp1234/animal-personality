@@ -1,4 +1,4 @@
-const CACHE_NAME = 'animal-personality-v21-friend-invite';
+const CACHE_NAME = 'animal-personality-v22-answer-reading';
 const URLS_TO_CACHE = [
   './',
   './index.html',

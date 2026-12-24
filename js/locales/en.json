@@ -332,9 +332,9 @@
     "stressType": "Stress Type"
   },
   "guide": {
-    "summaryTitle": "📖 Animal Archetypes & Behavioral Science Guide",
-    "frameworkTitle": "Behavioral Ecology & Evolutionary Personality",
-    "frameworkText": "Research in evolutionary biology and comparative psychology (Wilson, 1975; Buss, 1991; Gosling & John, 1999) shows that animal behavioral phenotypes cluster into ecological survival strategies—balancing boldness vs. caution, exploration vs. exploitation, and solitary self-reliance vs. cooperative pack affiliation. This test translates simulated survival decisions into 12 intuitive archetypes.",
+    "summaryTitle": "📖 How this test picks your animal",
+    "frameworkTitle": "Points and results",
+    "frameworkText": "When you pick a biome, the three animals that live there become your candidates. Each answer in the six scenes gives them 0 to 2 points, and you see the one with the most. If two are level, we say so. We wrote the points and the readings ourselves for fun and a little self-reflection. This is not a scientifically tested personality measure.",
     "biomesTitle": "The 4 Biomes & 12 Survival Archetypes",
     "forestTitle": "🌲 Forest — Adaptability & Cunning",
     "forestDesc": "Wolf (loyalty & instincts), Bear (strength & protection), Fox (cleverness & agility)",
@@ -346,16 +346,15 @@
     "desertDesc": "Rabbit (hyper-awareness & speed), Butterfly (transformation & creativity), Unicorn (unyielding idealism)",
     "faqTitle": "Frequently Asked Questions (FAQ)",
     "faq1Q": "Q: How does the spirit animal personality test work?",
-    "faq1A": "A: Choose one of four biomes and navigate six survival scenarios using your instincts. Your choices match your decision patterns against 12 animal archetypes.",
+    "faq1A": "A: Pick one of four biomes and answer six scenes. Your result shows the answers that earned the points, the one that didn't fit, and the animal that came second, so you can see why you got it.",
     "faq2Q": "Q: Is this test a clinical diagnosis?",
     "faq2A": "A: No. It is an educational and self-reflection exercise inspired by comparative animal behavior and archetypal psychology. It is not a clinical assessment.",
     "faq3Q": "Q: How does this test compare to MBTI or Big Five models?",
-    "faq3A": "A: Instead of abstract questionnaires, it uses concrete survival scenarios to explore risk tolerance, pack cooperation, and sensory vigilance through intuitive archetypes.",
+    "faq3A": "A: It doesn't measure personality the way MBTI or the Big Five try to. It is a game that reads your answers to imaginary scenes through animals.",
     "faq4Q": "Q: Are my answers or results saved or transmitted?",
     "faq4A": "A: No. All responses are evaluated entirely inside your web browser. No personal answers or scores are ever transmitted to or stored on external servers.",
     "faq5Q": "Q: Can my spirit animal change over time?",
     "faq5A": "A: Yes. As your environment, stress levels, and life stages evolve, your instinctive coping strategies and resonant archetypes can naturally adapt.",
-    "referencesTitle": "Scientific References & Further Reading",
     "reviewDate": "Last updated: December 2026",
     "reviewTeam": "DopaBrain editorial"
   },
@@ -381,5 +380,184 @@
     "send_title": "Compare with a friend",
     "send_text": "When a friend opens your link, they see your animal. After the test, they see how the two animals get along. The link carries your animal, not your answers.",
     "send_btn": "Send to a friend"
+  },
+  "reading": {
+    "title": "What your answers say",
+    "scoreLabel": "Points from your six scenes",
+    "paceLabel": "Times you moved first",
+    "whyTitle": "Why you got this animal",
+    "twistTitle": "The answer that didn't fit",
+    "tryTitle": "Something to try today",
+    "withTitle": "How to get along with this friend",
+    "more": "See the answers behind it",
+    "tie": "Two animals finished on the same score. Either name would be fair.",
+    "close": "It came down to one point. A single different answer could have changed your animal.",
+    "clear": "No other animal came close. You leaned the same way through most of the six scenes.",
+    "noTwist": "Nothing stuck out. All six scenes gave this animal points.",
+    "pace": {
+      "fast": "You moved first almost every time. Waiting seems to be the hard part for you here.",
+      "mixed": "You moved in some scenes and held back in others. You read the moment instead of following one rule.",
+      "slow": "You stopped to look almost every time. Missing something bothers you more than being late."
+    },
+    "mix": {
+      "wolf_bear": "A wolf that goes its own way, until there is something worth guarding.",
+      "wolf_fox": "A wolf that travels alone and still keeps a second exit in mind.",
+      "bear_wolf": "A bear that holds its ground but will walk at night if it has to.",
+      "bear_fox": "A bear that finds solid shelter first, then gets clever inside it.",
+      "fox_wolf": "A fox that finds the way through by wit and prefers to take it alone.",
+      "fox_bear": "A fox that is quick to scout but never skips a good place to rest.",
+      "dolphin_cat": "A dolphin that swims up to play and still saves some time for itself.",
+      "dolphin_owl": "A dolphin that takes one good look before it dives in.",
+      "cat_dolphin": "A cat that keeps its distance, then turns up beside you once it likes you.",
+      "cat_owl": "A cat that sits far back and watches to the very end.",
+      "owl_dolphin": "An owl that watches quietly, then joins in when it feels right.",
+      "owl_cat": "An owl that is fine with waiting and fine with being alone.",
+      "eagle_lion": "An eagle that decides from a distance, then goes in front.",
+      "eagle_dragon": "An eagle that measures the safe route and never forgets the summit.",
+      "lion_eagle": "A lion that leads the way but checks the path first.",
+      "lion_dragon": "A lion that starts climbing, cold and steep or not.",
+      "dragon_lion": "A dragon that pushes hard the moment its gut says go.",
+      "dragon_eagle": "A dragon that looks down once before it bets big.",
+      "rabbit_butterfly": "A careful rabbit that cannot walk past something curious.",
+      "rabbit_unicorn": "A rabbit that knows how to save and hide, and still has its own standards.",
+      "butterfly_rabbit": "A butterfly that goes where it is drawn and slips away at the first sign of danger.",
+      "butterfly_unicorn": "A butterfly that chases the fun up close and the star far away.",
+      "unicorn_rabbit": "A unicorn that insists on its own path without overdoing it.",
+      "unicorn_butterfly": "A unicorn that has to check any place nobody else has been."
+    },
+    "reads": {
+      "forest": {
+        "0": {
+          "a": "When you couldn't see ahead, you stopped and made a base. You calm down by making the problem smaller.",
+          "b": "Conditions got worse and you carried on. Stopping can feel riskier to you than moving."
+        },
+        "1": {
+          "a": "You didn't back away from the threat. This is the answer of someone who thinks avoiding it makes it grow.",
+          "b": "You moved to a better spot instead of fighting. Not getting hurt mattered more than winning."
+        },
+        "2": {
+          "a": "You found a good place and still wondered what came next. You trusted the current to lead somewhere.",
+          "b": "Good enough was good enough, so you stayed. You didn't want to lose this while looking for better."
+        },
+        "3": {
+          "a": "You didn't show yourself until you knew who it was. With new people, you may listen before you talk.",
+          "b": "You let them know you were there. You chose getting it clear over a silent standoff."
+        },
+        "4": {
+          "a": "You looked for something solid that already existed. You trust what has been tested.",
+          "b": "You built it from what was lying around. Making it felt faster than searching for it."
+        },
+        "5": {
+          "a": "You saw it and went for it. When you know what you want, the effort doesn't put you off.",
+          "b": "You picked several safe options over one risky one. It didn't have to be that exact thing."
+        }
+      },
+      "ocean": {
+        "0": {
+          "a": "The waves grew and you saw a ride. You get energy when things get bigger.",
+          "b": "You left the noise. You'd rather change places than spend your strength holding on."
+        },
+        "1": {
+          "a": "You joined in instead of watching. You think you only find out by being in it.",
+          "b": "You waited for the right moment. You know that rushing in makes them scatter."
+        },
+        "2": {
+          "a": "It was far, but you could see it, so you set off. A clear destination gives you energy.",
+          "b": "You saw a tempting goal and kept to your own course. The place everyone wants isn't always where you're headed."
+        },
+        "3": {
+          "a": "You didn't fight it, you watched where it went. You save your strength for things you can change.",
+          "b": "You didn't accept being pulled along. Even when it's tiring, you want to pick the direction."
+        },
+        "4": {
+          "a": "When it was time to rest, you let go. You count rest as part of the job.",
+          "b": "It got dark and you kept going. It's hard for you to rest with something unfinished."
+        },
+        "5": {
+          "a": "You went up to a stranger first. Your curiosity was faster than your nerves.",
+          "b": "You kept some space from a stranger. You like to set how fast people get close."
+        }
+      },
+      "mountain": {
+        "0": {
+          "a": "You took the hard, fast way. You'd rather have it tough and short.",
+          "b": "You took the longer, surer way. Getting there mattered more than getting there fast."
+        },
+        "1": {
+          "a": "It got hard and the plan stayed the same. Stopping here would have felt like a waste.",
+          "b": "The weather changed, so you changed the plan. You can tell holding on from getting ahead."
+        },
+        "2": {
+          "a": "You trusted someone with a longer view. You don't mind borrowing good directions.",
+          "b": "There was a fine guide and you still chose your own way. Deciding for yourself mattered more than being right by following."
+        },
+        "3": {
+          "a": "You looked straight at the scary part. You settle down once you know how big the risk is.",
+          "b": "You looked at where you were going, not at the drop. You know that staring at a worry slows you down."
+        },
+        "4": {
+          "a": "You moved before you could see everything. When facts run short, you go with your gut.",
+          "b": "You waited until you could see. Going fast in the wrong direction is what you'd hate most."
+        },
+        "5": {
+          "a": "You stopped to look around, even near the top. You like to know how far you've come.",
+          "b": "With a little left, you pushed harder. You rest once it's finished."
+        }
+      },
+      "desert": {
+        "0": {
+          "a": "You didn't fight the heat, you changed the hour. You go for timing over force.",
+          "b": "You knew it would be unpleasant and went now. You figured waiting would only make it harder."
+        },
+        "1": {
+          "a": "You found something good and enjoyed it fully. You didn't shrink today to worry about tomorrow.",
+          "b": "Even with plenty, you kept some back. You relax once there's a reserve."
+        },
+        "2": {
+          "a": "You got low and let it pass. If it's going to end anyway, you'd rather sit it out.",
+          "b": "You went looking for a better spot before it hit. Just enduring it would have driven you mad."
+        },
+        "3": {
+          "a": "You wondered who had left them. When you see a story you don't know, you want to follow it.",
+          "b": "You saw the path others took and went another way. Even to the same place, you want to go your own way."
+        },
+        "4": {
+          "a": "You steered by something far away. Direction mattered more than being comfortable now.",
+          "b": "You called it a night. You go as far as one day allows."
+        },
+        "5": {
+          "a": "It might have been for nothing and you went to look. Not knowing would have bothered you more.",
+          "b": "You trusted your own sense before running. Looking good isn't enough to make you move."
+        }
+      }
+    },
+    "try": {
+      "wolf": "The wolf got your fewest points. Decide one small thing without asking anyone. Lunch counts.",
+      "bear": "The bear got your fewest points. Finish one bit of tidying you've put off, then sit there for ten minutes.",
+      "fox": "The fox got your fewest points. Do one routine thing in a different order.",
+      "dolphin": "The dolphin got your fewest points. Message someone who comes to mind, just to ask how they are.",
+      "cat": "The cat got your fewest points. Answer one request you don't want with \"not this time\".",
+      "owl": "The owl got your fewest points. Pick a message you want to answer right away and reread it in an hour.",
+      "eagle": "The eagle got your fewest points. Before you start something, write one line about what finished looks like.",
+      "lion": "The lion got your fewest points. Next time everyone is waiting for someone to speak, go first.",
+      "dragon": "The dragon got your fewest points. Write down one big goal you'd be shy to say out loud.",
+      "rabbit": "The rabbit got your fewest points. Drop one task today and keep that energy for tomorrow.",
+      "butterfly": "The butterfly got your fewest points. Take a different way home, just once.",
+      "unicorn": "The unicorn got your fewest points. Do one thing only because you like it, whatever anyone would say."
+    },
+    "with": {
+      "wolf": "Don't press a wolf for an answer. What it says after thinking alone is what it means.",
+      "bear": "Don't change plans on a bear at the last minute. With some warning, it will go along with most things.",
+      "fox": "Don't tell a fox how to do it. Say what you need and it will find an interesting way.",
+      "dolphin": "When a dolphin tries to lift the mood, give it something back. Silence makes it worry.",
+      "cat": "A quiet cat isn't an angry cat. Stay nearby and don't make it talk.",
+      "owl": "Give an owl time to think. Say tomorrow is fine and you'll get a better answer.",
+      "eagle": "Tell an eagle why first. Once it knows the reason, it handles the rest.",
+      "lion": "Don't hint with a lion. Ask for help plainly and it will be on its feet.",
+      "dragon": "Don't answer a dragon's big plan with no. Ask what the first step is.",
+      "rabbit": "Don't startle a rabbit with a loud voice. Speak softly, one thing at a time, and it opens up.",
+      "butterfly": "Leave a butterfly some empty hours. A packed schedule makes it want to fly off.",
+      "unicorn": "A unicorn's idea may sound odd. Hear it to the end first and laugh later."
+    }
   }
 }

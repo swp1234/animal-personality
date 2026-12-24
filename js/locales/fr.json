@@ -171,7 +171,7 @@
       },
       "5": {
         "text": "Mirage ou réalité ?",
-        "a": "Enquêter",
+        "a": "Aller voir",
         "b": "Faire confiance à ses sens"
       }
     }
@@ -332,9 +332,9 @@
     "stressType": "Type de stress"
   },
   "guide": {
-    "summaryTitle": "📖 Guide des archétypes animaux et science du comportement",
-    "frameworkTitle": "Écologie comportementale et personnalité évolutive",
-    "frameworkText": "Les recherches en biologie de l'évolution et psychologie comparée (Wilson, 1975; Buss, 1991; Gosling & John, 1999) révèlent que les phénotypes comportementaux s'articulent autour de stratégies écologiques : audace contre prudence, exploration contre exploitation, et solidarité de groupe contre indépendance solitaire. Ce test traduit ces choix de survie en 12 archétypes intuitifs.",
+    "summaryTitle": "📖 Comment ce test choisit votre animal",
+    "frameworkTitle": "Points et résultats",
+    "frameworkText": "Quand vous choisissez un biome, les trois animaux qui y vivent deviennent candidats. Chaque réponse des six scènes leur donne de 0 à 2 points, et vous voyez celui qui en a le plus. En cas d'égalité, on vous le dit. Nous avons écrit nous-mêmes les points et les interprétations, pour s'amuser et réfléchir un peu à soi. Ce n'est pas un test de personnalité validé scientifiquement.",
     "biomesTitle": "Les 4 biomes et les 12 archétypes de survie",
     "forestTitle": "🌲 Forêt — Adaptabilité & instinct",
     "forestDesc": "Loup (loyauté & instinct), Ours (protection & force), Renard (ruse & agilité)",
@@ -346,16 +346,15 @@
     "desertDesc": "Lapin (sensibilité & rapidité), Papillon (changement & créativité), Licorne (idéalisme unique)",
     "faqTitle": "Foire Aux Questions (FAQ)",
     "faq1Q": "Q: Comment fonctionne le test de l'animal totem ?",
-    "faq1A": "A: Choisissez l'un des 4 biomes et répondez instinctivement à 6 scénarios de survie pour découvrir l'animal qui résonne avec votre profil.",
+    "faq1A": "A: Choisissez l'un des quatre biomes et répondez à six scènes. Le résultat montre les réponses qui ont rapporté des points, la réponse inattendue et l'animal arrivé deuxième, pour comprendre pourquoi vous avez obtenu celui-là.",
     "faq2Q": "Q: Ce test constitue-t-il un diagnostic médical ?",
     "faq2A": "A: Non. C'est un exercice éducatif et d'introspection psychologique qui ne remplace pas une évaluation clinique.",
     "faq3Q": "Q: Quelle est la différence avec le MBTI ou le Big Five ?",
-    "faq3A": "A: Plutôt que des concepts théoriques, il utilise des dilemmes concrets de survie pour illustrer votre tolérance au risque et votre mode relationnel.",
+    "faq3A": "A: Il ne mesure pas la personnalité comme le MBTI ou le Big Five. C'est un jeu qui lit à travers des animaux vos choix dans des scènes imaginaires.",
     "faq4Q": "Q: Mes réponses sont-elles enregistrées ?",
     "faq4A": "A: Non. Toutes les données sont traitées uniquement dans votre navigateur, sans transmission ni conservation externe.",
     "faq5Q": "Q: Mon animal totem peut-il évoluer avec le temps ?",
     "faq5A": "A: Oui. Selon votre maturité, votre niveau de stress et votre environnement, vos réflexes adaptatifs évoluent naturellement.",
-    "referencesTitle": "Références scientifiques",
     "reviewDate": "Dernière mise à jour : décembre 2026",
     "reviewTeam": "Rédaction DopaBrain"
   },
@@ -381,5 +380,184 @@
     "send_title": "Comparer à deux",
     "send_text": "La personne qui ouvre ton lien voit ton animal puis, après le test, comment les deux s’entendent. Le lien contient ton animal, pas tes réponses.",
     "send_btn": "Envoyer le lien"
+  },
+  "reading": {
+    "title": "Ce que disent vos réponses",
+    "scoreLabel": "Points de vos six scènes",
+    "paceLabel": "Fois où vous avez agi d'abord",
+    "whyTitle": "Pourquoi cet animal",
+    "twistTitle": "La réponse inattendue",
+    "tryTitle": "À essayer aujourd'hui",
+    "withTitle": "Bien s'entendre avec cet animal",
+    "more": "Voir vos réponses en détail",
+    "tie": "Deux animaux ont fini à égalité. L'un comme l'autre vous va bien.",
+    "close": "Tout s'est joué à un point. Une seule réponse différente aurait pu changer votre animal.",
+    "clear": "Aucun autre animal n'était proche. Dans les six scènes, vos choix vont presque toujours dans le même sens.",
+    "noTwist": "Aucune réponse ne détonne. Les six scènes ont donné des points à cet animal.",
+    "pace": {
+      "fast": "Vous avez agi d'abord presque à chaque fois. D'après vos réponses, le plus dur, c'est d'attendre.",
+      "mixed": "Parfois vous avez foncé, parfois vous avez observé. Vous avez regardé la situation plutôt que suivi une règle.",
+      "slow": "Vous avez pris le temps de regarder presque à chaque fois. Rater quelque chose vous gêne plus que d'arriver en retard."
+    },
+    "mix": {
+      "wolf_bear": "Un loup qui suit sa route, mais qui tient bon dès qu'il a quelque chose à protéger.",
+      "wolf_fox": "Un loup qui voyage seul et garde toujours une autre sortie en tête.",
+      "bear_wolf": "Un ours qui garde sa place, mais qui part de nuit s'il le faut.",
+      "bear_fox": "Un ours qui trouve d'abord un endroit solide, puis s'y débrouille avec malice.",
+      "fox_wolf": "Un renard qui ouvre la voie par la ruse et préfère la suivre seul.",
+      "fox_bear": "Un renard vite parti en repérage, mais qui n'oublie jamais de trouver où se reposer.",
+      "dolphin_cat": "Un dauphin qui vient jouer et se garde quand même du temps pour lui.",
+      "dolphin_owl": "Un dauphin qui jette un bon coup d'œil avant de plonger.",
+      "cat_dolphin": "Un chat qui garde ses distances, puis débarque à côté de vous s'il vous aime bien.",
+      "cat_owl": "Un chat qui s'installe loin et observe jusqu'au bout.",
+      "owl_dolphin": "Un hibou qui regarde en silence, puis se joint aux autres quand il le sent bien.",
+      "owl_cat": "Un hibou que ni l'attente ni la solitude ne dérangent.",
+      "eagle_lion": "Un aigle qui décide de loin, puis passe devant.",
+      "eagle_dragon": "Un aigle qui évalue la route sûre sans oublier le sommet.",
+      "lion_eagle": "Un lion qui ouvre la marche, mais vérifie d'abord le chemin.",
+      "lion_dragon": "Un lion qui commence à grimper, même s'il fait froid et que ça monte fort.",
+      "dragon_lion": "Un dragon qui fonce de toutes ses forces dès que son instinct parle.",
+      "dragon_eagle": "Un dragon qui regarde une fois à ses pieds avant de miser gros.",
+      "rabbit_butterfly": "Un lapin prudent qui ne résiste pas à une chose intrigante.",
+      "rabbit_unicorn": "Un lapin qui sait économiser et se cacher, mais qui a ses propres critères.",
+      "butterfly_rabbit": "Un papillon qui va où ça l'attire et s'écarte au premier danger.",
+      "butterfly_unicorn": "Un papillon qui suit à la fois le plaisir tout proche et l'étoile lointaine.",
+      "unicorn_rabbit": "Une licorne qui tient à son chemin, mais sans forcer.",
+      "unicorn_butterfly": "Une licorne qui voit un endroit où personne n'est allé et doit aller vérifier."
+    },
+    "reads": {
+      "forest": {
+        "0": {
+          "a": "On n'y voyait rien, alors vous avez fait une pause et préparé un coin à vous. Quand quelque chose vous inquiète, vous réduisez le problème.",
+          "b": "La situation a empiré et vous avez continué. Parfois, faire une pause vous inquiète plus qu'avancer."
+        },
+        "1": {
+          "a": "Vous n'avez pas reculé devant la menace. C'est la réponse de quelqu'un qui pense que l'éviter la fait grandir.",
+          "b": "Au lieu d'affronter, vous avez choisi une meilleure position. Éviter les blessures comptait plus que gagner."
+        },
+        "2": {
+          "a": "Vous aviez trouvé un bon endroit et vous vouliez quand même voir la suite. Vous avez parié que l'eau mènerait à autre chose.",
+          "b": "C'était assez bien, alors vous avez posé le camp. Pas question de perdre ça en cherchant mieux."
+        },
+        "3": {
+          "a": "Vous avez attendu de savoir qui c'était avant de vous montrer. Avec de nouvelles têtes, peut-être que vous écoutez avant de parler.",
+          "b": "Vous avez signalé votre présence. Vous préférez que ce soit clair plutôt que de vous observer en silence."
+        },
+        "4": {
+          "a": "Plutôt que de partir de zéro, vous avez cherché un endroit solide qui existait déjà. Vous faites confiance à ce qui a fait ses preuves.",
+          "b": "Vous avez construit avec ce qu'il y avait sous la main. Ça semblait plus rapide que de chercher."
+        },
+        "5": {
+          "a": "Vous avez vu ce que vous vouliez et tenté de l'attraper. Quand l'envie est claire, l'effort ne vous arrête pas.",
+          "b": "Vous avez préféré plusieurs options sûres à une seule risquée. Ça n'avait pas besoin d'être précisément celle-là."
+        }
+      },
+      "ocean": {
+        "0": {
+          "a": "Les vagues grossissaient et vous y avez vu un jeu. Plus les choses prennent de l'ampleur, plus vous avez d'énergie.",
+          "b": "Vous avez quitté l'agitation. Vous préférez changer d'endroit plutôt que d'user vos forces à tenir."
+        },
+        "1": {
+          "a": "Vous avez rejoint le mouvement au lieu de regarder. Pour vous, il faut y être pour savoir.",
+          "b": "Vous avez attendu le bon moment. Vous savez qu'en fonçant, on les fait fuir."
+        },
+        "2": {
+          "a": "C'était loin, mais visible, alors vous avez pris la direction de l'île. Un but clair vous donne de l'énergie.",
+          "b": "L'île était tentante et vous avez gardé votre cap. L'endroit que tout le monde veut n'est pas forcément votre destination."
+        },
+        "3": {
+          "a": "Vous n'avez pas lutté, vous avez regardé où ça menait. Vous gardez vos forces pour ce que vous pouvez changer.",
+          "b": "Vous avez refusé de subir le courant. Même si ça fatigue, vous voulez choisir la direction."
+        },
+        "4": {
+          "a": "C'était l'heure du repos et vous avez tout relâché. Pour vous, se reposer fait partie du travail.",
+          "b": "La nuit est tombée et vous avez continué. Difficile de vous reposer quand quelque chose n'est pas fini."
+        },
+        "5": {
+          "a": "Vous avez fait le premier pas vers l'inconnu. Votre curiosité a devancé la peur.",
+          "b": "Vous avez gardé de l'espace face à l'inconnu. Vous aimez décider à quelle vitesse on se rapproche."
+        }
+      },
+      "mountain": {
+        "0": {
+          "a": "Vous avez pris la voie rapide, même difficile. Tant qu'à peiner, autant que ce soit court.",
+          "b": "Vous avez pris la voie longue et sûre. Arriver comptait plus qu'arriver vite."
+        },
+        "1": {
+          "a": "C'est devenu dur et vous avez gardé le même plan. Abandonner là aurait été dommage.",
+          "b": "Le temps a changé, alors vous avez changé de plan. Vous savez que tenir et avancer sont deux choses différentes."
+        },
+        "2": {
+          "a": "Vous avez fait confiance à plus clairvoyant que vous. Profiter d'un bon guide ne vous dérange pas.",
+          "b": "Le guide était superbe et vous avez quand même choisi votre route. Décider par vous-même comptait plus qu'avoir raison en suivant."
+        },
+        "3": {
+          "a": "Vous avez regardé la peur en face. Vous respirez mieux quand vous savez à quel point c'est dangereux.",
+          "b": "Vous avez regardé le but, pas le vide. Vous savez que fixer un souci trop longtemps ralentit."
+        },
+        "4": {
+          "a": "Vous avez avancé sans tout voir. Quand les infos manquent, vous suivez votre intuition.",
+          "b": "Vous avez attendu d'y voir clair. Aller vite dans la mauvaise direction, très peu pour vous."
+        },
+        "5": {
+          "a": "Même près du sommet, vous avez pris le temps de regarder autour. Vous aimez savoir où vous en êtes.",
+          "b": "Il restait peu de chemin et vous avez accéléré. Le repos, c'est quand c'est fini."
+        }
+      },
+      "desert": {
+        "0": {
+          "a": "Vous n'avez pas lutté contre la chaleur, vous avez changé d'heure. Vous misez sur le bon moment plutôt que sur la force.",
+          "b": "Vous saviez que ce serait pénible et vous avez choisi d'avancer maintenant. Remettre à plus tard aurait compliqué les choses."
+        },
+        "1": {
+          "a": "Vous avez trouvé quelque chose de bon et vous en avez bien profité. Vous ne gâchez pas aujourd'hui à cause de demain.",
+          "b": "Il y en avait assez et vous avez quand même gardé une part. Une réserve, et vous voilà plus tranquille."
+        },
+        "2": {
+          "a": "Vous avez fait profil bas en attendant que ça passe. Si ça doit finir, autant patienter.",
+          "b": "Vous avez cherché une meilleure place avant la tempête. Subir sans bouger vous aurait pesé."
+        },
+        "3": {
+          "a": "Vous vouliez savoir qui avait laissé ces traces. Devant une histoire inconnue, vous avez envie de la suivre.",
+          "b": "Vous avez vu le chemin des autres et pris le vôtre. Même pour aller au même endroit, il vous faut votre façon de faire."
+        },
+        "4": {
+          "a": "Vous avez pris pour repère quelque chose de très loin. La direction comptait plus que le confort du moment.",
+          "b": "La nuit, vous avez choisi le repos. Vous faites ce qu'une journée permet, pas plus."
+        },
+        "5": {
+          "a": "C'était peut-être pour rien et vous avez voulu voir. Rester dans le doute vous aurait gêné davantage.",
+          "b": "Vous avez écouté votre ressenti avant de courir. Il ne suffit pas que ça ait l'air bien pour vous faire bouger."
+        }
+      }
+    },
+    "try": {
+      "wolf": "Aujourd'hui, c'est le loup qui a le moins de points. Décidez d'une petite chose sans demander à personne. Le menu du midi suffit.",
+      "bear": "Aujourd'hui, c'est l'ours qui a le moins de points. Finissez un rangement que vous remettiez à plus tard, puis reposez-vous là 10 minutes.",
+      "fox": "Aujourd'hui, c'est le renard qui a le moins de points. Faites une chose habituelle dans un autre ordre.",
+      "dolphin": "Aujourd'hui, c'est le dauphin qui a le moins de points. Écrivez à une personne qui vous vient en tête, juste pour prendre de ses nouvelles.",
+      "cat": "Aujourd'hui, c'est le chat qui a le moins de points. À une demande qui ne vous dit rien, répondez « pas cette fois ».",
+      "owl": "Aujourd'hui, c'est le hibou qui a le moins de points. Choisissez un message auquel vous voulez répondre tout de suite et relisez-le dans une heure.",
+      "eagle": "Aujourd'hui, c'est l'aigle qui a le moins de points. Avant de commencer quelque chose, écrivez en une ligne à quoi ça ressemblera une fois fini.",
+      "lion": "Aujourd'hui, c'est le lion qui a le moins de points. Quand tout le monde attend que quelqu'un parle, donnez votre avis en premier.",
+      "dragon": "Aujourd'hui, c'est le dragon qui a le moins de points. Notez sur papier un grand objectif que vous n'osez pas dire à voix haute.",
+      "rabbit": "Aujourd'hui, c'est le lapin qui a le moins de points. Retirez une tâche de votre journée et gardez cette énergie pour demain.",
+      "butterfly": "Aujourd'hui, c'est le papillon qui a le moins de points. Rentrez par un autre chemin, juste une fois.",
+      "unicorn": "Aujourd'hui, c'est la licorne qui a le moins de points. Faites une chose juste parce qu'elle vous plaît, sans penser à ce qu'on en dira."
+    },
+    "with": {
+      "wolf": "Ne pressez pas un loup de répondre. Ce qu'il dit après y avoir réfléchi seul, c'est ce qu'il pense vraiment.",
+      "bear": "Ne changez pas les plans d'un ours au dernier moment. Prévenu à l'avance, il accepte presque tout.",
+      "fox": "Ne dites pas à un renard comment faire. Donnez-lui juste le résultat voulu et il trouvera un chemin intéressant.",
+      "dolphin": "Quand un dauphin essaie de mettre l'ambiance, répondez-lui, même d'un mot. Sans réaction, il s'inquiète dans son coin.",
+      "cat": "Un chat silencieux n'est pas un chat fâché. Restez à côté sans le faire parler.",
+      "owl": "Laissez à un hibou le temps de réfléchir. Dites-lui que demain convient et sa réponse sera meilleure.",
+      "eagle": "Avec un aigle, commencez par le pourquoi. Une fois qu'il connaît la raison, il s'occupe du reste.",
+      "lion": "Ne tournez pas autour du pot avec un lion. Demandez-lui clairement de l'aide et il se lève aussitôt.",
+      "dragon": "Ne dites pas non au grand projet d'un dragon dès qu'il en parle. Demandez-lui plutôt quelle est la première étape.",
+      "rabbit": "Ne surprenez pas un lapin en haussant la voix. Parlez-lui doucement, une chose à la fois, et il s'ouvrira.",
+      "butterfly": "Laissez à un papillon un peu de temps libre. Un planning plein lui donne envie de s'envoler.",
+      "unicorn": "L'idée d'une licorne peut sembler farfelue. Écoutez-la d'abord jusqu'au bout, vous rirez après."
+    }
   }
 }

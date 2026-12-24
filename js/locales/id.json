@@ -54,7 +54,7 @@
         "b": "Terus berjalan di bawah bulan"
       },
       "1": {
-        "text": "Kamu mendengar geraman di dekat.",
+        "text": "Terdengar geraman di dekatmu.",
         "a": "Berdiri teguh",
         "b": "Panjat pohon"
       },
@@ -139,7 +139,7 @@
       },
       "5": {
         "text": "Kamu mencapai dataran tinggi.",
-        "a": "Istirahat dan survei",
+        "a": "Istirahat dan lihat sekeliling",
         "b": "Terus ke puncak"
       }
     },
@@ -156,17 +156,17 @@
       },
       "2": {
         "text": "Badai pasir mendekat.",
-        "a": "Gali dan tunggu",
+        "a": "Berlindung di balik pasir dan tunggu",
         "b": "Cari perlindungan batu"
       },
       "3": {
         "text": "Kamu melihat jejak di pasir.",
-        "a": "Ikuti mereka",
+        "a": "Ikuti jejaknya",
         "b": "Buat jalanmu sendiri"
       },
       "4": {
         "text": "Bintang-bintang muncul.",
-        "a": "Navigasi dengannya",
+        "a": "Cari arah dari bintang",
         "b": "Berkemah untuk malam"
       },
       "5": {
@@ -332,9 +332,9 @@
     "stressType": "Tipe Stres"
   },
   "guide": {
-    "summaryTitle": "📖 Panduan Arketipe Hewan & Sains Perilaku",
-    "frameworkTitle": "Ekologi Perilaku & Kepribadian Evolusioner",
-    "frameworkText": "Penelitian dalam biologi evolusioner dan psikologi komparatif (Wilson, 1975; Buss, 1991; Gosling & John, 1999) menunjukkan bahwa pola perilaku hewan mengelompok ke dalam strategi bertahan hidup: keberanian vs. kehati-hatian, eksplorasi vs. eksploitasi, dan kerja sama kelompok vs. kemandirian soliter. Tes ini memetakan insting bertahan hidup Anda ke dalam 12 arketipe intuitif.",
+    "summaryTitle": "📖 Cara tes ini memilih hewanmu",
+    "frameworkTitle": "Poin dan hasil",
+    "frameworkText": "Saat kamu memilih satu bioma, tiga hewan yang tinggal di sana menjadi calon. Setiap jawaban di enam adegan memberi mereka 0 sampai 2 poin, lalu kami tampilkan hewan dengan poin tertinggi. Kalau poinnya sama, kami beri tahu. Poin dan penjelasannya kami buat sendiri untuk seru-seruan sambil mengenal diri. Ini bukan tes kepribadian yang teruji secara ilmiah.",
     "biomesTitle": "4 Bioma & 12 Arketipe Bertahan Hidup",
     "forestTitle": "🌲 Hutan — Adaptabilitas & Insting",
     "forestDesc": "Serigala (loyalitas & naluri), Beruang (perlindungan & kekuatan), Rubah (kecerdikan & ketangkasan)",
@@ -346,16 +346,15 @@
     "desertDesc": "Kelinci (kepekaan & kelincahan), Kupu-kupu (perubahan & kreativitas), Unicorn (idealisme murni)",
     "faqTitle": "Pertanyaan yang Sering Diajukan (FAQ)",
     "faq1Q": "Q: Bagaimana cara kerja tes kepribadian hewan roh?",
-    "faq1A": "A: Pilih salah satu dari empat bioma dan ambil keputusan instingtif dalam 6 skenario bertahan hidup di alam liar untuk menemukan arketipe Anda.",
+    "faq1A": "A: Pilih satu dari empat bioma, lalu jawab enam adegan. Hasilnya menampilkan jawaban yang memberi poin, jawaban yang tak terduga, dan hewan di posisi kedua, jadi kamu tahu kenapa hewan itu yang muncul.",
     "faq2Q": "Q: Apakah tes ini diagnosis klinis?",
     "faq2A": "A: Tidak. Ini adalah latihan refleksi diri dan edukasi psikologis, bukan diagnosis medis atau psikologis.",
     "faq3Q": "Q: Apa perbedaannya dengan MBTI atau Big Five?",
-    "faq3A": "A: Alih-alih kuesioner abstrak, tes ini menggunakan skenario bertahan hidup nyata untuk mengeksplorasi toleransi risiko dan kerja sama secara intuitif.",
+    "faq3A": "A: Tes ini tidak mengukur kepribadian seperti MBTI atau Big Five. Ini permainan yang membaca pilihanmu di adegan khayalan lewat hewan.",
     "faq4Q": "Q: Apakah jawaban saya disimpan?",
     "faq4A": "A: Tidak. Seluruh pemrosesan berjalan di browser lokal Anda tanpa pengiriman data ke server.",
     "faq5Q": "Q: Bisakah hasil hewan roh saya berubah seiring waktu?",
     "faq5A": "A: Ya. Seiring perubahan fase kehidupan dan tingkat stres, strategi adaptif Anda dapat berkembang secara alami.",
-    "referencesTitle": "Referensi Ilmiah",
     "reviewDate": "Terakhir diperbarui: Desember 2026",
     "reviewTeam": "Redaksi DopaBrain"
   },
@@ -381,5 +380,184 @@
     "send_title": "Bandingkan dengan teman",
     "send_text": "Saat temanmu membuka tautan, ia melihat hewanmu. Setelah tes, ia melihat hubungan kedua hewan. Tautan hanya memuat hewanmu, bukan jawabanmu.",
     "send_btn": "Kirim ke teman"
+  },
+  "reading": {
+    "title": "Hasil dari jawabanmu",
+    "scoreLabel": "Poin dari enam adegan",
+    "paceLabel": "Berapa kali kamu bergerak duluan",
+    "whyTitle": "Kenapa hewan ini yang muncul",
+    "twistTitle": "Jawaban yang tak terduga",
+    "tryTitle": "Coba ini hari ini",
+    "withTitle": "Cara akrab dengan hewan ini",
+    "more": "Lihat jawabanmu lebih detail",
+    "tie": "Dua hewan mendapat poin yang sama. Kamu boleh pakai yang mana saja.",
+    "close": "Selisihnya cuma 1 poin. Satu jawaban berbeda saja bisa mengubah hewanmu.",
+    "clear": "Hewan lain tertinggal jauh. Di enam adegan, pilihanmu hampir selalu searah.",
+    "noTwist": "Tidak ada jawaban yang melenceng. Keenam adegan memberi poin untuk hewan ini.",
+    "pace": {
+      "fast": "Hampir setiap kali kamu bergerak duluan. Dari jawabanmu, yang berat itu menunggu.",
+      "mixed": "Kadang kamu bergerak, kadang kamu mengamati dulu. Kamu melihat situasinya, bukan ikut satu aturan tetap.",
+      "slow": "Hampir setiap kali kamu berhenti dan melihat dulu. Kamu lebih tidak suka ada yang terlewat daripada terlambat."
+    },
+    "mix": {
+      "wolf_bear": "Serigala yang jalan sendiri, tapi pasang badan kalau ada yang perlu dijaga.",
+      "wolf_fox": "Serigala yang bergerak sendiri dan selalu menyiapkan satu jalan keluar lagi.",
+      "bear_wolf": "Beruang yang menjaga tempatnya, tapi mau jalan malam kalau memang perlu.",
+      "bear_fox": "Beruang yang cari tempat kokoh dulu, baru main akal di dalamnya.",
+      "fox_wolf": "Rubah yang membuka jalan dengan akal dan lebih nyaman melewatinya sendiri.",
+      "fox_bear": "Rubah yang gesit mengintai, tapi tak pernah lupa cari tempat istirahat.",
+      "dolphin_cat": "Lumba-lumba yang datang mengajak main, tapi tetap menyisakan waktu untuk sendiri.",
+      "dolphin_owl": "Lumba-lumba yang melihat-lihat dulu sebelum terjun.",
+      "cat_dolphin": "Kucing yang jaga jarak, lalu tiba-tiba mendekat kalau sudah suka.",
+      "cat_owl": "Kucing yang duduk jauh dan mengamati sampai akhir.",
+      "owl_dolphin": "Burung hantu yang diam mengamati, lalu ikut bergabung kalau rasanya cocok.",
+      "owl_cat": "Burung hantu yang tidak keberatan menunggu ataupun sendirian.",
+      "eagle_lion": "Elang yang memutuskan dari jauh, lalu maju paling depan.",
+      "eagle_dragon": "Elang yang menghitung jalur aman tanpa melupakan puncak.",
+      "lion_eagle": "Singa yang jalan di depan, tapi mengecek jalurnya dulu.",
+      "lion_dragon": "Singa yang langsung mendaki, biar dingin dan curam sekalipun.",
+      "dragon_lion": "Naga yang langsung tancap gas begitu nalurinya bilang ya.",
+      "dragon_eagle": "Naga yang melihat ke bawah sekali sebelum bertaruh besar.",
+      "rabbit_butterfly": "Kelinci yang hati-hati, tapi tak tahan kalau ada yang bikin penasaran.",
+      "rabbit_unicorn": "Kelinci yang pandai berhemat dan bersembunyi, tapi punya standar sendiri.",
+      "butterfly_rabbit": "Kupu-kupu yang terbang ke arah yang menarik dan cepat menyingkir kalau bahaya.",
+      "butterfly_unicorn": "Kupu-kupu yang mengejar keseruan di depan mata sekaligus bintang di kejauhan.",
+      "unicorn_rabbit": "Unicorn yang teguh di jalannya sendiri, tapi tidak memaksakan diri.",
+      "unicorn_butterfly": "Unicorn yang langsung mengecek kalau ada tempat yang belum pernah didatangi siapa pun."
+    },
+    "reads": {
+      "forest": {
+        "0": {
+          "a": "Saat jalan di depan tak terlihat, kamu berhenti dan bikin tempat dulu. Kalau cemas, kamu mengecilkan masalahnya.",
+          "b": "Keadaan memburuk dan kamu tetap lanjut. Kadang berhenti terasa lebih mencemaskan daripada jalan terus."
+        },
+        "1": {
+          "a": "Kamu tidak mundur dari ancaman. Ini jawaban orang yang merasa masalah malah membesar kalau dihindari.",
+          "b": "Kamu tidak melawan, kamu pindah ke posisi yang lebih baik. Tidak terluka lebih penting daripada menang."
+        },
+        "2": {
+          "a": "Sudah dapat tempat bagus, kamu masih penasaran apa selanjutnya. Kamu yakin alirannya akan membawa ke sesuatu.",
+          "b": "Sudah cukup bagus, jadi kamu berhenti di situ. Kamu tak mau kehilangan ini demi mencari yang lebih baik."
+        },
+        "3": {
+          "a": "Kamu tidak menampakkan diri sebelum tahu siapa dia. Dengan orang baru, mungkin kamu lebih dulu mendengarkan.",
+          "b": "Kamu memberi tahu bahwa kamu ada di situ. Kamu memilih cepat jelas daripada saling menebak."
+        },
+        "4": {
+          "a": "Kamu mencari tempat kokoh yang sudah ada, bukan bikin dari nol. Kamu percaya pada yang sudah terbukti.",
+          "b": "Kamu membuatnya sendiri dari bahan yang ada. Rasanya lebih cepat daripada mencari ke sana kemari."
+        },
+        "5": {
+          "a": "Kamu melihatnya dan langsung mengambilnya. Kalau sudah jelas maumu, repot sedikit bukan halangan.",
+          "b": "Kamu memilih beberapa yang aman daripada satu yang berisiko. Tidak harus yang itu juga tak apa."
+        }
+      },
+      "ocean": {
+        "0": {
+          "a": "Ombak membesar dan kamu melihatnya sebagai permainan. Makin besar urusannya, makin semangat kamu.",
+          "b": "Kamu keluar dari keramaian. Kamu lebih suka pindah tempat daripada habis tenaga untuk bertahan."
+        },
+        "1": {
+          "a": "Kamu memilih ikut terjun daripada menonton. Buatmu, harus masuk dulu baru tahu.",
+          "b": "Kamu menunggu waktu yang pas. Kamu tahu kalau buru-buru, mereka akan bubar."
+        },
+        "2": {
+          "a": "Jauh, tapi kelihatan, jadi kamu berangkat. Tujuan yang jelas memberimu tenaga.",
+          "b": "Ada tujuan yang menggoda, tapi kamu tetap di jalurmu. Tempat yang diinginkan semua orang belum tentu tujuanmu."
+        },
+        "3": {
+          "a": "Kamu tidak melawan, kamu lihat ke mana arahnya. Tenagamu kamu simpan untuk hal yang bisa diubah.",
+          "b": "Kamu tidak mau terseret begitu saja. Biar capek, kamu ingin menentukan arahnya sendiri."
+        },
+        "4": {
+          "a": "Waktunya istirahat, kamu benar-benar lepas. Buatmu, istirahat juga termasuk tugas.",
+          "b": "Hari sudah gelap dan kamu tidak berhenti. Kamu susah istirahat kalau ada yang belum selesai."
+        },
+        "5": {
+          "a": "Kamu mendekati yang asing lebih dulu. Rasa penasaranmu lebih cepat daripada takutmu.",
+          "b": "Kamu menjaga jarak dari yang asing. Kamu ingin menentukan sendiri seberapa cepat jadi dekat."
+        }
+      },
+      "mountain": {
+        "0": {
+          "a": "Kamu ambil jalan cepat meski berat. Kalau harus susah, mending sebentar saja.",
+          "b": "Kamu ambil jalan yang lama tapi pasti. Sampai di tujuan lebih penting daripada cepat."
+        },
+        "1": {
+          "a": "Badan sudah berat, rencanamu tetap sama. Berhenti di sini rasanya sayang.",
+          "b": "Cuaca berubah, rencanamu ikut berubah. Kamu tahu bedanya bertahan dan maju."
+        },
+        "2": {
+          "a": "Kamu percaya pada yang bisa melihat lebih jauh. Menurutmu, petunjuk bagus boleh saja dipinjam.",
+          "b": "Ada pemandu hebat, tapi kamu tetap memilih jalanmu. Memutuskan sendiri lebih penting daripada benar karena ikut-ikutan."
+        },
+        "3": {
+          "a": "Kamu melihat langsung bagian yang menakutkan. Kamu lebih tenang kalau tahu seberapa bahayanya.",
+          "b": "Kamu melihat tujuan, bukan jurang di bawah. Kamu tahu terlalu lama menatap kekhawatiran bikin langkah melambat."
+        },
+        "4": {
+          "a": "Kamu bergerak walau belum semuanya terlihat. Saat informasi kurang, kamu percaya firasat.",
+          "b": "Kamu menunggu sampai kelihatan. Kamu tidak suka melaju cepat ke arah yang salah."
+        },
+        "5": {
+          "a": "Dekat puncak pun kamu berhenti dan melihat sekeliling. Kamu ingin tahu sudah sampai sejauh mana.",
+          "b": "Tinggal sedikit lagi, kamu malah tambah tenaga. Kamu baru istirahat kalau sudah selesai."
+        }
+      },
+      "desert": {
+        "0": {
+          "a": "Kamu tidak melawan panas, kamu ganti waktunya. Kamu lebih memilih saat yang tepat daripada adu tenaga.",
+          "b": "Kamu tahu bakal tidak nyaman dan tetap jalan sekarang. Menurutmu, menunda cuma bikin tambah berat."
+        },
+        "1": {
+          "a": "Kamu menemukan hal baik dan menikmatinya sepuasnya. Kamu tidak mengurangi hari ini karena khawatir soal besok.",
+          "b": "Walau berlimpah, kamu tetap menyisakan untuk nanti. Kamu tenang kalau ada cadangan."
+        },
+        "2": {
+          "a": "Kamu merunduk dan menunggu sampai lewat. Kalau memang akan berakhir, mending bertahan saja.",
+          "b": "Kamu mencari tempat yang lebih baik sebelum badai tiba. Diam menahan saja bikin kamu gelisah."
+        },
+        "3": {
+          "a": "Kamu penasaran siapa yang meninggalkan jejak itu. Kalau ada cerita yang belum kamu tahu, kamu ingin mengikutinya.",
+          "b": "Kamu melihat jalan orang lain dan memilih jalan berbeda. Ke tempat yang sama pun, kamu butuh caramu sendiri."
+        },
+        "4": {
+          "a": "Kamu menentukan jalan dari sesuatu yang jauh. Arah lebih penting daripada nyaman saat ini.",
+          "b": "Malam hari kamu memilih istirahat. Kamu jalan secukupnya untuk satu hari."
+        },
+        "5": {
+          "a": "Mungkin sia-sia, tapi kamu tetap pergi melihat. Tidak tahu jawabannya lebih mengganjal buatmu.",
+          "b": "Kamu percaya perasaanmu sebelum berlari ke sana. Kelihatan bagus saja belum cukup untuk membuatmu bergerak."
+        }
+      }
+    },
+    "try": {
+      "wolf": "Hari ini poin serigala paling sedikit. Putuskan satu hal kecil tanpa tanya siapa pun. Menu makan siang saja sudah cukup.",
+      "bear": "Hari ini poin beruang paling sedikit. Bereskan satu hal yang kamu tunda, lalu istirahat 10 menit di situ.",
+      "fox": "Hari ini poin rubah paling sedikit. Lakukan satu rutinitasmu dengan urutan yang berbeda.",
+      "dolphin": "Hari ini poin lumba-lumba paling sedikit. Sapa duluan orang yang terlintas di pikiranmu, sekadar tanya kabar.",
+      "cat": "Hari ini poin kucing paling sedikit. Untuk satu permintaan yang tidak kamu mau, coba bilang “kali ini belum bisa”.",
+      "owl": "Hari ini poin burung hantu paling sedikit. Pilih satu pesan yang ingin langsung kamu balas, lalu baca lagi satu jam kemudian.",
+      "eagle": "Hari ini poin elang paling sedikit. Sebelum mulai sesuatu, tulis satu baris tentang seperti apa hasil akhirnya.",
+      "lion": "Hari ini poin singa paling sedikit. Saat semua orang saling menunggu, sampaikan pendapatmu duluan.",
+      "dragon": "Hari ini poin naga paling sedikit. Tulis di kertas satu tujuan besar yang malu kamu ucapkan.",
+      "rabbit": "Hari ini poin kelinci paling sedikit. Kurangi satu tugas dan simpan tenaganya untuk besok.",
+      "butterfly": "Hari ini poin kupu-kupu paling sedikit. Coba pulang lewat jalan lain, sekali saja.",
+      "unicorn": "Hari ini poin unicorn paling sedikit. Lakukan satu hal karena kamu suka, tanpa memikirkan kata orang."
+    },
+    "with": {
+      "wolf": "Jangan desak serigala untuk menjawab. Yang ia katakan setelah berpikir sendiri, itulah isi hatinya.",
+      "bear": "Jangan ubah janji dengan beruang secara mendadak. Kalau dikabari dulu, hampir semua hal ia terima.",
+      "fox": "Jangan atur cara kerja rubah. Bilang saja hasil yang kamu mau, nanti ia menemukan jalan yang menarik.",
+      "dolphin": "Saat lumba-lumba mencairkan suasana, tanggapi walau cuma sepatah kata. Kalau tak ada reaksi, ia cemas sendiri.",
+      "cat": "Kucing yang diam belum tentu marah. Temani saja di dekatnya tanpa memaksanya bicara.",
+      "owl": "Beri burung hantu waktu untuk berpikir. Bilang boleh dijawab besok, jawabannya akan lebih baik.",
+      "eagle": "Ke elang, jelaskan dulu alasannya. Kalau sudah tahu kenapa, sisanya ia urus sendiri.",
+      "lion": "Jangan pakai kode ke singa. Minta tolong dengan jelas, ia akan langsung bangkit.",
+      "dragon": "Jangan langsung bilang tidak bisa saat mendengar rencana besar naga. Lebih baik tanya apa langkah pertamanya.",
+      "rabbit": "Jangan kagetkan kelinci dengan suara keras. Bicaralah pelan, satu hal dulu, nanti ia membuka diri.",
+      "butterfly": "Sisakan sedikit waktu kosong untuk kupu-kupu. Jadwal yang penuh bikin ia ingin terbang pergi.",
+      "unicorn": "Ide unicorn mungkin terdengar aneh. Dengarkan dulu sampai habis, tertawanya belakangan."
+    }
   }
 }

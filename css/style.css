@@ -1654,3 +1654,24 @@ body {
 
 /* Opened from a friend link: their animal leads and the start button stays in view. */
 #homeScreen:has(#friendInvite:not([hidden])) .cast-grid { display: none; }
+
+/* Result read from the answers */
+.reading { width: 100%; display: grid; gap: 14px; text-align: left; }
+.reading-mix { margin: 0; font-size: 20px; font-weight: 700; line-height: 1.5; text-align: center; color: var(--text-primary); word-break: keep-all; overflow-wrap: anywhere; }
+.reading-title { margin: 0 0 10px; font-size: 16px; font-weight: 700; color: var(--text-primary); }
+.reading-text { margin: 0; font-size: 16px; line-height: 1.6; color: var(--text-primary); }
+.reading-scores, .reading-scenes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.reading-scores + .reading-text { margin-top: 12px; }
+.reading-score { display: grid; grid-template-columns: minmax(72px, auto) 1fr 24px; align-items: center; gap: 10px; font-size: 15px; color: var(--text-primary); }
+.reading-score b { text-align: right; }
+.reading-bar { height: 12px; border: 2px solid var(--t-ink); background: var(--t-surface); }
+.reading-bar-fill { display: block; height: 100%; background: #FF4A1C; }
+.reading-card summary { display: flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 700; cursor: pointer; color: var(--text-primary); }
+.reading-card summary::after { content: '+'; margin-left: auto; padding-left: 12px; font-size: 24px; }
+.reading-card[open] summary::after { content: '\2212'; }
+.reading-card .reading-scenes + .reading-title { margin-top: 22px; }
+.reading-card summary + .reading-title { margin-top: 14px; }
+.reading-scene { border-left: 4px solid var(--t-ink); padding-left: 12px; color: var(--text-primary); }
+.reading-scene-text { display: block; font-size: 14px; }
+.reading-scene strong { display: block; font-size: 16px; }
+.reading-scene p { margin: 4px 0 0; font-size: 16px; line-height: 1.6; }

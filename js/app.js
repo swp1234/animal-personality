@@ -54,7 +54,7 @@ const SCENARIO_ICONS = {
 // choiceA and choiceB each have scoring weights for the 3 animals of the chosen biome
 const SCENARIOS = {
     forest: [
-        { icon: 0, choiceA: { wolf: 1, bear: 0, fox: 2 }, choiceB: { wolf: 2, bear: 1, fox: 0 } },
+        { icon: 0, choiceA: { wolf: 0, bear: 2, fox: 1 }, choiceB: { wolf: 2, bear: 0, fox: 1 } },
         { icon: 1, choiceA: { wolf: 2, bear: 2, fox: 0 }, choiceB: { wolf: 0, bear: 0, fox: 2 } },
         { icon: 2, choiceA: { wolf: 1, bear: 0, fox: 2 }, choiceB: { wolf: 0, bear: 2, fox: 1 } },
         { icon: 3, choiceA: { wolf: 0, bear: 1, fox: 0 }, choiceB: { wolf: 2, bear: 0, fox: 2 } },
@@ -70,10 +70,10 @@ const SCENARIOS = {
         { icon: 5, choiceA: { dolphin: 2, cat: 0, owl: 1 }, choiceB: { dolphin: 0, cat: 2, owl: 0 } }
     ],
     mountain: [
-        { icon: 0, choiceA: { eagle: 1, lion: 2, dragon: 2 }, choiceB: { eagle: 2, lion: 0, dragon: 0 } },
-        { icon: 1, choiceA: { eagle: 1, lion: 2, dragon: 1 }, choiceB: { eagle: 2, lion: 0, dragon: 0 } },
+        { icon: 0, choiceA: { eagle: 0, lion: 1, dragon: 2 }, choiceB: { eagle: 2, lion: 1, dragon: 0 } },
+        { icon: 1, choiceA: { eagle: 0, lion: 2, dragon: 1 }, choiceB: { eagle: 2, lion: 0, dragon: 0 } },
         { icon: 2, choiceA: { eagle: 2, lion: 1, dragon: 0 }, choiceB: { eagle: 0, lion: 2, dragon: 1 } },
-        { icon: 3, choiceA: { eagle: 1, lion: 0, dragon: 2 }, choiceB: { eagle: 2, lion: 1, dragon: 0 } },
+        { icon: 3, choiceA: { eagle: 1, lion: 0, dragon: 2 }, choiceB: { eagle: 0, lion: 2, dragon: 1 } },
         { icon: 4, choiceA: { eagle: 0, lion: 1, dragon: 2 }, choiceB: { eagle: 2, lion: 1, dragon: 0 } },
         { icon: 5, choiceA: { eagle: 0, lion: 0, dragon: 1 }, choiceB: { eagle: 1, lion: 2, dragon: 0 } }
     ],
@@ -87,6 +87,9 @@ const SCENARIOS = {
     ]
 };
 
+// Choices that move first (the other choice stops, waits or looks), per scene. Used for the pace reading.
+const MOVES_FIRST = { forest: ['b', 'a', 'a', 'b', 'b', 'a'], ocean: ['a', 'a', 'a', 'b', 'b', 'a'], mountain: ['a', 'a', 'ab', 'b', 'a', 'b'], desert: ['b', 'a', 'b', 'ab', 'a', 'a'] };
+
 // i18n keys for animal data (names, descriptions, etc.)
 // These map to locale JSON keys like "animals.wolf.name", "animals.wolf.description", etc.
 
@@ -97,6 +100,7 @@ class WildernessSurvivalApp {
         this.selectedBiome = null;
         this.currentScenario = 0;
         this.scores = {};
+        this.choices = [];
         this.result = null;
         this.resultInlineAdLoaded = false;
         this.resultShareUrl = '';
@@ -173,7 +177,9 @@ class WildernessSurvivalApp {
 
     trackEvent(name, params = {}) {
         if (typeof gtag !== 'function') return;
-        gtag('event', name, params);
+        // Answers and results stay in the browser, as the page promises. The share address names the animal too.
+        const { choice, biome, result_key, result_type, utm_content, share_url, ...safe } = params;
+        gtag('event', name, safe);
     }
 
     trackIntroView() {
@@ -503,6 +509,7 @@ class WildernessSurvivalApp {
         this.selectedBiome = biome;
         this.currentScenario = 0;
         this.scores = {};
+        this.choices = [];
 
         // Initialize scores for the 3 animals of this biome
         const biomeAnimals = Object.keys(ANIMALS).filter(a => ANIMALS[a].biome === biome);
@@ -567,6 +574,8 @@ class WildernessSurvivalApp {
             scenario_index: this.currentScenario + 1,
             choice
         });
+
+        this.choices[this.currentScenario] = choice.toLowerCase();
 
         // Add scores
         for (const animal in scoring) {
@@ -633,20 +642,65 @@ class WildernessSurvivalApp {
     }
 
     calculateResult() {
-        let maxScore = -1;
-        let resultKey = null;
-
-        for (const animal in this.scores) {
-            if (this.scores[animal] > maxScore) {
-                maxScore = this.scores[animal];
-                resultKey = animal;
-            }
-        }
-
+        const rank = Object.keys(this.scores).sort((x, y) => this.scores[y] - this.scores[x]);
+        const key = rank[0];
+        const scenes = SCENARIOS[this.selectedBiome].map((scene, i) => {
+            const pick = this.choices[i];
+            const points = pick === 'a' ? scene.choiceA : scene.choiceB;
+            const best = Math.max(...Object.values(points));
+            return { i, pick, points: points[key], lead: points[key] - Math.max(...rank.slice(1).map((k) => points[k])), best };
+        });
         this.result = {
-            key: resultKey,
-            data: ANIMALS[resultKey]
+            key,
+            data: ANIMALS[key],
+            rank,
+            gap: this.scores[key] - this.scores[rank[1]],
+            // The answers that set this animal apart most, and the one that pointed elsewhere.
+            why: scenes.filter((s) => s.points > 0).sort((x, y) => y.lead - x.lead || y.points - x.points || x.i - y.i).slice(0, 3).sort((x, y) => x.i - y.i),
+            twist: scenes.filter((s) => s.points === 0).sort((x, y) => y.best - x.best || x.i - y.i)[0] || null,
+            moves: scenes.filter((s) => MOVES_FIRST[this.selectedBiome][s.i].includes(s.pick)).length
         };
+    }
+
+    getMixText() {
+        return i18n.t(`reading.mix.${this.result.rank[0]}_${this.result.rank[1]}`);
+    }
+
+    renderReading() {
+        const { rank, gap, why, twist, moves } = this.result;
+        const t = (k) => i18n.t('reading.' + k);
+        const make = (tag, className, text) => {
+            const e = document.createElement(tag);
+            e.className = className;
+            if (text) e.textContent = text;
+            return e;
+        };
+        document.getElementById('readingMix').textContent = this.getMixText();
+        const note = document.getElementById('readingGap');
+        note.textContent = gap === 0 ? t('tie') : gap === 1 ? t('close') : gap >= 4 ? t('clear') : '';
+        note.hidden = !note.textContent;
+        const top = Math.max(...rank.map((k) => this.scores[k]), 1);
+        document.getElementById('readingScores').replaceChildren(...rank.map((k) => {
+            const row = make('li', 'reading-score');
+            const bar = make('span', 'reading-bar');
+            bar.setAttribute('aria-hidden', 'true');
+            const fill = make('span', 'reading-bar-fill');
+            fill.style.width = (this.scores[k] / top * 100) + '%';
+            bar.append(fill);
+            row.append(make('span', 'reading-score-name', i18n.t(`animals.${k}.name`)), bar, make('b', '', String(this.scores[k])));
+            return row;
+        }));
+        document.getElementById('readingTry').textContent = t('try.' + rank[2]);
+        document.getElementById('readingPaceCount').textContent = moves + ' / 6';
+        document.getElementById('readingPace').textContent = t('pace.' + (moves >= 5 ? 'fast' : moves <= 1 ? 'slow' : 'mixed'));
+        const scene = ({ i, pick }) => {
+            const item = make('li', 'reading-scene');
+            const at = `scenarios.${this.selectedBiome}.${i}.`;
+            item.append(make('span', 'reading-scene-text', i18n.t(at + 'text')), make('strong', '', i18n.t(at + pick)), make('p', '', t(`reads.${this.selectedBiome}.${i}.${pick}`)));
+            return item;
+        };
+        document.getElementById('readingWhy').replaceChildren(...why.map(scene));
+        document.getElementById('readingTwist').replaceChildren(twist ? scene(twist) : make('li', '', t('noTwist')));
     }
 
     displayResult() {
@@ -664,7 +718,7 @@ class WildernessSurvivalApp {
 
         // Title and subtitle
         document.getElementById('resultTitle').textContent = i18n.t('animals.' + key + '.name');
-        document.getElementById('resultSubtitle').textContent = i18n.t('animals.' + key + '.description');
+        this.renderReading();
 
         // Characteristics
         document.getElementById('resultCharacteristics').textContent = i18n.t('animals.' + key + '.characteristics');
@@ -807,7 +861,7 @@ class WildernessSurvivalApp {
         ctx.fillStyle = '#1F3FBF';
         let y = wrap(animal.traits.map(t => '#' + i18n.t('traits.' + t).replace(/\s+/g, '')).join('  '), boxTop + 226, '700 36px ' + bodyFont, 48, 2);
         ctx.fillStyle = '#111111';
-        wrap(i18n.t('animals.' + key + '.description'), y + 14, '500 36px ' + bodyFont, 52, Math.floor((boxTop + boxHeight - y - 40) / 52));
+        wrap(this.getMixText(), y + 18, '700 42px ' + bodyFont, 58, Math.floor((boxTop + boxHeight - y - 40) / 58));
         ctx.textAlign = 'center';
         ctx.font = '700 34px ' + bodyFont;
         ctx.fillText('dopabrain.com/animal-personality', W / 2, H - (tall ? 90 : 34));
@@ -921,6 +975,7 @@ class WildernessSurvivalApp {
         const text = document.getElementById('friendMatchText');
         text.dataset.i18n = 'friend.' + relation;
         text.textContent = i18n.t('friend.' + relation);
+        document.getElementById('friendMatchWith').textContent = i18n.t('reading.with.' + friend);
         document.getElementById('friendMatch').hidden = false;
         return relation;
     }
@@ -942,6 +997,7 @@ class WildernessSurvivalApp {
         this.selectedBiome = null;
         this.currentScenario = 0;
         this.scores = {};
+        this.choices = [];
         this.result = null;
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }

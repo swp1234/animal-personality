@@ -97,7 +97,7 @@
       },
       "3": {
         "text": "Die Strömung zieht dich.",
-        "a": "Mitfließen",
+        "a": "Sich treiben lassen",
         "b": "Dagegen ankämpfen"
       },
       "4": {
@@ -107,7 +107,7 @@
       },
       "5": {
         "text": "Ein anderes Wesen taucht auf.",
-        "a": "Neugierig nähern",
+        "a": "Neugierig näher schwimmen",
         "b": "Abstand halten"
       }
     },
@@ -130,12 +130,12 @@
       "3": {
         "text": "Du stehst am Klippenrand.",
         "a": "Hinunterschauen",
-        "b": "Auf den Gipfel fokussieren"
+        "b": "Den Gipfel im Blick behalten"
       },
       "4": {
         "text": "Nebel zieht auf.",
         "a": "Den Instinkten vertrauen",
-        "b": "Warten bis er sich lichtet"
+        "b": "Warten, bis er sich lichtet"
       },
       "5": {
         "text": "Du erreichst ein Plateau.",
@@ -332,9 +332,9 @@
     "stressType": "Stresstyp"
   },
   "guide": {
-    "summaryTitle": "📖 Leitfaden zu Tierarchetypen & Verhaltensforschung",
-    "frameworkTitle": "Verhaltensökologie & evolutionäre Persönlichkeit",
-    "frameworkText": "Forschungen in der Evolutionsbiologie und vergleichenden Psychologie (Wilson, 1975; Buss, 1991; Gosling & John, 1999) belegen, dass Verhaltensphänotypen ökologischen Überlebensstrategien folgen: Mut vs. Vorsicht, Erkundung vs. Ressourcennutzung und Gruppenkooperation vs. solitäre Unabhängigkeit. Dieser Test übersetzt simulierte Überlebensentscheidungen in 12 archetypische Profile.",
+    "summaryTitle": "📖 So findet dieser Test dein Tier",
+    "frameworkTitle": "Punkte und Ergebnis",
+    "frameworkText": "Mit der Wahl einer Umgebung stehen die drei Tiere, die dort leben, zur Auswahl. Jede Antwort in den sechs Szenen bringt ihnen 0 bis 2 Punkte, und das Tier mit den meisten Punkten wird angezeigt. Bei Gleichstand steht das dabei. Die Punkte und Texte haben wir selbst geschrieben, zum Spaß und um ein wenig über sich nachzudenken. Das ist kein wissenschaftlich geprüfter Persönlichkeitstest.",
     "biomesTitle": "Die 4 Biome & 12 Überlebensarchetypen",
     "forestTitle": "🌲 Wald — Anpassung & Instinkt",
     "forestDesc": "Wolf (Loyalität & Instinkt), Bär (Schutz & Kraft), Fuchs (Klugheit & Gewandtheit)",
@@ -346,16 +346,15 @@
     "desertDesc": "Hase (Wachsamkeit & Schnelligkeit), Schmetterling (Transformation & Kreativität), Einhorn (Idealismus)",
     "faqTitle": "Häufig gestellte Fragen (FAQ)",
     "faq1Q": "Q: Wie funktioniert der Krafttier-Persönlichkeitstest?",
-    "faq1A": "A: Wählen Sie eines von vier Biomen und treffen Sie in 6 Überlebensszenarien instinktive Entscheidungen, um Ihren passenden Tierarchetyp zu ermitteln.",
+    "faq1A": "A: Einfach eine von vier Umgebungen wählen und sechs Szenen beantworten. Das Ergebnis zeigt die Antworten, die Punkte gebracht haben, die Antwort, die aus der Reihe tanzt, und das Tier auf Platz zwei. So ist zu sehen, warum es dieses Tier geworden ist.",
     "faq2Q": "Q: Handelt es sich um eine klinische Diagnose?",
     "faq2A": "A: Nein. Es ist ein spielerisches Selbstreflexionsinstrument basierend auf Archetypenpsychologie und Tierverhaltensforschung.",
     "faq3Q": "Q: Wie unterscheidet sich der Test von MBTI oder Big Five?",
-    "faq3A": "A: Anstelle abstrakter Fragebögen veranschaulicht er Risikobereitschaft und Kooperation anhand konkreter Überlebensentscheidungen.",
+    "faq3A": "A: Dieser Test misst die Persönlichkeit nicht, wie es MBTI oder Big Five versuchen. Er ist ein Spiel, das Antworten auf ausgedachte Szenen mit Tieren vergleicht.",
     "faq4Q": "Q: Werden meine Antworten gespeichert?",
     "faq4A": "A: Nein. Alle Berechnungen laufen ausschließlich lokal in Ihrem Browser ab. Keine Daten werden an Server übertragen.",
     "faq5Q": "Q: Kann sich mein Krafttier im Laufe der Zeit ändern?",
     "faq5A": "A: Ja. Mit veränderten Lebensphasen, Stressleveln und Erfahrungen passen sich auch instinktive Bewältigungsmuster an.",
-    "referencesTitle": "Wissenschaftliche Referenzen",
     "reviewDate": "Zuletzt aktualisiert: Dezember 2026",
     "reviewTeam": "DopaBrain Redaktion"
   },
@@ -381,5 +380,184 @@
     "send_title": "Mit anderen vergleichen",
     "send_text": "Wer deinen Link öffnet, sieht dein Tier und nach dem Test, wie gut beide Tiere zusammenpassen. Der Link enthält dein Tier, nicht deine Antworten.",
     "send_btn": "Link verschicken"
+  },
+  "reading": {
+    "title": "Was deine Antworten verraten",
+    "scoreLabel": "Punkte aus deinen sechs Szenen",
+    "paceLabel": "Gleich losgelegt",
+    "whyTitle": "Warum es dieses Tier geworden ist",
+    "twistTitle": "Die Antwort, die aus der Reihe tanzt",
+    "tryTitle": "Probier heute mal das",
+    "withTitle": "So kommt man mit diesem Tier gut aus",
+    "more": "Deine Antworten im Detail ansehen",
+    "tie": "Zwei Tiere haben genau gleich viele Punkte. Beide Namen passen zu dir.",
+    "close": "Es war nur ein Punkt Unterschied. Eine einzige andere Antwort hätte dein Tier ändern können.",
+    "clear": "Die anderen Tiere lagen deutlich zurück. Du hast in den sechs Szenen ziemlich oft dieselbe Richtung gewählt.",
+    "noTwist": "Keine Antwort fällt aus der Reihe. Alle sechs Szenen haben diesem Tier Punkte gebracht.",
+    "pace": {
+      "fast": "Du bist fast jedes Mal sofort losgelaufen. Warten fällt dir hier offenbar schwer.",
+      "mixed": "Mal bist du losgelaufen, mal hast du erst geschaut. Du bist nach der Situation gegangen, nicht nach einer festen Regel.",
+      "slow": "Du hast fast jedes Mal erst angehalten und geschaut. Etwas zu übersehen stört dich mehr, als spät dran zu sein."
+    },
+    "mix": {
+      "wolf_bear": "Ein Wolf, der seinen eigenen Weg geht, aber stehen bleibt, wenn es etwas zu beschützen gibt.",
+      "wolf_fox": "Ein Wolf, der allein unterwegs ist und trotzdem immer einen zweiten Ausweg kennt.",
+      "bear_wolf": "Ein Bär, der seinen Platz hält, aber auch nachts loszieht, wenn es sein muss.",
+      "bear_fox": "Ein Bär, der sich erst einen festen Platz sucht und dort dann erfinderisch wird.",
+      "fox_wolf": "Ein Fuchs, der mit Köpfchen einen Weg findet und ihn am liebsten allein geht.",
+      "fox_bear": "Ein Fuchs, der sich flink umsieht, aber nie auf einen guten Rastplatz verzichtet.",
+      "dolphin_cat": "Ein Delfin, der gern zum Spielen kommt und sich trotzdem etwas Zeit für sich lässt.",
+      "dolphin_owl": "Ein Delfin, der einmal genau hinschaut, bevor er ins Wasser springt.",
+      "cat_dolphin": "Eine Katze, die Abstand hält und plötzlich neben dir sitzt, wenn sie dich mag.",
+      "cat_owl": "Eine Katze, die weit weg sitzt und bis zum Schluss zuschaut.",
+      "owl_dolphin": "Eine Eule, die still zuschaut und dann mitmacht, wenn es sich gut anfühlt.",
+      "owl_cat": "Eine Eule, der weder Warten noch Alleinsein etwas ausmacht.",
+      "eagle_lion": "Ein Adler, der aus der Ferne entscheidet und dann vorangeht.",
+      "eagle_dragon": "Ein Adler, der den sicheren Weg abschätzt und den Gipfel trotzdem nie vergisst.",
+      "lion_eagle": "Ein Löwe, der vorangeht, aber vorher den Weg prüft.",
+      "lion_dragon": "Ein Löwe, der erst mal losklettert, auch wenn es kalt und steil ist.",
+      "dragon_lion": "Ein Drache, der mit voller Kraft loslegt, sobald sein Bauch Ja sagt.",
+      "dragon_eagle": "Ein Drache, der noch einmal nach unten schaut, bevor er alles auf eine Karte setzt.",
+      "rabbit_butterfly": "Ein vorsichtiger Hase, der an nichts Spannendem vorbeikommt.",
+      "rabbit_unicorn": "Ein Hase, der sparen und sich verstecken kann und trotzdem seine eigenen Maßstäbe hat.",
+      "butterfly_rabbit": "Ein Schmetterling, der dahin fliegt, wo es ihn hinzieht, und bei Gefahr schnell weg ist.",
+      "butterfly_unicorn": "Ein Schmetterling, der dem Spaß vor der Nase und dem fernen Stern zugleich folgt.",
+      "unicorn_rabbit": "Ein Einhorn, das auf seinem Weg besteht, sich dabei aber nicht übernimmt.",
+      "unicorn_butterfly": "Ein Einhorn, das nachsehen muss, wo sonst noch niemand war."
+    },
+    "reads": {
+      "forest": {
+        "0": {
+          "a": "Du konntest nichts mehr sehen, also hast du angehalten und dir erst einen Platz gebaut. Wenn du unruhig bist, nimmst du dir weniger vor.",
+          "b": "Es wurde schwieriger und du hast trotzdem weitergemacht. Stehenbleiben macht dich vielleicht nervöser als Weitergehen."
+        },
+        "1": {
+          "a": "Du bist vor der Gefahr nicht zurückgewichen. So antwortet, wer glaubt, dass Ausweichen alles nur größer macht.",
+          "b": "Statt zu kämpfen, hast du dir einen besseren Platz gesucht. Heil bleiben war dir wichtiger als gewinnen."
+        },
+        "2": {
+          "a": "Du hattest einen guten Platz und wolltest trotzdem wissen, was danach kommt. Du hast darauf vertraut, dass der Bach dich weiterführt.",
+          "b": "Gut genug war gut genug, also bist du geblieben. Du wolltest das hier nicht verlieren, nur weil es woanders besser sein könnte."
+        },
+        "3": {
+          "a": "Du hast dich nicht gezeigt, solange unklar war, wer da kommt. Bei neuen Leuten hörst du vielleicht lieber erst zu.",
+          "b": "Du hast gleich gezeigt, dass du da bist. Klarheit war dir lieber als stummes Belauern."
+        },
+        "4": {
+          "a": "Du hast etwas Stabiles gesucht, das schon da ist. Du vertraust auf das, was sich bewährt hat.",
+          "b": "Du hast mit dem gebaut, was herumlag. Selbst machen kam dir schneller vor als lange suchen."
+        },
+        "5": {
+          "a": "Du hast es gesehen und bist hin. Wenn du weißt, was du willst, schreckt dich die Mühe nicht ab.",
+          "b": "Lieber mehrere sichere Sachen als eine riskante. Es musste nicht genau das eine sein."
+        }
+      },
+      "ocean": {
+        "0": {
+          "a": "Die Wellen wurden größer und du hattest Lust darauf. Wenn mehr los ist, bekommst du Energie.",
+          "b": "Du bist raus aus dem Trubel. Du wechselst lieber den Ort, als deine Kraft fürs Durchhalten zu verbrauchen."
+        },
+        "1": {
+          "a": "Du wolltest mitmachen statt zuschauen. Für dich weiß man erst Bescheid, wenn man mittendrin ist.",
+          "b": "Du hast auf den richtigen Moment gewartet. Du weißt, dass sonst alle auseinanderstieben."
+        },
+        "2": {
+          "a": "Es war weit, aber du konntest das Ziel sehen, also bist du los. Ein klares Ziel gibt dir Kraft.",
+          "b": "Das Ziel war verlockend und du bist trotzdem auf deinem Kurs geblieben. Wo alle hinwollen, musst du nicht unbedingt hin."
+        },
+        "3": {
+          "a": "Du hast dich nicht gewehrt, sondern geschaut, wohin es geht. Du sparst deine Kraft, wenn du etwas nicht ändern kannst.",
+          "b": "Du wolltest dich nicht einfach mitziehen lassen. Auch wenn es anstrengt, bestimmst du die Richtung lieber selbst."
+        },
+        "4": {
+          "a": "Als es Zeit für eine Pause war, hast du losgelassen. Ausruhen gehört für dich dazu.",
+          "b": "Es wurde dunkel und du hast weitergemacht. Solange etwas offen ist, fällt dir Ausruhen schwer."
+        },
+        "5": {
+          "a": "Du bist zuerst auf jemand Fremdes zugegangen. Deine Neugier war schneller als deine Angst.",
+          "b": "Du hast zu jemand Fremdem Abstand gehalten. Wie schnell man sich näherkommt, bestimmst du gern selbst."
+        }
+      },
+      "mountain": {
+        "0": {
+          "a": "Du hast den harten, schnellen Weg genommen. Lieber kurz und heftig als lang und mühsam.",
+          "b": "Du hast den längeren, sicheren Weg genommen. Ankommen war dir wichtiger als Tempo."
+        },
+        "1": {
+          "a": "Es wurde hart, der Plan blieb. Hier aufzuhören wäre dir zu schade gewesen.",
+          "b": "Das Wetter schlug um, also hast du umgeplant. Du weißt, dass Durchhalten und Vorankommen nicht dasselbe sind."
+        },
+        "2": {
+          "a": "Du hast jemandem vertraut, der weiter sieht als du. Gute Wegweiser nimmst du gern an.",
+          "b": "Da war jemand, der den Weg zeigt, und du bist trotzdem deinen eigenen gegangen. Selbst entscheiden war dir wichtiger, als durch Hinterherlaufen richtigzuliegen."
+        },
+        "3": {
+          "a": "Du hast genau dahin geschaut, wo es unheimlich ist. Du wirst ruhiger, wenn du weißt, wie groß die Gefahr ist.",
+          "b": "Du hast auf dein Ziel geschaut und nicht in die Tiefe. Du weißt, dass langes Starren auf Sorgen dich nur bremst."
+        },
+        "4": {
+          "a": "Du bist losgegangen, bevor alles zu sehen war. Wenn Infos fehlen, hörst du auf dein Bauchgefühl.",
+          "b": "Du hast gewartet, bis du etwas sehen konntest. Schnell in die falsche Richtung zu laufen wäre für dich das Schlimmste."
+        },
+        "5": {
+          "a": "Selbst kurz vor dem Gipfel hast du Pause gemacht und dich umgesehen. Du weißt gern, wie weit du schon bist.",
+          "b": "Kurz vor dem Ziel hast du noch mal zugelegt. Pause gibt es bei dir erst, wenn es geschafft ist."
+        }
+      },
+      "desert": {
+        "0": {
+          "a": "Du hast nicht gegen die Hitze gekämpft, sondern die Uhrzeit geändert. Der richtige Zeitpunkt zählt für dich mehr als Kraft.",
+          "b": "Du wusstest, dass es unangenehm wird, und bist trotzdem gleich los. Aufschieben hätte es für dich nur schwerer gemacht."
+        },
+        "1": {
+          "a": "Du hast etwas Gutes gefunden und es voll genossen. Du machst das Heute nicht kleiner, nur aus Sorge um morgen.",
+          "b": "Es war genug da und du hast trotzdem etwas aufgehoben. Mit einer Reserve bist du entspannter."
+        },
+        "2": {
+          "a": "Du hast dich klein gemacht und gewartet, bis es vorbei ist. Was sowieso aufhört, sitzt du lieber aus.",
+          "b": "Du hast dir einen besseren Platz gesucht, bevor der Sturm da war. Einfach nur aushalten hätte dich verrückt gemacht."
+        },
+        "3": {
+          "a": "Du wolltest wissen, von wem die Spuren sind. Wenn du auf eine unbekannte Geschichte stößt, willst du ihr nachgehen.",
+          "b": "Du hast den Weg der anderen gesehen und bist anders gegangen. Auch zum selben Ziel willst du auf deine Art."
+        },
+        "4": {
+          "a": "Du hast dich an etwas weit Entferntem orientiert. Die Richtung war dir wichtiger als Bequemlichkeit.",
+          "b": "Du hast es für heute gut sein lassen. Du gehst so weit, wie ein Tag eben reicht."
+        },
+        "5": {
+          "a": "Es hätte umsonst sein können und du bist trotzdem nachsehen gegangen. Es nicht zu wissen hätte dich mehr gestört.",
+          "b": "Du hast auf dein Gefühl gehört, bevor du losrennst. Nur weil etwas gut aussieht, läufst du noch nicht los."
+        }
+      }
+    },
+    "try": {
+      "wolf": "Der Wolf hat heute die wenigsten Punkte. Entscheide eine Kleinigkeit ganz allein, ohne zu fragen. Das Mittagessen reicht schon.",
+      "bear": "Der Bär hat heute die wenigsten Punkte. Räum eine Sache auf, die du vor dir herschiebst, und ruh dich genau dort zehn Minuten aus.",
+      "fox": "Der Fuchs hat heute die wenigsten Punkte. Mach etwas, das du immer machst, in einer anderen Reihenfolge.",
+      "dolphin": "Der Delfin hat heute die wenigsten Punkte. Schreib jemandem, der dir gerade einfällt, und frag einfach, wie es so geht.",
+      "cat": "Die Katze hat heute die wenigsten Punkte. Sag bei einer Bitte, auf die du keine Lust hast: „Diesmal geht es nicht.“",
+      "owl": "Die Eule hat heute die wenigsten Punkte. Nimm eine Nachricht, auf die du sofort antworten willst, und lies sie in einer Stunde noch mal.",
+      "eagle": "Der Adler hat heute die wenigsten Punkte. Schreib vor dem Anfangen in einer Zeile auf, wie es fertig aussehen soll.",
+      "lion": "Der Löwe hat heute die wenigsten Punkte. Wenn alle nur darauf warten, dass jemand etwas sagt, fang du an.",
+      "dragon": "Der Drache hat heute die wenigsten Punkte. Schreib ein großes Ziel auf, das du dich kaum laut zu sagen traust.",
+      "rabbit": "Der Hase hat heute die wenigsten Punkte. Streich heute eine Aufgabe und heb dir die Kraft für morgen auf.",
+      "butterfly": "Der Schmetterling hat heute die wenigsten Punkte. Geh ein einziges Mal auf einem anderen Weg nach Hause.",
+      "unicorn": "Das Einhorn hat heute die wenigsten Punkte. Mach eine Sache nur, weil du sie magst, egal, was andere dazu sagen."
+    },
+    "with": {
+      "wolf": "Dräng einen Wolf nicht zu einer Antwort. Was er sagt, nachdem er allein nachgedacht hat, meint er auch so.",
+      "bear": "Wirf Pläne mit einem Bären nicht plötzlich um. Wenn du früh Bescheid gibst, macht er fast alles mit.",
+      "fox": "Schreib einem Fuchs nicht vor, wie er es machen soll. Sag nur, was du brauchst, und er findet einen spannenden Weg.",
+      "dolphin": "Wenn ein Delfin für gute Stimmung sorgt, geh wenigstens kurz darauf ein. Kommt nichts zurück, macht er sich Sorgen.",
+      "cat": "Eine stille Katze ist keine wütende Katze. Bleib in der Nähe und bring sie nicht zum Reden.",
+      "owl": "Gib einer Eule erst Zeit zum Nachdenken. Sag, dass morgen auch reicht, und du bekommst eine bessere Antwort.",
+      "eagle": "Sag einem Adler zuerst, warum. Wenn er den Grund kennt, kümmert er sich um den Rest.",
+      "lion": "Red bei einem Löwen nicht um den heißen Brei herum. Bitte klar um Hilfe und er steht sofort auf.",
+      "dragon": "Sag zum großen Plan eines Drachen nicht gleich Nein. Frag lieber, was der erste Schritt ist.",
+      "rabbit": "Erschreck einen Hasen nicht mit lauter Stimme. Sprich leise und über eine Sache nach der anderen, dann öffnet er sich.",
+      "butterfly": "Lass einem Schmetterling ein bisschen freie Zeit. Bei einem vollen Terminplan will er davonfliegen.",
+      "unicorn": "Die Idee eines Einhorns klingt vielleicht komisch. Hör sie dir erst bis zum Ende an, lachen könnt ihr danach."
+    }
   }
 }

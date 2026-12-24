@@ -71,7 +71,7 @@
       "4": {
         "text": "Fırtına geliyor.",
         "a": "Mağara bul",
-        "b": "Dallardan gölgelik yap"
+        "b": "Dallardan çatı yap"
       },
       "5": {
         "text": "Yukarıda yiyecek görürsün.",
@@ -88,7 +88,7 @@
       "1": {
         "text": "Bir balık sürüsü görürsün.",
         "a": "Dal",
-        "b": "Yüzeyde sabır bekle"
+        "b": "Yüzeyde sabırla bekle"
       },
       "2": {
         "text": "Uzakta bir ada belirir.",
@@ -97,12 +97,12 @@
       },
       "3": {
         "text": "Akım seni çeker.",
-        "a": "Akışa bırak",
+        "a": "Kendini akıntıya bırak",
         "b": "Karşı koy"
       },
       "4": {
         "text": "Suyun üzerine gece düşer.",
-        "a": "Süz ve dinlen",
+        "a": "Suda süzül ve dinlen",
         "b": "Yüzmeye devam et"
       },
       "5": {
@@ -152,11 +152,11 @@
       "1": {
         "text": "Bir vaha bulursun.",
         "a": "Bol bol iç",
-        "b": "Dikkatli paylaştir"
+        "b": "İdareli iç"
       },
       "2": {
         "text": "Kum fırtınası yaklaşır.",
-        "a": "Kazarak bekle",
+        "a": "Kuma sokul ve bekle",
         "b": "Kaya sığınak bul"
       },
       "3": {
@@ -332,9 +332,9 @@
     "stressType": "Stres Tipi"
   },
   "guide": {
-    "summaryTitle": "📖 Hayvan Arketipleri ve Davranış Bilimi Rehberi",
-    "frameworkTitle": "Davranışsal Ekoloji ve Evrimsel Kişilik",
-    "frameworkText": "Evrimsel biyoloji ve karşılaştırmalı psikoloji araştırmaları (Wilson, 1975; Buss, 1991; Gosling & John, 1999), hayvan davranış kalıplarının ekolojik hayatta kalma stratejileri etrafında kümelendiğini göstermektedir: cesaret ve temkinlilik, keşif ve kaynak kullanımı, sürü iş birliği ve bağımsızlık. Bu test, simüle edilmiş hayatta kalma kararlarınızı 12 sezgisel arketipe dönüştürür.",
+    "summaryTitle": "📖 Bu test hayvanınızı nasıl seçiyor",
+    "frameworkTitle": "Puanlar ve sonuç",
+    "frameworkText": "Bir ortam seçtiğinizde orada yaşayan üç hayvan aday olur. Altı sahnedeki her cevap bu hayvanlara 0 ile 2 arasında puan verir ve en çok puanı alan hayvan gösterilir. Puanlar eşitse bunu da belirtiriz. Puanları ve yorumları eğlence olsun, biraz da kendinize bakın diye kendimiz yazdık. Bu, bilimsel olarak sınanmış bir kişilik testi değildir.",
     "biomesTitle": "4 Biyom ve 12 Hayatta Kalma Arketipi",
     "forestTitle": "🌲 Orman — Uyum Yeteneği & Sezgi",
     "forestDesc": "Kurt (sadakat & içgüdü), Ayı (koruma & güç), Tilki (kurnazlık & çeviklik)",
@@ -346,16 +346,15 @@
     "desertDesc": "Tavşan (duyarlılık & hız), Kelebek (değişim & yaratıcılık), Tekboynuz (saf idealizm)",
     "faqTitle": "Sıkça Sorulan Sorular (SSS)",
     "faq1Q": "Q: Ruh hayvanı testi nasıl çalışır?",
-    "faq1A": "A: Dört biyomdan birini seçin ve 6 hayatta kalma senaryosunda içgüdüsel kararlar verin. Tercihleriniz 12 hayvan arketipi ile eşleştirilir.",
+    "faq1A": "A: Dört ortamdan birini seçip altı sahneyi cevaplamanız yeterli. Sonuçta puan getiren cevapları, beklenmedik cevabı ve ikinci sıradaki hayvanı görürsünüz. Böylece neden o hayvanın çıktığı anlaşılır.",
     "faq2Q": "Q: Bu test klinik bir teşhis midir?",
     "faq2A": "A: Hayır. Kişisel farkındalık ve eğlence amaçlı hazırlanmış olup tıbbi veya psikolojik bir teşhis niteliği taşımaz.",
     "faq3Q": "Q: MBTI veya Beş Faktör modellerinden farkı nedir?",
-    "faq3A": "A: Soyut anketler yerine somut hayatta kalma ikilemleri kullanarak risk toleransı ve iş birliğini hayvan sembolleriyle açıklar.",
+    "faq3A": "A: MBTI veya Beş Faktör gibi kişiliği ölçmeye çalışan bir araç değildir. Hayali sahnelere verdiğiniz cevapları hayvanlara benzeterek yorumlayan bir oyundur.",
     "faq4Q": "Q: Cevaplarım saklanıyor veya paylaşılıyor mu?",
     "faq4A": "A: Hayır. Tüm işlemler tarayıcınızda yerel olarak gerçekleşir; sunuculara veri aktarılmaz.",
     "faq5Q": "Q: Zamanla ruh hayvanım değişebilir mi?",
     "faq5A": "A: Evet. Yaşam evreleriniz, stres düzeyiniz ve deneyimleriniz geliştikçe içgüdüsel başa çıkma stratejileriniz de değişebilir.",
-    "referencesTitle": "Bilimsel Referanslar",
     "reviewDate": "Son güncelleme: Aralık 2026",
     "reviewTeam": "DopaBrain editörlüğü"
   },
@@ -381,5 +380,184 @@
     "send_title": "Arkadaşınla karşılaştır",
     "send_text": "Arkadaşın bağlantıyı açınca hayvanını, testten sonra da iki hayvanın nasıl anlaştığını görür. Bağlantıda yalnızca hayvanın var, cevapların yok.",
     "send_btn": "Arkadaşına gönder"
+  },
+  "reading": {
+    "title": "Cevapların ne anlatıyor",
+    "scoreLabel": "Altı sahneden gelen puanlar",
+    "paceLabel": "Hemen harekete geçtiğin cevaplar",
+    "whyTitle": "Neden bu hayvan çıktı",
+    "twistTitle": "Beklenmedik cevap",
+    "tryTitle": "Bugün bunu dene",
+    "withTitle": "Bu arkadaşla iyi geçinmek için",
+    "more": "Cevaplarına yakından bak",
+    "tie": "İki hayvanın puanı aynı çıktı. Hangisini seçsen yanlış olmaz.",
+    "close": "Arada sadece 1 puan vardı. Tek bir cevabın farklı olsa hayvanın değişebilirdi.",
+    "clear": "Diğer hayvanlar epey geride kaldı. Altı sahnenin çoğunda aynı yöne gittin.",
+    "noTwist": "Aykırı duran bir cevap yok. Altı sahnenin hepsi bu hayvana puan verdi.",
+    "pace": {
+      "fast": "Neredeyse her seferinde hemen harekete geçtin. Burada sana en zor gelen şey beklemek gibi.",
+      "mixed": "Bazı sahnelerde harekete geçtin, bazılarında önce baktın. Tek bir kurala değil, o anki duruma göre davrandın.",
+      "slow": "Neredeyse her seferinde önce durup baktın. Bir şeyi kaçırmak seni geç kalmaktan daha çok rahatsız ediyor."
+    },
+    "mix": {
+      "wolf_bear": "Kendi yoluna giden, ama koruyacak bir şey varsa yerinden kıpırdamayan bir kurt.",
+      "wolf_fox": "Tek başına gezen, yine de ikinci bir çıkışı hep aklında tutan bir kurt.",
+      "bear_wolf": "Yerini koruyan, ama gerekirse gece yola çıkan bir ayı.",
+      "bear_fox": "Önce sağlam bir yer bulan, sonra orada kurnazlığını konuşturan bir ayı.",
+      "fox_wolf": "Yolu aklıyla açan ve o yolda tek başına yürümeyi seven bir tilki.",
+      "fox_bear": "Etrafı çabucak kolaçan eden, ama dinlenecek yerini hiç ihmal etmeyen bir tilki.",
+      "dolphin_cat": "Oynamaya ilk gelen, ama kendine de biraz zaman ayıran bir yunus.",
+      "dolphin_owl": "Suya dalmadan önce bir kez iyice bakan bir yunus.",
+      "cat_dolphin": "Mesafesini koruyan, ama seni severse birden yanında beliren bir kedi.",
+      "cat_owl": "Uzakta oturup sonuna kadar izleyen bir kedi.",
+      "owl_dolphin": "Sessizce izleyen, içine sinince aranıza katılan bir baykuş.",
+      "owl_cat": "Beklemek de yalnız kalmak da zor gelmeyen bir baykuş.",
+      "eagle_lion": "Uzaktan bakıp karar veren, sonra öne geçen bir kartal.",
+      "eagle_dragon": "Güvenli yolu hesaplayan, ama zirveyi hiç unutmayan bir kartal.",
+      "lion_eagle": "Önden giden, ama önce yolu kontrol eden bir aslan.",
+      "lion_dragon": "Soğuk da olsa dik de olsa önce tırmanmaya başlayan bir aslan.",
+      "dragon_lion": "İçine doğduğu an bütün gücüyle yüklenen bir ejderha.",
+      "dragon_eagle": "Büyük oynamadan önce bir kez aşağıya bakan bir ejderha.",
+      "rabbit_butterfly": "Temkinli gezen, ama merak ettiği şeyin yanından geçip gidemeyen bir tavşan.",
+      "rabbit_unicorn": "Tutumlu olmayı ve saklanmayı bilen, yine de kendi ölçüleri olan bir tavşan.",
+      "butterfly_rabbit": "Canının çektiği yere uçan, ama tehlikede hemen uzaklaşan bir kelebek.",
+      "butterfly_unicorn": "Hem yanı başındaki eğlencenin hem uzaktaki yıldızın peşinden giden bir kelebek.",
+      "unicorn_rabbit": "Kendi yolunda ısrar eden, ama kendini zorlamayan bir tekboynuz.",
+      "unicorn_butterfly": "Kimsenin gitmediği bir yer görünce gidip bakmadan duramayan bir tekboynuz."
+    },
+    "reads": {
+      "forest": {
+        "0": {
+          "a": "Önünü göremeyince durdun ve önce kendine bir yer yaptın. Huzursuz olduğunda yapacaklarını azaltıyorsun.",
+          "b": "Şartlar zorlaştı ama sen devam ettin. Durmak seni yürümekten daha çok tedirgin ediyor olabilir."
+        },
+        "1": {
+          "a": "Tehdit karşısında geri çekilmedin. Kaçtıkça büyüyeceğini düşünen birinin cevabı bu.",
+          "b": "Kavga etmek yerine daha iyi bir yere geçtin. Yara almamak kazanmaktan önemliydi."
+        },
+        "2": {
+          "a": "İyi bir yer buldun ama sonrasını merak ettin. Suyun seni bir yere çıkaracağına güvendin.",
+          "b": "Yeterince iyiydi, sen de kaldın. Daha iyisini ararken elindekini kaybetmek istemedin."
+        },
+        "3": {
+          "a": "Kim olduğunu bilmeden kendini göstermedin. Yeni insanların yanında önce dinliyor olabilirsin.",
+          "b": "Burada olduğunu baştan belli ettin. Sessizce birbirini tartmak yerine işi netleştirmeyi seçtin."
+        },
+        "4": {
+          "a": "Zaten var olan sağlam bir yer aradın. Denenmiş olana güveniyorsun.",
+          "b": "Eldeki malzemeyle kendin yaptın. Aramaktansa yapmak sana daha hızlı geldi."
+        },
+        "5": {
+          "a": "Gördün ve almaya gittin. Ne istediğini bildiğinde zahmet gözünü korkutmuyor.",
+          "b": "Riskli tek bir şey yerine güvenli birkaç şeyi seçtin. İlla o olması gerekmiyordu."
+        }
+      },
+      "ocean": {
+        "0": {
+          "a": "Dalgalar büyüdü, sen eğlence gördün. İşler büyüdükçe enerjin artıyor.",
+          "b": "Gürültüden uzaklaştın. Dayanmaya güç harcamaktansa yer değiştirmeyi tercih ediyorsun."
+        },
+        "1": {
+          "a": "İzlemek yerine aralarına karıştın. Sence bir şey ancak içine girince anlaşılır.",
+          "b": "Doğru anı bekledin. Aceleyle atlarsan dağılacaklarını biliyorsun."
+        },
+        "2": {
+          "a": "Uzaktı ama görünüyordu, sen de yola çıktın. Varacağın yer belli olunca güç buluyorsun.",
+          "b": "Hedef cazipti ama sen kendi rotanda kaldın. Herkesin gitmek istediği yer senin durağın olmak zorunda değil."
+        },
+        "3": {
+          "a": "Karşı koymadın, nereye gittiğine baktın. Değiştiremeyeceğin şeylerde gücünü saklıyorsun.",
+          "b": "Sürüklenmeyi kabul etmedin. Yorucu olsa da yönü kendin seçmek istiyorsun."
+        },
+        "4": {
+          "a": "Dinlenme vakti gelince kendini bıraktın. Dinlenmeyi de işin parçası sayıyorsun.",
+          "b": "Hava karardı ama durmadın. Yarım kalan bir şey varken dinlenmek sana zor geliyor."
+        },
+        "5": {
+          "a": "Bir yabancıya ilk sen yaklaştın. Merakın korkundan hızlı çıktı.",
+          "b": "Yabancıyla arana mesafe koydun. Ne kadar hızlı yakınlaşacağını kendin belirlemek istiyorsun."
+        }
+      },
+      "mountain": {
+        "0": {
+          "a": "Zor ama hızlı yolu seçtin. Sence sıkıntı kısa sürsün de varsın ağır olsun.",
+          "b": "Uzun ama emin yolu seçtin. Varmak, hızlı varmaktan önemliydi."
+        },
+        "1": {
+          "a": "Zorlaştı ama planın değişmedi. Burada bırakmak sana yazık gelirdi.",
+          "b": "Hava değişti, sen de planı değiştirdin. Dayanmakla ilerlemenin farkını biliyorsun."
+        },
+        "2": {
+          "a": "Senden uzağı gören birine güvendin. İyi bir yol tarifini ödünç almaktan çekinmiyorsun.",
+          "b": "Güzel bir rehber vardı ama sen yine kendi yolunu seçtin. Peşinden gidip doğruyu bulmaktansa kendin karar vermek önemliydi."
+        },
+        "3": {
+          "a": "Korkutan yere doğrudan baktın. Tehlikenin ne kadar büyük olduğunu bilince için rahatlıyor.",
+          "b": "Aşağıya değil, gideceğin yere baktın. Bir derde uzun uzun bakmanın seni yavaşlattığını biliyorsun."
+        },
+        "4": {
+          "a": "Her şeyi görmeden yola çıktın. Bilgi eksikse hislerine güveniyorsun.",
+          "b": "Görebilene kadar bekledin. Yanlış yöne hızla gitmek en sevmediğin şey."
+        },
+        "5": {
+          "a": "Zirveye az kalmışken bile durup etrafına baktın. Ne kadar yol aldığını bilmek istiyorsun.",
+          "b": "Az kalınca daha çok yüklendin. Bitirmeden dinlenmiyorsun."
+        }
+      },
+      "desert": {
+        "0": {
+          "a": "Sıcakla savaşmadın, saati değiştirdin. Güçten çok doğru zamanı seçiyorsun.",
+          "b": "Rahatsız olacağını bile bile hemen gittin. Beklersen daha da zorlaşacağını düşündün."
+        },
+        "1": {
+          "a": "Güzel bir şey buldun ve tadını çıkardın. Yarını düşünüp bugünden kısmıyorsun.",
+          "b": "Bol olduğu halde birazını ayırdın. Kenarda bir şey olunca için rahat ediyor."
+        },
+        "2": {
+          "a": "Yere çöküp geçmesini bekledin. Nasılsa bitecekse beklemek sana daha iyi geliyor.",
+          "b": "Fırtına gelmeden daha iyi bir yer aradın. Öylece katlanmak seni bunaltırdı."
+        },
+        "3": {
+          "a": "İzleri kimin bıraktığını merak ettin. Bilmediğin bir hikâye görünce peşinden gitmek istiyorsun.",
+          "b": "Başkalarının yolunu gördün ama başka yoldan gittin. Aynı yere bile kendi tarzınla gitmek istiyorsun."
+        },
+        "4": {
+          "a": "Yolunu uzaktaki bir şeye göre çizdin. Yön, o anki rahatlıktan önemliydi.",
+          "b": "Bugünlük bu kadar dedin. Bir gün neye yetiyorsa o kadar gidiyorsun."
+        },
+        "5": {
+          "a": "Boşa çıkabilirdi ama gidip baktın. Bilmeden kalmak seni daha çok rahatsız ederdi.",
+          "b": "Koşmadan önce kendi hissine güvendin. Bir şeyin güzel görünmesi seni harekete geçirmeye yetmiyor."
+        }
+      }
+    },
+    "try": {
+      "wolf": "Bugün en az puanı kurt aldı. Küçük bir şeye kimseye sormadan kendin karar ver. Öğle yemeği bile yeter.",
+      "bear": "Bugün en az puanı ayı aldı. Ertelediğin bir toplama işini bitir, sonra orada 10 dakika dinlen.",
+      "fox": "Bugün en az puanı tilki aldı. Hep yaptığın bir işi farklı bir sırayla yap.",
+      "dolphin": "Bugün en az puanı yunus aldı. Aklına gelen birine, sırf hâlini hatırını sormak için yaz.",
+      "cat": "Bugün en az puanı kedi aldı. İçinden gelmeyen bir ricaya “bu sefer olmaz” de.",
+      "owl": "Bugün en az puanı baykuş aldı. Hemen cevaplamak istediğin bir mesajı bir saat sonra yeniden oku.",
+      "eagle": "Bugün en az puanı kartal aldı. Bir işe başlamadan önce bitmiş hâlini tek satırla yaz.",
+      "lion": "Bugün en az puanı aslan aldı. Herkes birinin konuşmasını beklerken ilk sen fikrini söyle.",
+      "dragon": "Bugün en az puanı ejderha aldı. Söylemeye utandığın büyük bir hedefi kâğıda yaz.",
+      "rabbit": "Bugün en az puanı tavşan aldı. Bugün bir işi listenden çıkar, gücünü yarına sakla.",
+      "butterfly": "Bugün en az puanı kelebek aldı. Bir kereliğine eve başka yoldan dön.",
+      "unicorn": "Bugün en az puanı tekboynuz aldı. Kim ne derse desin, sırf sevdiğin için bir şey yap."
+    },
+    "with": {
+      "wolf": "Kurdu cevap versin diye sıkıştırma. Asıl düşüncesi, tek başına düşündükten sonra söylediğidir.",
+      "bear": "Ayıyla yaptığın planı son anda değiştirme. Önceden söylersen çoğu şeye tamam der.",
+      "fox": "Tilkiye nasıl yapacağını söyleme. Ne istediğini söyle yeter, ilginç bir yol bulup gelir.",
+      "dolphin": "Yunus ortamı neşelendirmeye çalışırken bir çift lafla da olsa karşılık ver. Ses çıkmazsa kendi kendine dert eder.",
+      "cat": "Kedi sessizleştiyse kızmış demek değildir. Yanında dur ama konuşmaya zorlama.",
+      "owl": "Baykuşa önce düşünecek zaman ver. Yarın da olur dersen daha iyi bir cevap gelir.",
+      "eagle": "Kartala önce nedenini anlat. Sebebini bilince gerisini kendi halleder.",
+      "lion": "Aslana lafı dolandırma. Açıkça yardım iste, hemen ayağa kalkar.",
+      "dragon": "Ejderhanın büyük planını duyar duymaz olmaz deme. İlk adımın ne olduğunu sor, daha iyi.",
+      "rabbit": "Tavşanı yüksek sesle ürkütme. Alçak sesle, tek tek anlatırsan sana açılır.",
+      "butterfly": "Kelebeğe biraz boş zaman bırak. Dolu bir program görünce uçup gitmek ister.",
+      "unicorn": "Tekboynuzun fikri tuhaf gelebilir. Önce sonuna kadar dinle, gülmek sonraya kalsın."
+    }
   }
 }
