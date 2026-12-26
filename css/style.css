@@ -1675,3 +1675,9 @@ body {
 .reading-scene-text { display: block; font-size: 14px; }
 .reading-scene strong { display: block; font-size: 16px; }
 .reading-scene p { margin: 4px 0 0; font-size: 16px; line-height: 1.6; }
+.own-title { margin-top: 16px; }
+.compat-section .compat-animals { display: grid; gap: 12px; }
+.compat-section .compat-animal { align-items: flex-start; gap: 12px; padding: 12px; }
+.compat-section .compat-animal-emoji { flex: 0 0 auto; }
+.compat-text { min-width: 0; font-size: 16px; line-height: 1.6; text-align: left; overflow-wrap: anywhere; }
+.compat-text strong { display: block; }

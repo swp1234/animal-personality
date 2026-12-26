@@ -693,6 +693,7 @@ class WildernessSurvivalApp {
 
         // Characteristics
         document.getElementById('resultCharacteristics').textContent = i18n.t('animals.' + key + '.characteristics');
+        document.getElementById('resultOwn').textContent = i18n.t('reading.with.' + key);
 
         // Trait cards
         const traitCards = document.getElementById('traitCards');
@@ -729,7 +730,7 @@ class WildernessSurvivalApp {
             div.className = 'compat-animal';
             div.innerHTML = `
                 <span class="compat-animal-emoji" aria-hidden="true">${animalImg(packKey)}</span>
-                <span data-i18n="animals.${packKey}.name">${i18n.t('animals.' + packKey + '.name')}</span>
+                <span class="compat-text"><strong data-i18n="animals.${packKey}.name">${i18n.t('animals.' + packKey + '.name')}</strong><span data-i18n="reading.with.${packKey}">${i18n.t('reading.with.' + packKey)}</span></span>
             `;
             compatContainer.appendChild(div);
         });
@@ -742,7 +743,7 @@ class WildernessSurvivalApp {
         rivalDiv.className = 'compat-animal rival-animal';
         rivalDiv.innerHTML = `
             <span class="compat-animal-emoji" aria-hidden="true">${animalImg(rivalKey)}</span>
-            <span data-i18n="animals.${rivalKey}.name">${i18n.t('animals.' + rivalKey + '.name')}</span>
+            <span class="compat-text"><strong data-i18n="animals.${rivalKey}.name">${i18n.t('animals.' + rivalKey + '.name')}</strong><span data-i18n="reading.with.${rivalKey}">${i18n.t('reading.with.' + rivalKey)}</span></span>
         `;
         rivalContainer.appendChild(rivalDiv);
 
